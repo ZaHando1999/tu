@@ -2,8 +2,6 @@
 
 <img src="logo.png" alt="tu. Logo" width="110" />
 
-# tu.
-
 **Dein TU-Wien-Studium auf einen Blick**  
 Kurse, Fristen, Kalender, Noten, Postfach und Vorlesungsvideos in einer App – komplett lokal auf deinem Rechner.
 
