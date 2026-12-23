@@ -4,12 +4,12 @@
 
 # tu.
 
-**Desktop-App für das Studium an der TU Wien**  
-TUWEL, TISS und Outlook in einer Anwendung, komplett lokal auf dem eigenen Rechner.
+**Dein TU-Wien-Studium auf einen Blick**  
+Kurse, Fristen, Kalender, Noten, Postfach und Vorlesungsvideos in einer App – komplett lokal auf deinem Rechner.
 
-[![Release](https://img.shields.io/badge/Release-1.4.0-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/tag/v1.4.0)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/ZaHando1999/tu/releases/download/v1.4.0/tu-Setup.exe)
-[![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel-8957e5?style=flat-square&logo=apple&logoColor=white)](https://github.com/ZaHando1999/tu/releases/download/v1.4.0/tu-clean.zip)
+[![Release](https://img.shields.io/badge/Release-1.6.0-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe)
+[![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel-8957e5?style=flat-square&logo=apple&logoColor=white)](#installieren)
 [![Sprache](https://img.shields.io/badge/Sprache-DE%20%2F%20EN-2ea44f?style=flat-square)](#-english)
 
 [🇩🇪 Deutsch](#-deutsch) · [🇬🇧 English](#-english)
@@ -20,121 +20,325 @@ TUWEL, TISS und Outlook in einer Anwendung, komplett lokal auf dem eigenen Rechn
 
 ## 🇩🇪 Deutsch
 
-**tu.** ist aus dem normalen TU-Wien-Alltag entstanden. Statt jeden Tag fünf verschiedene Tabs offen zu haben und sich ständig neu anzumelden, bündelt die App Kurse, Fristen, Termine, Noten und Mails an einem Ort.
+### Installieren
 
-Alle Daten werden direkt lokal auf dem eigenen Gerät verarbeitet. Es gibt keinen externen Server dazwischen.
+**Windows 10/11**
 
-> **Inoffizielles Studierenden-Projekt:** **tu.** ist ein privates Projekt und steht in keiner offiziellen Verbindung zur TU Wien. Die App läuft unter Windows und macOS. Falls Fehler auffallen oder etwas fehlt, können diese jederzeit gemeldet werden.
+1. [**tu-Setup.exe laden**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) und öffnen.
+2. Warnt Windows: **Weitere Informationen → Trotzdem ausführen**.
 
-Vor dem Erstellen eines neuen Reports lohnt sich ein kurzer Blick in die bestehenden [Issues](https://github.com/ZaHando1999/tu/issues). Bei Fehlermeldungen hilft eine kurze Angabe zum Betriebssystem (Windows oder macOS) und an welcher Stelle das Problem auftritt.
+**Mac**
 
-[Download v1.4.0](https://github.com/ZaHando1999/tu/releases/latest) · [Einblick](#einblick) · [Installation](#installation) · [Hinweise für macOS](#hinweise-für-macos) · [Datenschutz & Updates](#funktionsweise-und-datenschutz)
+1. Programm **Terminal** öffnen, diese Zeile einfügen und Enter drücken:
 
-> **Offizielle Downloads:** **tu.** sollte ausschließlich über die [Releases-Seite dieses Repositories](https://github.com/ZaHando1999/tu/releases) heruntergeladen werden.
+   ```bash
+   curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh) | bash
+   ```
 
----
+2. Fragt der Mac nach „Befehlszeilen-Entwicklerwerkzeugen“: **Abbrechen**. tu. braucht sie nicht.
+
+**Schon Version 1.5.1 auf dem Mac?** Führe die Zeile **einmal** aus. Danach aktualisiert sich tu. selbst.
+
+> **Offizielle Downloads:** Lade **tu.** ausschließlich über die [Releases-Seite dieses Repositories](https://github.com/ZaHando1999/tu/releases/latest) herunter.
+
+<details>
+<summary><b>Die vier Dateien im neuesten Release</b></summary>
+
+| Datei | Wofür |
+|---|---|
+| `tu-Setup.exe` | Windows: installieren und aktualisieren |
+| `tu-clean.zip` | Programmpaket für den Mac und zum Selbst-Einrichten |
+| `install_mac.sh` | Mac: installieren, aktualisieren, entfernen |
+| `version.json` | daran erkennt tu. neue Versionen |
+
+</details>
+
+### Das kann tu.
+
+| Bereich | Kurz gesagt |
+|---|---|
+| ⚡ **Schnellsuche** | `Strg+K` (Mac: `⌘K`), zwei Buchstaben, Enter: Kurs, Frist oder Note ist offen. |
+| ⏳ **Als Nächstes** | Die Startseite zeigt groß, was zuerst dran ist, mit Countdown. |
+| 🎓 **Noten & ECTS** | Schnitt, ECTS und bestandene LVAs auf einen Blick. |
+| 🎯 **Schnitt simulieren** | Andere Note ausprobieren und den neuen Schnitt sofort sehen. |
+| 📅 **Fristen & Kalender** | Abgaben, Prüfungen und TISS-Termine, auf Wunsch mit Erinnerung. |
+| 🎥 **Vorlesungen** | tu. schreibt Videos mit, speichert die Folien und macht alles durchsuchbar. |
+| ✉️ **Postfach** | TU-Mails lesen, sortiert nach deinen Kursen. |
+| 🔐 **Angemeldet bleiben** | tu. meldet dich auf Wunsch selbst an, auch im Browser. |
+| 🤖 **KI-Apps** | Claude oder die ChatGPT-App nach deinen Kursen und Fristen fragen. |
+
+Für Bachelor, Master, Diplom und Doktorat an allen Fakultäten der TU Wien. Dazu 7 Farbthemen und 23 Begleiter.
 
 ### Einblick
 
-#### Dashboard („Heute“)
 <p align="center">
   <img src="dashboard.jpeg" alt="tu. Dashboard" width="90%" />
 </p>
-
-Die Startseite zeigt die aktuelle Woche auf einen Blick. Links stehen die nächsten Abgaben aus TUWEL, in der Mitte die kommenden Termine aus TISS. Unten wird der aktuelle ECTS-Fortschritt im Semester angezeigt. Oben rechts gibt es zusätzlich einen 25-Minuten-Fokus-Timer und einen kleinen Begleiter, der anzeigt, ob gerade etwas Dringendes ansteht.
-
-#### Postfach (TU-Outlook)
 <p align="center">
   <img src="postfach.jpeg" alt="tu. Postfach" width="90%" />
 </p>
 
-Hier landen alle TU-Outlook-Mails direkt in der App – inklusive vollständiger E-Mail-Ansicht mit lokalem Cache und Tracking-Schutz. Über die Filter (*Relevant*, *Kurse*, *Ungelesen*) gehen wichtige Nachrichten nicht zwischen den ganzen TUWEL-Meldungen unter. Auf Wunsch prüft die App das Postfach automatisch im Hintergrund und benachrichtigt bei neuen Mails. Zum Antworten lässt sich jede Mail mit einem Klick im normalen Outlook öffnen.
+### Loslegen
 
-#### Weitere Funktionen
-Neben Dashboard und Postfach sind noch ein paar weitere Bereiche eingebaut:
-- **Windows-Autostart & System-Tray:** Auf Wunsch startet **tu.** automatisch (auch minimiert) mit Windows und läuft unauffällig im Hintergrund weiter.
-- **Deutsch & Englisch:** Vollständige Unterstützung für beide Sprachen – wählbar direkt bei der Ersteinrichtung oder jederzeit in den Einstellungen.
-- **Automatische Updates:** Beim Start prüft die App automatisch über GitHub Releases auf neue Versionen (inkl. SHA-256-Prüfung, Schritt-für-Schritt-Hilfe für macOS und Offline-Fallback).
-- **Kurse und Aufzeichnungen:** Alle TUWEL-Kurse gesammelt mit Dateien, Bewertungen, direktem VoWi-Link und Zugriff auf Vorlesungsaufzeichnungen (inklusive Transkription zum Nachlesen).
-- **Fristen, Kalender und Noten:** Eigene Ansichten für alle Deadlines, den Stundenplan und die bisherigen Zeugnisse.
-- **Schnellsuche (`Strg + K`):** Direkter Sprung zu Kursen, Terminen oder einzelnen Bereichen der App.
-- **Browser-Erweiterung (optional):** Verbindet die App bei Bedarf direkt mit Chrome, Brave, Edge, Arc oder Firefox.
+1. **Mit TU anmelden** anklicken und wie gewohnt anmelden.
+2. Unter **Kalender** deinen TISS-Kalender verbinden, drei kurze Schritte.
+3. `Strg+K` drücken und lostippen.
 
----
+Alles Schritt für Schritt: [SETUP_TUTORIAL.md](SETUP_TUTORIAL.md) · Fehler melden: [Issues](https://github.com/ZaHando1999/tu/issues)
 
-### Installation
+> Inoffizielles Studierendenprojekt ohne Verbindung zur TU Wien. Alles ohne Gewähr, im Zweifel gelten TISS und TUWEL.
 
-#### Windows
-1. [`tu-Setup.exe`](https://github.com/ZaHando1999/tu/releases/download/v1.4.0/tu-Setup.exe) aus dem aktuellen Release herunterladen.
-2. Die Datei per Doppelklick starten und dem Installer folgen.
-3. Danach ist **tu.** ganz normal über das Startmenü erreichbar.
+tu. ist ein kostenloses, privates Hobbyprojekt. Du kannst es freiwillig [über Ko-fi unterstützen](https://ko-fi.com/zahando1999).
 
-#### macOS
-1. [`tu-clean.zip`](https://github.com/ZaHando1999/tu/releases/download/v1.4.0/tu-clean.zip) herunterladen und entpacken.
-2. Den entpackten Ordner `tu` am besten nach **Dokumente** (`~/Documents/tu`) verschieben und nicht direkt aus dem `Downloads`-Ordner starten.
-3. `tu..app` (oder `Start_Mac.command`) starten. Im Ordner liegt für den ersten Start außerdem die Datei `ZUERST LESEN (Mac).txt`.
+### Mehr erfahren
 
----
+<details>
+<summary><b>Updates, Beenden und Entfernen</b></summary>
 
-### Hinweise für macOS
+- **Updates:** tu. schaut bei jedem Start nach. Gibt es eine neue Version, klickst du auf **Jetzt updaten**. Deine Daten bleiben.
+- **Fenster schließen:** Unter Windows läuft tu. im Hintergrund weiter, das Symbol sitzt rechts unten neben der Uhr.
+  Rechtsklick darauf → **Beenden**. Auf dem Mac beendet das Schließen tu. ganz.
+  Ändern kannst du das unter **Einstellungen → Allgemein → Fenster & Start**.
+- **Entfernen unter Windows:** Windows-Einstellungen → Apps → **tu.** → Deinstallieren.
+- **Entfernen auf dem Mac:** im Terminal `bash ~/Applications/tu/install_mac.sh --uninstall`
+- **Alle tu.-Daten löschen:** unter **Einstellungen → Erweitert → Datenschutz & Hinweise**. Transkripte, Folien, Sicherungen
+  und die Sprachpakete für Transkripte (0,5 bis 1,6 GB in `~/.cache/huggingface`) bleiben. Die Browser-Erweiterung entfernst du im Browser.
 
-- **Erster Start (Gatekeeper / App Translocation):** Da die App nicht über einen kostenpflichtigen Apple-Developer-Account signiert ist, kann macOS den ersten Start blockieren oder melden, dass `tu..app` neben `desktop.py` liegen muss. Einmalig im Terminal die Quarantäne entfernen löst das Problem:
-  ```bash
-  xattr -dr com.apple.quarantine ~/Documents/tu/tu..app ~/Documents/tu/Start_Mac.command
-  ```
+</details>
 
----
+<details>
+<summary><b>Windows: was das Setup macht und wie es ohne geht</b></summary>
 
-### Funktionsweise und Datenschutz
+- Das Setup braucht keine Administratorrechte und installiert nach `%LOCALAPPDATA%\Programs\tu`.
+- Beim ersten Mal lädt es rund 1 GB nach, mit NVIDIA-Grafikkarte mehr. Das dauert ein paar Minuten.
+- Windows warnt, weil das Setup keine gekaufte Signatur hat.
+- **Ohne Setup:** [`tu-clean.zip`](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) laden, in einen
+  kurzen Pfad wie `C:\tu` entpacken und **`Start_Windows.bat`** doppelklicken.
+- **Startet tu. nicht?** `Start_Windows.bat debug` zeigt alle Meldungen.
 
-- **Komplett lokal:** Zugangsdaten, Kurse, Noten, Mails und Dateien bleiben ausschließlich auf dem eigenen Gerät. Es gibt kein Tracking und keinen eigenen Server.
-- **Update-Prüfung:** Beim Start ruft **tu.** lediglich die Datei `version.json` aus diesem GitHub-Repository ab, um zu prüfen, ob ein Update verfügbar ist. Ohne Internetverbindung startet die App ganz normal im Offline-Modus.
+</details>
+
+<details>
+<summary><b>Mac: was die Zeile macht und wie es ohne Terminal geht</b></summary>
+
+- Du brauchst macOS 13 (Intel) oder macOS 14 (Apple-Chip) oder neuer und rund 3,5 GB freien Speicher.
+- Die Zeile lädt tu., prüft die Datei, legt alles nach `~/Applications/tu` und startet. Sie braucht kein Passwort und lässt
+  deine Daten in Ruhe. Geht etwas schief, kommt die alte Version zurück.
+- **Aus dem ZIP:** `tu-clean.zip` entpacken, im Terminal `bash ` tippen, die Datei `install_mac.sh` ins Fenster ziehen, Enter.
+- **Ganz ohne Terminal:** den Ordner `tu` nach „Dokumente“ ziehen und darin **`tu..app`** doppelklicken. Dann
+  **Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“**. Die App muss im Ordner `tu` bleiben.
+- Fragt der Mac nach Zugriff auf „Dokumente“: **Erlauben**. Dort landen deine Transkripte.
+- **Startet tu. nicht?** `Start_Mac.command` zeigt alle Meldungen.
+
+</details>
+
+<details>
+<summary><b>Automatisch anmelden, auch mit 2FA</b></summary>
+
+1. **Einstellungen → Konto & Login** öffnen.
+2. Bei **1** Benutzername und Passwort eintragen → **Speichern**.
+3. Am Handy in Google Authenticator: **☰ → Konten übertragen → Konten exportieren**, nur TU Wien anhaken.
+   Den QR-Code mit einem zweiten Handy fotografieren.
+4. Bei **2** auf **Bild wählen …**, dann **2FA einrichten**. Zeigt tu. denselben Code wie dein Handy, passt alles.
+
+**Ist das sicher?** Benutzername, Passwort und 2FA-Schlüssel liegen nur im Passwortspeicher von Windows
+(Anmeldeinformationsverwaltung) oder macOS (Schlüsselbund), nie in Dateien. tu. trägt sie nur auf der offiziellen
+TU-Anmeldeseite `idp.zid.tuwien.ac.at` ein und versucht es pro Schritt nur einmal, damit dein Konto nicht gesperrt wird.
+
+> Passwort und 2FA-Schlüssel liegen damit auf demselben Gerät. Nutze das nur auf deinem eigenen Rechner mit
+> Bildschirmsperre. **Zugangsdaten löschen** entfernt alles wieder, deine Authenticator-App funktioniert weiter.
+
+Ohne automatische Anmeldung bleibst du auch lange angemeldet: tu. erneuert die Anmeldung im Hintergrund, solange die TU das zulässt.
+
+</details>
+
+<details>
+<summary><b>Browser-Erweiterung: Chrome, Edge, Firefox, Safari</b></summary>
+
+Mit der Erweiterung bist du auch in deinem normalen Browser auf TUWEL und TISS schon angemeldet, solange tu. läuft.
+
+**Einrichten:** in tu. **Einstellungen → Konto & Login** öffnen, bei **3** auf **In Chrome einrichten**, **In Edge einrichten**
+oder **In Firefox einrichten** klicken und den drei Schritten im Browser folgen. Den Rest erledigt tu.
+
+| Browser | Bleibt sie nach dem Schließen? |
+|---|---|
+| Chrome, Edge, Brave, Opera, Vivaldi | **Ja.** Lass nur den **Entwicklermodus** eingeschaltet. |
+| Firefox | **Nein.** Nach jedem Beenden in tu. neu einrichten. |
+| Safari | **Ja,** aber „Unsignierte Erweiterungen erlauben“ nach jedem Beenden wieder einschalten. [So geht’s](SETUP_TUTORIAL.md#safari-auf-dem-mac) |
+
+- Passwort und Codes speichert der Browser nicht. Der 2FA-Schlüssel verlässt tu. nie.
+- Meldet die TU einen Fehler, macht die Erweiterung 15 Minuten Pause. Meldest du dich selbst ab, sind es 30 Minuten.
+  Im tu.-Symbol des Browsers kannst du sofort weitermachen.
+- Nach einem tu.-Update den Browser einmal neu starten.
+
+</details>
+
+<details>
+<summary><b>So rechnet tu. deine Noten</b></summary>
+
+- **Notenschnitt:** aus deinen TISS-Zeugnissen, nach ECTS gewichtet. Mit **Was zählt?** nimmst du einzelne LVAs heraus.
+- **Ø je Kurs:** wie in TUWEL, mit den Gewichten aus dem TUWEL-Bewertungsbericht. Ohne Gewichte zählt tu. nach Punkten.
+- **0 Punkte zählen mit.** Ein „-“ heißt in TUWEL nur: noch nicht bewertet.
+- **Termin und Ersatztermin:** Die bessere Note zählt.
+- **Zusatzpunkte und Einträge mit 0 % Gewicht** zählen nicht mit.
+- **Zwischenstände unter 50 %** bleiben grau, solange noch Bewertungen fehlen.
+- **Farben:** Sehr gut ab 87,5 %, Gut ab 75 %, Befriedigend ab 62,5 %, Genügend ab 50 %. Hat deine LVA andere Grenzen,
+  änderst du den Notenschlüssel je Kurs.
+
+</details>
+
+<details>
+<summary><b>Wo liegen meine Dateien?</b></summary>
+
+Im Ordner **Dokumente/TUWEL-Helper**. Ändern kannst du das unter **Einstellungen → Allgemein → Speicherort**.
+
+```
+TUWEL-Helper/
+└── 202.654 Festigkeitslehre …/
+    ├── UEBERSICHT.md                     alle Vorlesungen des Kurses
+    ├── Dateien/                          PDFs und Unterlagen aus TUWEL
+    └── 01 - 07.10. - Spannung, Dehnung/
+        ├── INHALT.md                     Themen und Folien
+        ├── transkript.txt                Text mit Zeitangaben
+        ├── bilder/                       Folien und Tafelbilder
+        └── lernen/                       Lernkarten und Lernzettel
+```
+
+- Daneben liegen `_downloads/` (Updates und von der KI gespeicherte Dateien), `Kalender/` (exportierte Fristen) und deine
+  Sicherung `tu-backup.json`.
+- Videos löscht tu., sobald Text und Folien fertig sind. Das spart viel Platz.
+- Abgebrochene Downloads gehen beim nächsten Mal weiter.
+
+</details>
+
+<details>
+<summary><b>Transkripte: Tempo und Genauigkeit</b></summary>
+
+tu. erkennt deinen Rechner und nimmt automatisch das Passende. Aufnahmen und Texte verlassen den Rechner dabei nicht.
+
+| Rechner | Programm | Modell |
+|---|---|---|
+| NVIDIA-Grafikkarte ab etwa 4 GB | `faster-whisper` auf der Grafikkarte | `large-v3-turbo` |
+| Mac mit Apple-Chip | `mlx-whisper` | `whisper-large-v3-turbo` |
+| alle anderen | `faster-whisper` auf dem Prozessor | `small` |
+
+- **Sprache:** Deutsch, Englisch oder automatisch, unter **Einstellungen → Erweitert → Transkripte**.
+- **Erstes Mal:** tu. lädt einmalig ein Sprachpaket (0,5 bis 1,6 GB).
+- **Folien:** tu. speichert ein Bild nur, wenn sich der Inhalt ändert und stehen bleibt. Ist der Beamer aus, nimmt es die Kamera.
+- **Formeln und Fachbegriffe** versteht die Spracherkennung manchmal falsch. Die Folie zur selben Stelle hilft weiter.
+- **Für Profis:** `TUWEL_HELPER_DEVICE=cpu|cuda`, `TUWEL_HELPER_WHISPER_MODEL=<modell>` und `TUWEL_HELPER_OUTPUT=<ordner>`
+  als Umgebungsvariablen, dazu [whisper.cpp](SETUP_TUTORIAL.md#whispercpp).
+
+</details>
+
+<details>
+<summary><b>KI-Apps verbinden: Claude, ChatGPT und Co.</b></summary>
+
+1. **Einstellungen → KI & Apps** öffnen und bei deiner App auf **Verbinden** klicken.
+2. Die KI-App ganz beenden und neu starten.
+3. Fragen, zum Beispiel: *„Was muss ich diese Woche abgeben?“* oder *„Wo kam in den Vorlesungen der Satz von Bayes vor?“*
+
+Das geht mit Claude Desktop, Claude Code, der ChatGPT-App mit Codex, Antigravity, Cursor, Windsurf, Gemini CLI und Cline.
+Vorher sichert tu. die Einstellungen der KI-App, **Trennen** entfernt nur den Eintrag von tu.
+Was die KI lesen darf, steht in der [Anleitung](SETUP_TUTORIAL.md#ki-apps-verbinden).
+
+</details>
+
+<details>
+<summary><b>Datenschutz und Sicherheit</b></summary>
+
+- **Alles läuft auf deinem Rechner.** tu. sammelt keine Nutzungsdaten.
+- **Internet braucht tu.** nur für TU-Anmeldung, TUWEL, TISS, Vorlesungsvideos, Outlook oder deinen Mailanbieter, die Suche nach
+  Updates auf GitHub und einmalige Downloads bei der Einrichtung.
+- **Nur lesen:** tu. gibt in TUWEL und TISS nichts ab, verschickt keine Mails und löscht dort nichts.
+- **Anmelden** passiert auf der offiziellen TU-Seite in einem eigenen Browserfenster. Die Anmeldung merkt sich tu. nur auf diesem
+  Rechner, im Ordner `~/.tuwel-helper`. **Abmelden** löscht sie.
+- **Passwörter** speichert tu. nur, wenn du die automatische Anmeldung einrichtest, und nur im Passwortspeicher des Systems.
+- **KI im Internet** bekommt nur, was du ihr gibst: die Inhalte, die du verarbeiten oder abfragen lässt.
+- **Cloud-Ordner:** Schaltest du ihn ein, lädt dein Cloud-Programm die Kopien ins Internet.
+
+</details>
+
+<details>
+<summary><b>Etwas klappt nicht?</b></summary>
+
+- **„Sitzung abgelaufen“:** noch einmal **Mit TU anmelden** klicken.
+- **Fenster bleibt leer (Windows):** „Microsoft Edge WebView2 Runtime“ installieren.
+- **Automatische Anmeldung klappt nicht:** den Code in tu. mit dem Handy vergleichen. Die Uhr des Rechners muss stimmen. Nach
+  einer Passwortänderung neu speichern.
+- **TISS-Kalender bleibt leer:** in TISS einen neuen Link erzeugen und in tu. eintragen.
+- **Keine Aufzeichnungen:** Der Kurs hat keine Videos in TUWEL.
+- **Grafikkarte wird nicht genutzt (Windows):** aktuellen NVIDIA-Treiber installieren und tu. neu starten.
+- **Pfad zu lang (Windows):** tu. in einen kurzen Ordner wie `C:\tu` legen.
+- **Fehler melden:** unter **Einstellungen → Erweitert → Fehlerbericht** eine Datei ohne Namen, Noten und Passwörter speichern.
+  Protokolle liegen in `~/.tuwel-helper` (Endung `.log`).
+
+Mehr Hilfe: [SETUP_TUTORIAL.md](SETUP_TUTORIAL.md#etwas-klappt-nicht)
+
+</details>
+
+<details>
+<summary><b>Noch nicht getestet: Apple-Chip und Doppelstudium</b></summary>
+
+- **Macs mit Apple-Chip (M1 und neuer):** Geprüft ist tu. auf einem Intel-Mac in einer virtuellen Maschine.
+- **Doppelstudium:** Mit echten TISS-Daten ist das noch nicht geprüft.
+
+Stimmt etwas nicht, schreib bitte ein [Issue](https://github.com/ZaHando1999/tu/issues).
+
+</details>
+
+<details>
+<summary><b>Drittanbieter & Hinweise</b></summary>
+
+- **Schrift:** Manrope © 2018 The Manrope Project Authors (SIL OFL 1.1).
+- **Python-Pakete** (werden bei der Einrichtung geladen, direkte Abhängigkeiten):
+  - MIT: FastAPI, faster-whisper, MCP, PyOTP, keyring, ONNX Runtime, Anthropic und mlx-whisper
+  - BSD-3-Clause: Uvicorn, PyAV, pywebview und pypdf
+  - Apache-2.0: Playwright, Requests und OpenCV · Apache-2.0 / BSD-3-Clause: cryptography
+  - MIT-CMU: Pillow · BSD-3-Clause u. a.: NumPy
+  - [LGPLv3: pystray](https://pypi.org/project/pystray/) · NVIDIA-Bedingungen: optionale Bibliotheken ([cuBLAS](https://developer.nvidia.com/cuda-toolkit), [cuDNN](https://developer.nvidia.com/cudnn))
+- Für mitgelieferte Programmteile wie FFmpeg sowie separat geladene Browser und Modelle gelten eigene Lizenzen.
+
+</details>
 
 ---
 
 ## 🇬🇧 English
 
-**tu.** was built out of everyday student life at TU Wien. Instead of keeping five different tabs open and logging in over and over again, the app brings your courses, deadlines, schedule, grades, and emails together in one place.
+**Your TU Wien studies at a glance:** courses, deadlines, calendar, grades, inbox and lecture recordings in one free app for
+Windows and Mac. Switch the language on first start or under **Settings → Appearance**.
 
-All data is processed locally on your own device — there is no external server in between.
+**Windows 10/11:** Download and open [tu-Setup.exe](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe).
+If Windows warns you, choose **More info → Run anyway**.
 
-> **Unofficial Student Project:** **tu.** is a private project and is not officially affiliated with TU Wien. Available for Windows and macOS. If you run into bugs or miss a feature, feel free to open an [Issue](https://github.com/ZaHando1999/tu/issues) (please include your OS and where the issue occurs).
+**Mac:** Open **Terminal**, paste this line and press Enter. If your Mac asks for “command line developer tools”, click **Cancel**.
 
-[Download v1.4.0](https://github.com/ZaHando1999/tu/releases/latest) · [Features](#features) · [Installation (EN)](#installation-en) · [Privacy & Updates](#privacy-and-updates)
+```bash
+curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh) | bash
+```
 
----
+Coming from version 1.5.1 on a Mac? Run this line **once**. After that, tu. updates itself.
 
-### Features
+tu. is a free, private hobby project. You can [support it on Ko-fi](https://ko-fi.com/zahando1999) if you like.
 
-- **Dashboard ("Today"):** Upcoming TUWEL deadlines, TISS schedule, semester ECTS progress, a 25-minute focus timer, and a study companion at a glance.
-- **Inbox (TU Outlook):** Read full TU emails directly inside the app (with local cache, tracking protection, and smart filters: *Relevant*, *Courses*, *Unread*), plus optional automatic background checks with notifications. Open any email in Outlook with one click to reply.
-- **Windows Autostart & System Tray:** Optionally launch **tu.** automatically with Windows (including minimized startup) and keep it running quietly in the background.
-- **German & English:** Full bilingual interface — choose your language during onboarding or switch anytime in Settings.
-- **Automatic Updates:** Automatically checks GitHub Releases on startup (with SHA-256 verification, step-by-step macOS guidance, and offline fallback).
-- **Courses & Recordings:** All TUWEL courses with files, grades, direct VoWi links, and lecture recordings (including transcripts).
-- **Quick Search (`Ctrl + K`):** Jump straight to any course, deadline, or section.
-- **Browser Extension (optional):** Connects the app directly with Chrome, Brave, Edge, Arc, or Firefox.
+<details>
+<summary><b>What tu. does and what to know</b></summary>
 
----
+- **Quick search:** press `Ctrl+K` (Mac: `⌘K`), type two letters, press Enter.
+- **Up next:** Today shows your next deadline or exam with a countdown.
+- **Grades:** weighted average, ECTS and passed courses. **Simulate average** shows what a different grade would change.
+- **Lectures:** tu. turns recordings into text and slides on your own computer.
+- **Signed in:** tu. can sign you in, in your browser too. Passwords stay in your system’s password store.
+- **Firefox** removes the extension when it quits, so set it up again in tu. In **Safari**, turn “Allow unsigned extensions” back on
+  after each time you quit.
+- **Not tested yet:** Macs with Apple silicon, and double degrees with real TISS data.
 
-### Installation (EN)
+Unofficial student project, not affiliated with TU Wien. If in doubt, TISS and TUWEL apply.
 
-#### Windows
-1. Download [`tu-Setup.exe`](https://github.com/ZaHando1999/tu/releases/download/v1.4.0/tu-Setup.exe) from the latest release.
-2. Run the installer and follow the steps.
-3. Launch **tu.** from the Start Menu.
-
-#### macOS
-1. Download and extract [`tu-clean.zip`](https://github.com/ZaHando1999/tu/releases/download/v1.4.0/tu-clean.zip).
-2. Move the extracted `tu` folder to **Documents** (`~/Documents/tu`) instead of running it from `Downloads`.
-3. Launch `tu..app` (or `Start_Mac.command`). If macOS blocks the first launch (Gatekeeper), remove the quarantine flag once via Terminal:
-   ```bash
-   xattr -dr com.apple.quarantine ~/Documents/tu/tu..app ~/Documents/tu/Start_Mac.command
-   ```
+</details>
 
 ---
 
-### Privacy and Updates
+### Hinweise & Nutzung
 
-- **Local-first:** Your credentials, courses, grades, emails, and files stay on your machine. No telemetry, no external backend.
-- **Update Check:** On startup, **tu.** only fetches `version.json` from this GitHub repository to check for new versions. If you are offline, the app starts normally.
+Nutzung auf eigene Verantwortung. Beachte die Nutzungsbedingungen der TU Wien und das Urheberrecht: Aufzeichnungen, Transkripte und Folien sind nur für dein eigenes Studium bestimmt. Gib sie nicht weiter und veröffentliche sie nicht.
