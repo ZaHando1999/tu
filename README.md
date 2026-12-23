@@ -7,9 +7,10 @@
 **Dein TU-Wien-Studium auf einen Blick**  
 Kurse, Fristen, Kalender, Noten, Postfach und Vorlesungsvideos in einer App – komplett lokal auf deinem Rechner.
 
-[![Release](https://img.shields.io/badge/Release-1.6.0-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
+[![Release](https://img.shields.io/badge/Release-1.7.0-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe)
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel-8957e5?style=flat-square&logo=apple&logoColor=white)](#installieren)
+[![Linux](https://img.shields.io/badge/Linux-64%20Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#installieren)
 [![Sprache](https://img.shields.io/badge/Sprache-DE%20%2F%20EN-2ea44f?style=flat-square)](#-english)
 
 [🇩🇪 Deutsch](#-deutsch) · [🇬🇧 English](#-english)
@@ -29,29 +30,39 @@ Kurse, Fristen, Kalender, Noten, Postfach und Vorlesungsvideos in einer App – 
 
 **Mac**
 
-1. Programm **Terminal** öffnen, diese Zeile einfügen und Enter drücken:
+Programm **Terminal** öffnen, diese Zeile einfügen und Enter drücken:
 
-   ```bash
-   curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh) | bash
-   ```
-
-2. Fragt der Mac nach „Befehlszeilen-Entwicklerwerkzeugen“: **Abbrechen**. tu. braucht sie nicht.
+```bash
+curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
+```
 
 **Schon Version 1.5.1 auf dem Mac?** Führe die Zeile **einmal** aus. Danach aktualisiert sich tu. selbst.
 
+**Linux** (64 Bit)
+
+1. **Terminal** öffnen, diese Zeile einfügen und Enter drücken:
+
+   ```bash
+   curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
+   ```
+
+2. „curl“ fehlt? Dann nimm diese:
+
+   ```bash
+   wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
+   ```
+
 > **Offizielle Downloads:** Lade **tu.** ausschließlich über die [Releases-Seite dieses Repositories](https://github.com/ZaHando1999/tu/releases/latest) herunter.
 
-<details>
-<summary><b>Die vier Dateien im neuesten Release</b></summary>
+**Die fünf Dateien im [neuesten Release](https://github.com/ZaHando1999/tu/releases/latest)**
 
 | Datei | Wofür |
 |---|---|
 | `tu-Setup.exe` | Windows: installieren und aktualisieren |
-| `tu-clean.zip` | Programmpaket für den Mac und zum Selbst-Einrichten |
+| `tu-clean.zip` | Programmpaket für Mac und Linux und zum Selbst-Einrichten |
 | `install_mac.sh` | Mac: installieren, aktualisieren, entfernen |
+| `install_linux.sh` | Linux: installieren, aktualisieren, entfernen |
 | `version.json` | daran erkennt tu. neue Versionen |
-
-</details>
 
 ### Das kann tu.
 
@@ -63,11 +74,13 @@ Kurse, Fristen, Kalender, Noten, Postfach und Vorlesungsvideos in einer App – 
 | 🎯 **Schnitt simulieren** | Andere Note ausprobieren und den neuen Schnitt sofort sehen. |
 | 📅 **Fristen & Kalender** | Abgaben, Prüfungen und TISS-Termine, auf Wunsch mit Erinnerung. |
 | 🎥 **Vorlesungen** | tu. schreibt Videos mit, speichert die Folien und macht alles durchsuchbar. |
+| 📁 **Kursdateien** | Alle Unterlagen eines Kurses sehen, einzeln oder auf einmal laden. |
+| ⏱️ **Fokus-Runden** | 25 Minuten lernen, dein Begleiter zählt mit. Das Tagesziel wählst du. |
 | ✉️ **Postfach** | TU-Mails lesen, sortiert nach deinen Kursen. |
 | 🔐 **Angemeldet bleiben** | tu. meldet dich auf Wunsch selbst an, auch im Browser. |
 | 🤖 **KI-Apps** | Claude oder die ChatGPT-App nach deinen Kursen und Fristen fragen. |
 
-Für Bachelor, Master, Diplom und Doktorat an allen Fakultäten der TU Wien. Dazu 7 Farbthemen und 23 Begleiter.
+Für Bachelor, Master, Diplom und Doktorat an allen Fakultäten. Dazu 7 Farbthemen und 23 Begleiter.
 
 ### Einblick
 
@@ -95,12 +108,14 @@ tu. ist ein kostenloses, privates Hobbyprojekt. Du kannst es freiwillig [über K
 <details>
 <summary><b>Updates, Beenden und Entfernen</b></summary>
 
-- **Updates:** tu. schaut bei jedem Start nach. Gibt es eine neue Version, klickst du auf **Jetzt updaten**. Deine Daten bleiben.
+- **Updates:** tu. schaut bei jedem Start nach. Gibt es eine neue Version, klickst du auf **Jetzt updaten**. Den Rest macht tu. selbst,
+  ohne fremde Fenster. Deine Daten bleiben.
 - **Fenster schließen:** Unter Windows läuft tu. im Hintergrund weiter, das Symbol sitzt rechts unten neben der Uhr.
-  Rechtsklick darauf → **Beenden**. Auf dem Mac beendet das Schließen tu. ganz.
+  Rechtsklick darauf → **Beenden**. Auf dem Mac beendet das Schließen tu. ganz, unter Linux auch, wenn deine Leiste kein Symbol zeigt.
   Ändern kannst du das unter **Einstellungen → Allgemein → Fenster & Start**.
 - **Entfernen unter Windows:** Windows-Einstellungen → Apps → **tu.** → Deinstallieren.
 - **Entfernen auf dem Mac:** im Terminal `bash ~/Applications/tu/install_mac.sh --uninstall`
+- **Entfernen unter Linux:** im Terminal `bash ~/.local/share/tu/install_linux.sh --uninstall`
 - **Alle tu.-Daten löschen:** unter **Einstellungen → Erweitert → Datenschutz & Hinweise**. Transkripte, Folien, Sicherungen
   und die Sprachpakete für Transkripte (0,5 bis 1,6 GB in `~/.cache/huggingface`) bleiben. Die Browser-Erweiterung entfernst du im Browser.
 
@@ -133,6 +148,20 @@ tu. ist ein kostenloses, privates Hobbyprojekt. Du kannst es freiwillig [über K
 </details>
 
 <details>
+<summary><b>Linux: was die Zeile macht und was dein System braucht</b></summary>
+
+- Es klappt ab Ubuntu 20.04, Debian 11 oder Fedora 32 mit rund 3,5 GB freiem Speicher, mit NVIDIA-Grafikkarte 6 GB.
+- Die Zeile lädt tu., prüft die Datei, legt alles nach `~/.local/share/tu`, trägt tu. ins Anwendungsmenü ein und startet. Sie braucht
+  kein `sudo` und lässt deine Daten in Ruhe. Geht etwas schief, kommt die alte Version zurück.
+- **Eigenes Fenster:** tu. nutzt dafür GTK und WebKit deines Systems. Das klappt, wenn dort Python 3.12 läuft, zum Beispiel auf Ubuntu
+  24.04 oder Linux Mint 22: `sudo apt install python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1`. Sonst öffnet sich tu. in deinem Browser.
+- **Passwörter merken:** Dafür braucht dein System einen Schlüsselbund, zum Beispiel `gnome-keyring` oder KWallet. Ohne ihn meldest du dich
+  im Anmeldefenster selbst an.
+- **Startet tu. nicht?** In `~/.tuwel-helper/start.log` stehen alle Meldungen.
+
+</details>
+
+<details>
 <summary><b>Automatisch anmelden, auch mit 2FA</b></summary>
 
 1. **Einstellungen → Konto & Login** öffnen.
@@ -142,7 +171,7 @@ tu. ist ein kostenloses, privates Hobbyprojekt. Du kannst es freiwillig [über K
 4. Bei **2** auf **Bild wählen …**, dann **2FA einrichten**. Zeigt tu. denselben Code wie dein Handy, passt alles.
 
 **Ist das sicher?** Benutzername, Passwort und 2FA-Schlüssel liegen nur im Passwortspeicher von Windows
-(Anmeldeinformationsverwaltung) oder macOS (Schlüsselbund), nie in Dateien. tu. trägt sie nur auf der offiziellen
+(Anmeldeinformationsverwaltung), macOS oder Linux (Schlüsselbund), nie in Dateien. tu. trägt sie nur auf der offiziellen
 TU-Anmeldeseite `idp.zid.tuwien.ac.at` ein und versucht es pro Schritt nur einmal, damit dein Konto nicht gesperrt wird.
 
 > Passwort und 2FA-Schlüssel liegen damit auf demselben Gerät. Nutze das nur auf deinem eigenen Rechner mit
@@ -207,7 +236,8 @@ TUWEL-Helper/
 - Daneben liegen `_downloads/` (Updates und von der KI gespeicherte Dateien), `Kalender/` (exportierte Fristen) und deine
   Sicherung `tu-backup.json`.
 - Videos löscht tu., sobald Text und Folien fertig sind. Das spart viel Platz.
-- Abgebrochene Downloads gehen beim nächsten Mal weiter.
+- Pausierte und unterbrochene Downloads gehen dort weiter, wo sie waren, auch nach einem Neustart.
+- Hast du eine Kursdatei verändert, zum Beispiel mit Notizen im PDF, bleibt sie so. Eine neue Fassung legt tu. daneben.
 
 </details>
 
@@ -278,8 +308,9 @@ Mehr Hilfe: [SETUP_TUTORIAL.md](SETUP_TUTORIAL.md#etwas-klappt-nicht)
 </details>
 
 <details>
-<summary><b>Noch nicht getestet: Apple-Chip und Doppelstudium</b></summary>
+<summary><b>Noch nicht getestet: Linux-Desktop, Apple-Chip und Doppelstudium</b></summary>
 
+- **Linux:** Installation und alle Ausweichwege sind mit Nachbauten geprüft, noch nicht auf einem echten Linux-Desktop.
 - **Macs mit Apple-Chip (M1 und neuer):** Geprüft ist tu. auf einem Intel-Mac in einer virtuellen Maschine.
 - **Doppelstudium:** Mit echten TISS-Daten ist das noch nicht geprüft.
 
@@ -306,18 +337,27 @@ Stimmt etwas nicht, schreib bitte ein [Issue](https://github.com/ZaHando1999/tu/
 ## 🇬🇧 English
 
 **Your TU Wien studies at a glance:** courses, deadlines, calendar, grades, inbox and lecture recordings in one free app for
-Windows and Mac. Switch the language on first start or under **Settings → Appearance**.
+Windows, Mac and Linux. Switch the language on first start or under **Settings → Appearance**.
 
 **Windows 10/11:** Download and open [tu-Setup.exe](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe).
 If Windows warns you, choose **More info → Run anyway**.
 
-**Mac:** Open **Terminal**, paste this line and press Enter. If your Mac asks for “command line developer tools”, click **Cancel**.
+**Mac:** Open **Terminal**, paste this line and press Enter.
 
 ```bash
-curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh) | bash
+curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
 ```
 
 Coming from version 1.5.1 on a Mac? Run this line **once**. After that, tu. updates itself.
+
+**Linux (64-bit):** Open a terminal, paste this line and press Enter. No `curl`? Use `wget -qO-` instead of `curl -fsSL`.
+
+```bash
+curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
+```
+
+tu. opens in its own window where your system offers GTK and WebKit for Python 3.12 (for example Ubuntu 24.04), otherwise in your browser.
+To remove it, run `bash ~/.local/share/tu/install_linux.sh --uninstall`.
 
 tu. is a free, private hobby project. You can [support it on Ko-fi](https://ko-fi.com/zahando1999) if you like.
 
@@ -327,11 +367,13 @@ tu. is a free, private hobby project. You can [support it on Ko-fi](https://ko-f
 - **Quick search:** press `Ctrl+K` (Mac: `⌘K`), type two letters, press Enter.
 - **Up next:** Today shows your next deadline or exam with a countdown.
 - **Grades:** weighted average, ECTS and passed courses. **Simulate average** shows what a different grade would change.
-- **Lectures:** tu. turns recordings into text and slides on your own computer.
+- **Lectures:** tu. turns recordings into text and slides on your own computer. Pause any time and continue later, even after a restart.
+- **Course files:** see everything a course offers, get single files or all new ones at once.
+- **Focus rounds:** study for 25 minutes, your companion keeps count. The daily goal is up to you.
 - **Signed in:** tu. can sign you in, in your browser too. Passwords stay in your system’s password store.
 - **Firefox** removes the extension when it quits, so set it up again in tu. In **Safari**, turn “Allow unsigned extensions” back on
   after each time you quit.
-- **Not tested yet:** Macs with Apple silicon, and double degrees with real TISS data.
+- **Not tested yet:** a real Linux desktop, Macs with Apple silicon, and double degrees with real TISS data.
 
 Unofficial student project, not affiliated with TU Wien. If in doubt, TISS and TUWEL apply.
 
@@ -339,6 +381,16 @@ Unofficial student project, not affiliated with TU Wien. If in doubt, TISS and T
 
 ---
 
-### Hinweise & Nutzung
+## Copyright
 
-Nutzung auf eigene Verantwortung. Beachte die Nutzungsbedingungen der TU Wien und das Urheberrecht: Aufzeichnungen, Transkripte und Folien sind nur für dein eigenes Studium bestimmt. Gib sie nicht weiter und veröffentliche sie nicht.
+**© ZaHando1999 – All Rights Reserved**
+
+- **Erlaubt:** tu. privat und nicht-kommerziell kostenlos nutzen und den Link zum Release teilen.
+- **Nur mit Zustimmung:** tu. oder Teile davon weitergeben, verändert veröffentlichen, kommerziell nutzen oder die Credits entfernen.
+- Bausteine von anderen behalten ihre eigenen Lizenzen, siehe „Drittanbieter & Hinweise“ oben. Der volle Text steht in [LICENSE](LICENSE).
+
+You may use tu. for free for private, non-commercial purposes. Sharing copies, publishing changed versions, commercial use or removing
+the credits needs permission.
+
+Nutzung auf eigene Verantwortung. Beachte die Nutzungsbedingungen der TU Wien und das Urheberrecht: Aufzeichnungen, Transkripte und
+Folien sind nur für dein eigenes Studium bestimmt. Gib sie nicht weiter und veröffentliche sie nicht.

@@ -1,0 +1,56 @@
+tu. (TUWEL-Helper)
+© ZaHando1999 – All Rights Reserved
+
+Dieser Hinweis gilt ab Version 1.7.0. English version below.
+
+
+DEUTSCH
+
+Alle Rechte vorbehalten. Programm, Quelltext, Oberfläche, Grafiken und Texte von
+tu. gehören ZaHando1999.
+
+Erlaubt:
+- tu. privat und nicht-kommerziell kostenlos laden, installieren und nutzen
+- dafür eigene Sicherungskopien anlegen
+- den offiziellen Link weitergeben:
+  https://github.com/ZaHando1999/tu/releases/latest
+
+Nur mit vorheriger Zustimmung von ZaHando1999:
+- tu. oder Teile davon weitergeben, veröffentlichen oder verkaufen, auch in
+  geänderter Form
+- tu. kommerziell nutzen
+- diesen Hinweis, den Namen ZaHando1999 oder andere Credits entfernen oder ändern
+
+tu. kommt ohne Gewähr. Du nutzt es auf eigene Verantwortung. Soweit das Gesetz es
+zulässt, haftet ZaHando1999 nicht für Schäden, die durch die Nutzung entstehen.
+
+Programmteile anderer (zum Beispiel die Schrift Manrope, Python-Pakete, Browser
+und Sprachmodelle) behalten ihre eigenen Lizenzen. Dieser Hinweis gilt für sie
+nicht und schränkt sie nicht ein. Die Liste steht in README.md unter
+„Drittanbieter“, die Lizenz der Schrift in static/fonts/OFL.txt.
+
+
+ENGLISH
+
+All rights reserved. The program, source code, interface, graphics and texts of
+tu. belong to ZaHando1999.
+
+Allowed:
+- downloading, installing and using tu. free of charge for private,
+  non-commercial purposes
+- making your own backup copies for that use
+- sharing the official link:
+  https://github.com/ZaHando1999/tu/releases/latest
+
+Only with prior permission from ZaHando1999:
+- sharing, publishing or selling tu. or parts of it, including modified versions
+- using tu. commercially
+- removing or changing this notice, the name ZaHando1999 or other credits
+
+tu. comes without any warranty. You use it at your own risk. To the extent
+permitted by law, ZaHando1999 is not liable for damage caused by its use.
+
+Parts made by others (for example the Manrope typeface, Python packages, browsers
+and speech models) keep their own licences. This notice does not apply to them
+and does not restrict them. They are listed in README.md under “Drittanbieter”;
+the typeface licence is in static/fonts/OFL.txt.

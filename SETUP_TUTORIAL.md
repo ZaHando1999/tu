@@ -61,8 +61,7 @@ Du brauchst macOS 13 (Intel) oder macOS 14 (Apple-Chip) oder neuer und rund 3,5 
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
    ```
 
-3. Fragt der Mac nach „Befehlszeilen-Entwicklerwerkzeugen“: **Abbrechen**. tu. braucht sie nicht.
-4. Fragt der Mac nach Zugriff auf „Dokumente“: **Erlauben**. Dort landen deine Dateien.
+3. Fragt der Mac nach Zugriff auf „Dokumente“: **Erlauben**. Dort landen deine Dateien.
 
 **Schon Version 1.5.1?** Führe die Zeile **einmal** aus. Ab 1.6.0 aktualisiert sich tu. selbst.
 
@@ -96,6 +95,61 @@ etwas schief, kommt die vorherige Version zurück.
 - **Tasten:** **Cmd+K** Schnellsuche, **Cmd+1** bis **Cmd+6** Bereiche, **Cmd+,** Einstellungen.
 - **Entfernen:** `bash ~/Applications/tu/install_mac.sh --uninstall`. Einstellungen und Transkripte bleiben.
 - **Intel-Mac:** Transkripte rechnet der Prozessor. Das dauert länger als auf einem Apple-Chip.
+
+</details>
+
+### Linux
+
+Es klappt ab Ubuntu 20.04, Debian 11 oder Fedora 32 (64 Bit) mit rund 3,5 GB freiem Speicher, mit NVIDIA-Grafikkarte 6 GB.
+
+1. **Terminal** öffnen.
+2. Diese Zeile einfügen und Enter drücken:
+
+   ```bash
+   curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
+   ```
+
+3. Steht dort „curl: command not found“, nimm stattdessen diese:
+
+   ```bash
+   wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
+   ```
+
+4. Fragt dein System nach dem Passwort für den **Schlüsselbund**: eingeben. Dort merkt sich tu. später deine Anmeldung.
+
+tu. steht danach im Anwendungsmenü.
+
+<details>
+<summary><b>Was die Zeile macht</b></summary>
+
+Sie lädt tu., vergleicht die Prüfsumme, legt alles nach `~/.local/share/tu`, trägt tu. ins Anwendungsmenü ein und startet. Sie braucht kein
+`sudo` und lässt deine Daten in Ruhe. Geht etwas schief oder brichst du mit **Strg+C** ab, kommt die vorherige Version zurück.
+
+- **Anderer Ordner:** am Ende `| bash -s -- --target "/Pfad/zum/Ordner"` statt `| bash`.
+- **Aus dem ZIP:** [`tu-clean.zip`](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) entpacken und im Ordner `tu` `bash install_linux.sh` starten.
+
+</details>
+
+<details>
+<summary><b>Eigenes Fenster oder Browser</b></summary>
+
+tu. öffnet ein eigenes Fenster, wenn dein System GTK und WebKit für Python 3.12 mitbringt. Auf Ubuntu 24.04 und Linux Mint 22 geht das so:
+
+```bash
+sudo apt install python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1
+```
+
+Sonst öffnet sich tu. in deinem Browser, bei Chrome, Chromium, Edge und Brave als Fenster ohne Adresszeile. Alles andere ist gleich.
+Schließt du die letzte tu.-Seite, beendet sich tu. Zeigt deine Leiste das tu.-Symbol, läuft es dort weiter.
+
+</details>
+
+<details>
+<summary><b>Beenden, Symbol, Entfernen</b></summary>
+
+- **Beenden:** Fenster schließen. Zeigt deine Leiste das tu.-Symbol, läuft tu. dort weiter, bis du es per Rechtsklick → **Beenden** schließt.
+- **Kein Symbol?** GNOME zeigt von sich aus keine. Die Erweiterung „AppIndicator“ rüstet das nach, Ubuntu hat sie schon.
+- **Entfernen:** `bash ~/.local/share/tu/install_linux.sh --uninstall`. Einstellungen und Transkripte bleiben.
 
 </details>
 
@@ -178,7 +232,7 @@ löscht die gespeicherte Anmeldung.
 <details>
 <summary><b>Ist das sicher?</b></summary>
 
-- Benutzername, Passwort und 2FA-Schlüssel liegen nur im Passwortspeicher von Windows (Anmeldeinformationsverwaltung) oder macOS
+- Benutzername, Passwort und 2FA-Schlüssel liegen nur im Passwortspeicher von Windows (Anmeldeinformationsverwaltung), macOS oder Linux
   (Schlüsselbund), nie in Dateien, Protokollen oder Sicherungen.
 - tu. trägt sie nur auf `idp.zid.tuwien.ac.at` ein, pro Schritt höchstens einmal. Meldet die TU einen Fehler, hört tu. auf, damit
   dein Konto nicht gesperrt wird.
@@ -323,7 +377,9 @@ Oben stehen **Notenschnitt**, **bestandene LVAs** und dein **ECTS-Fortschritt** 
 
 ## Fristen und Erinnerungen
 
-- **Heute** zeigt ganz oben, was als Nächstes ansteht, mit Countdown. **25 Min. Fokus** startet einen Lern-Timer.
+- **Heute** zeigt ganz oben, was als Nächstes ansteht, mit Countdown. Ein Klick auf die Figur zeigt Anmeldung, laufende Downloads und
+  ungelesene Kurs-Mails.
+- **25 Min. Fokus** startet einen Lern-Timer. Jede volle Runde zählt: Verlauf, Meilensteine und dein Tagesziel stehen unter **Begleiter**.
 - **Fristen** sortierst du nach **Zeit** oder **Fach**. **In Kalender speichern** legt eine Datei für Outlook, Apple oder Google
   Kalender an.
 - **Erinnerungen:** **Einstellungen → Allgemein → Benachrichtigungen**. Dort stellst du ein, wie früh tu. an Abgaben erinnert und ob
@@ -346,8 +402,32 @@ Mitteilungen erscheinen dort unter dem Namen „Skripteditor“. Erlaube sie unt
 3. **Ansehen** zeigt Text und Folien nebeneinander. Ein Klick auf eine Folie springt zum passenden Satz.
 4. **Lernen** macht daraus Lernkarten für Anki oder einen Lernzettel.
 
-Daneben zeigt **Bewertungen** deine Punkte im Kurs, **Dateien** lädt alle Unterlagen auf deinen Rechner. **VoWi ↗** öffnet das Wiki
-der Fachschaft Informatik, ein- und ausschalten kannst du das unter **Einstellungen → Aussehen**.
+Neben jeder Aufzeichnung steht, wie weit sie ist, in der Kursliste zum Beispiel **3/8** für drei fertige von acht.
+
+- **Pausieren**, **Fortsetzen** und **✕** (abbrechen) stehen direkt daneben, nach einem Fehler **Erneut versuchen**.
+- Schließt du tu. mittendrin, fragt es beim nächsten Start: **Fortsetzen** macht an derselben Stelle weiter, **Verwerfen** räumt auf.
+
+**Dateien** zeigt alle Unterlagen des Kurses, gegliedert wie in TUWEL:
+
+- **Alle neuen laden** holt, was dir fehlt. Oder du klickst bei einer Datei auf **Laden** oder hakst mehrere an.
+- **✓ Geladen** liegt schon auf deinem Rechner, **Öffnen** genügt. **Neue Fassung** heißt: In TUWEL gibt es eine neuere.
+- tu. merkt sich die Liste. **Aktualisieren** schaut in TUWEL nach.
+- Hast du eine Datei verändert, zum Beispiel mit Notizen im PDF, bleibt sie so. Eine neue Fassung kommt daneben.
+
+**Bewertungen** zeigt deine Punkte im Kurs. **VoWi ↗** öffnet das Wiki der Fachschaft Informatik, ein- und ausschalten kannst du das unter
+**Einstellungen → Aussehen**.
+
+<details>
+<summary><b>In English: recordings and files</b></summary>
+
+- **Courses → Recordings:** Tick videos or choose **Select all new**, then **Create transcript**. Every recording shows how far along it is.
+  **Pause**, **Resume** and **✕** (cancel) are right next to it.
+- If you close tu. in the middle, it asks on the next start: **Resume** continues where it stopped, **Discard** cleans up.
+- **Courses → Files:** **Get all new files** gets what you are missing. Or click **Get** next to one file, or tick several.
+- **✓ Saved** is already on your computer. **New version** means TUWEL has a newer one. **Refresh** checks again.
+- If you changed a file yourself, for example by adding notes to a PDF, it stays that way. A new version is saved next to it.
+
+</details>
 
 <details>
 <summary><b>Lernkarten in Anki öffnen</b></summary>
@@ -452,7 +532,7 @@ Kann tu. eine Datei nicht lesen, ändert es nichts und zeigt dir den Text zum Ei
 | Claude Code | tu. ruft `claude mcp add --scope user` auf, prüfen mit `/mcp` |
 | ChatGPT-App & Codex | `~/.codex/config.toml` |
 | Antigravity | `~/.gemini/config/mcp_config.json` |
-| Zed | Windows: `%APPDATA%\Zed\settings.json` · Mac: `~/.config/zed/settings.json` |
+| Zed | Windows: `%APPDATA%\Zed\settings.json` · Mac und Linux: `~/.config/zed/settings.json` |
 | Continue | trägst du selbst ein: **Text kopieren**, dann in `~/.continue/config.yaml` einfügen |
 
 Bei ChatGPT steht `tuwel-helper` danach unter Einstellungen → **MCP servers**. Welche Abos das erlauben, legt OpenAI fest.
@@ -495,16 +575,21 @@ geöffnet hast. Draußen bleiben Videos, Dateien über 50 MB und alle Zugangsdat
 ## Updates
 
 tu. schaut bei jedem Start nach. Gibt es eine neue Version, klickst du auf **Jetzt updaten**. tu. lädt sie, prüft sie und startet neu.
-Deine Daten bleiben. Was neu ist, steht unter **TU-Konto → Neu in tu.**
+Andere Fenster gehen dabei nicht auf. Deine Daten bleiben. Was neu ist, steht unter **TU-Konto → Neu in tu.**
 
 <details>
 <summary><b>Gut zu wissen</b></summary>
 
+- **Windows:** Während der Installation zeigt ein kleines tu.-Fenster, dass etwas geschieht. Danach öffnet sich tu. von selbst.
+- **Mac und Linux:** tu. richtet die neue Version ein, solange es noch offen ist. Danach ist es nur kurz weg. Bis dahin kannst du abbrechen.
+- Klappt etwas nicht, sagt dir tu. den Grund und bietet einen neuen Versuch an. Auf Mac und Linux läuft dann einfach die bisherige Version weiter.
+- **Beim Wechsel auf 1.7.0** gilt noch der alte Ablauf: tu. schließt sich, und es dauert kurz, bis wieder etwas zu sehen ist.
 - Ohne Internet oder wenn GitHub nicht erreichbar ist, kannst du tu. normal nutzen.
 - **Mac mit 1.5.1:** Der Knopf öffnet dort noch das ZIP. Führe stattdessen einmal die Zeile aus [Installieren](#mac) aus, danach
   geht es von selbst.
 - Selbst nachsehen: **Einstellungen → Erweitert → Updates & Hilfe → Jetzt prüfen**.
-- Startest du tu. aus einem Git-Projekt oder darf es seinen Ordner nicht ändern, öffnet es auf dem Mac nur das ZIP.
+- Startest du tu. aus einem Git-Projekt oder darf es seinen Ordner nicht ändern, kann es sich nicht selbst erneuern. Auf dem Mac zeigt es
+  dann eine Zeile fürs Terminal, unter Linux steht ein Hinweis bei **Jetzt prüfen**.
 
 </details>
 
@@ -515,8 +600,10 @@ Deine Daten bleiben. Was neu ist, steht unter **TU-Konto → Neu in tu.**
 | Problem | Lösung |
 |---|---|
 | Fenster bleibt leer (Windows) | „Microsoft Edge WebView2 Runtime“ installieren. Notlösung: `.venv\Scripts\python.exe desktop.py --browser` im Programmordner öffnet tu. im Browser |
-| tu. startet nicht | Windows: `Start_Windows.bat debug`, Mac: `Start_Mac.command`. Beide zeigen alle Meldungen |
-| Anmeldefenster öffnet sich nicht | kurz warten, tu. lädt den Browser dafür bei Bedarf nach. Hilft das nicht, tu. noch einmal installieren, deine Daten bleiben |
+| tu. startet nicht | Windows: `Start_Windows.bat debug`, Mac: `Start_Mac.command`. Beide zeigen alle Meldungen. Linux: `~/.tuwel-helper/start.log` |
+| Anmeldefenster öffnet sich nicht | kurz warten, tu. lädt den Browser dafür bei Bedarf nach. Hilft das nicht, tu. noch einmal installieren, deine Daten bleiben. Linux: Chrome oder Chromium installieren (nicht aus dem Snap-Store) |
+| tu. merkt sich nichts (Linux) | Schlüsselbund entsperren, dann **Einstellungen → Konto & Login → Erneut versuchen**. Fehlt er ganz: `gnome-keyring` installieren und neu am Rechner anmelden |
+| Keine Mitteilungen (Linux) | `libnotify` installieren (Ubuntu und Debian: `libnotify-bin`) |
 | „Ordner liegt zu tief“ (Windows) | tu. in einen kurzen Ordner wie `C:\tu` verschieben, darin den Unterordner `.venv` löschen und neu starten |
 | Kalender nimmt den Link nicht | den ganzen Link aus TISS kopieren, sonst dort einen neuen erzeugen |
 | Keine Zeugnisse | **Alle TISS-Tabellen anzeigen** oder **In TISS öffnen** |
@@ -530,7 +617,8 @@ Deine Daten bleiben. Was neu ist, steht unter **TU-Konto → Neu in tu.**
 **Fehler melden:** **Einstellungen → Erweitert → Fehlerbericht → Exportieren** speichert eine Datei ohne Namen, Noten und Passwörter.
 Protokolle liegen in `~/.tuwel-helper` (Endung `.log`). Sieh sie vor dem Weitergeben auf persönliche Daten durch.
 
-**Noch nicht getestet:** Macs mit Apple-Chip und Doppelstudien mit echten TISS-Daten. Stimmt etwas nicht, schreib bitte ein Issue.
+**Noch nicht getestet:** ein echter Linux-Desktop, Macs mit Apple-Chip und Doppelstudien mit echten TISS-Daten. Stimmt etwas nicht, schreib
+bitte ein Issue.
 
 ---
 
@@ -565,8 +653,8 @@ Fehlt etwas oder bricht whisper.cpp ab, macht tu. mit faster-whisper weiter.
 .venv/Scripts/python tools/build_setup.py --release-url https://github.com/<konto>/<repo>/releases/latest/download
 ```
 
-- Das baut alle vier Dateien: `tu-Setup.exe`, `tu-clean.zip`, `install_mac.sh` und `version.json`. Mit `--out <Ordner>` landen sie dort
-  statt in `dist/`.
+- Das baut alle fünf Dateien: `tu-Setup.exe`, `tu-clean.zip`, `install_mac.sh`, `install_linux.sh` und `version.json`. Mit `--out <Ordner>`
+  landen sie dort statt in `dist/`.
 - Lade sie gemeinsam in ein Release, das weder Entwurf noch Vorabversion ist. Sonst zeigt `latest` weiter auf das vorige.
 - Für das Setup brauchst du [Inno Setup](https://jrsoftware.org/isdl.php) ab 6.3. Ohne baut das Skript einen einfacheren Installer.
 - Nur das ZIP: `tools/pack_clean.py`.
