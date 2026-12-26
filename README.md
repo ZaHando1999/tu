@@ -23,17 +23,17 @@ TUWEL, TISS, Postfach, Fristen, Noten und Vorlesungsaufzeichnungen – in einer 
 <a id="download-tu"></a>
 ## Download tu.
 
-**Wähle dein Betriebssystem und lade genau die passende Datei herunter.** Du brauchst kein GitHub-Konto und musst den Quellcode nicht herunterladen.
+**Wähle dein Betriebssystem.** Du brauchst kein GitHub-Konto und musst den Quellcode nicht herunterladen.
 
-| Dein Gerät | Richtiger Download | Danach |
+| Dein Gerät | Empfohlener Weg | Danach |
 |---|---|---|
 | **Windows 10 / 11** | [**tu-Setup.exe herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Datei im Download-Ordner öffnen und den Installationsassistenten durchlaufen. |
-| **macOS (Intel / Apple-Chip)** | [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | ZIP entpacken. Am einfachsten installierst du anschließend mit einem einzigen Terminal-Befehl – siehe [macOS](#macos). |
-| **Linux (64 Bit)** | [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Empfohlen: ein Installationsbefehl im Terminal – siehe [Linux](#linux). Das ZIP ist die manuelle Alternative. |
+| **macOS (Intel / Apple-Chip)** | [**Terminal-Befehl kopieren**](#macos) | Einen Befehl im Terminal ausführen – lädt das Paket herunter und richtet alles automatisch ein. |
+| **Linux (64 Bit)** | [**Terminal-Befehl kopieren**](#linux) | Einen Befehl im Terminal ausführen – lädt das Paket herunter und richtet alles automatisch ein. |
 
-**Noch einfacher:** [Alle Downloads der neuesten Version öffnen](https://github.com/ZaHando1999/tu/releases/latest). Die Links oben führen direkt zu den benötigten Dateien. Auf GitHub musst du nicht auf **Code → Download ZIP** klicken: Das wäre der Quellcode, nicht das fertige Programm.
+**Alle Dateien auf einen Blick:** [Neueste Version auf GitHub Releases öffnen](https://github.com/ZaHando1999/tu/releases/latest). Klicke auf GitHub nicht auf **Code → Download ZIP**: Das wäre der Quellcode, nicht das fertige Programm.
 
-> **Wichtig:** Für macOS und Linux gibt es derzeit keinen separaten `.dmg`-, `.deb`- oder `.AppImage`-Installer. Verwende dort das ZIP-Paket oder den beschriebenen Installationsbefehl.
+> **Wichtig:** Für macOS und Linux gibt es derzeit keinen separaten `.dmg`-, `.deb`- oder `.AppImage`-Installer. Verwende dort am besten den Installationsbefehl unten oder als manuelle Alternative `tu-clean.zip`.
 
 ---
 
@@ -61,8 +61,6 @@ TUWEL, TISS, Postfach, Fristen, Noten und Vorlesungsaufzeichnungen – in einer 
 ---
 
 ## Installation
-
-Die Downloads oben sind die direkten Links zu den fertigen Dateien. Hier steht Schritt für Schritt, was du nach dem Download machen musst.
 
 ### Windows
 
@@ -114,8 +112,9 @@ Voraussetzungen: macOS 13 oder neuer auf Intel-Macs, macOS 14 oder neuer auf Mac
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
    ```
 
-3. Warte, bis Download und Einrichtung abgeschlossen sind. Das Skript lädt das aktuelle Paket, prüft den Download, installiert tu. unter `~/Applications/tu` und startet die App.
+3. Warte, bis Download und Einrichtung abgeschlossen sind. Das Skript lädt das aktuelle Paket, prüft den Download, installiert tu. unter `~/Documents/tu` und startet die App.
 4. Fragt macOS nach Zugriff auf **Dokumente**, wähle **Erlauben**. Dort kann tu. Studienunterlagen und Transkriptionsdateien ablegen.
+5. Für das Dock: Rechtsklick auf das `tu.`-Symbol → **Optionen → Im Dock behalten**.
 
 Das Skript benötigt kein `sudo` und sollte kein Administratorpasswort verlangen. Bei einem fehlgeschlagenen Update wird die vorherige Version wiederhergestellt. Einstellungen und Studieninhalte bleiben bei einem normalen Update erhalten.
 
@@ -127,38 +126,37 @@ Das Skript benötigt kein `sudo` und sollte kein Administratorpasswort verlangen
 1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
 2. Öffne die ZIP-Datei im Ordner **Downloads**. macOS entpackt sie.
 3. Lege den entpackten Ordner `tu` zum Beispiel in **Dokumente**.
-4. Öffne den Ordner `tu` und doppelklicke auf **`tu..app`**.
-5. Blockiert macOS den Start mit dem Hinweis, dass der Entwickler nicht verifiziert werden kann, öffne **Systemeinstellungen → Datenschutz & Sicherheit**. Wähle im Sicherheitsbereich **Dennoch öffnen** / **Open Anyway**, sofern macOS diese Option anbietet. Bestätige die Rückfrage und öffne `tu..app` erneut.
+4. Öffne den Ordner `tu` und starte die App (über `tu..app` oder `Start_Mac.command`).
+5. Blockiert macOS den Start mit dem Hinweis, dass der Entwickler nicht verifiziert werden kann, öffne **Systemeinstellungen → Datenschutz & Sicherheit**. Wähle im Sicherheitsbereich **Dennoch öffnen** / **Open Anyway**, sofern macOS diese Option anbietet. Bestätige die Rückfrage und starte die App erneut.
 6. Lass die App im Ordner `tu`. Du kannst einen Alias im Programme-Ordner anlegen, aber verschiebe die App selbst nicht aus ihrem Ordner.
 
-**Sicherheitshinweis:** Hebe die Gatekeeper-Sperre nur auf, wenn du das ZIP direkt aus den offiziellen Releases dieses Repositories geladen hast und der Quelle vertraust. Deaktiviere Gatekeeper nicht systemweit und entferne nicht pauschal Quarantäneattribute. Die Schaltfläche **Dennoch öffnen** wird erst nach einem blockierten Startversuch angezeigt und ist nicht bei jeder Art von Fehlermeldung verfügbar. Siehe Apples [Anleitung zum sicheren Öffnen von Apps](https://support.apple.com/en-us/102445).
+**Hinweis zu Browser-Downloads:** Über den Browser geladene ZIP-Pakete versieht macOS mit einem Quarantäne-Vermerk; je nach macOS-Version wird **Dennoch öffnen** nicht bei jeder Fehlermeldung angeboten. Falls der Start aus dem ZIP scheitert, verwende stattdessen die empfohlene Terminal-Installation oben. Deaktiviere Gatekeeper nicht systemweit. Siehe Apples [Anleitung zum sicheren Öffnen von Apps](https://support.apple.com/en-us/102445).
 
 </details>
 
 <details>
-<summary><b>macOS: Wenn die App nicht startet oder „Dennoch öffnen“ fehlt</b></summary>
+<summary><b>macOS: Wenn die App nicht startet oder ein Warndialog ohne „Dennoch öffnen“ erscheint</b></summary>
 
-1. Versuche `tu..app` einmal zu öffnen und lies den vollständigen Wortlaut der Warnung.
-2. Öffne unmittelbar danach **Systemeinstellungen → Datenschutz & Sicherheit** und prüfe den Sicherheitsbereich. Wenn **Dennoch öffnen** nicht angeboten wird, kann es sich um einen anderen Fehler handeln – etwa eine beschädigte oder unvollständige App.
-3. Prüfe, ob das Paket aus den offiziellen Releases stammt und vollständig entpackt wurde. Entferne nicht blind Sicherheitsattribute und deaktiviere Gatekeeper nicht.
-4. Für eine Diagnose kannst du diese Befehle im Terminal ausführen:
+1. Prüfe zuerst, ob in **Systemeinstellungen → Datenschutz & Sicherheit** im Bereich *Sicherheit* die Schaltfläche **Dennoch öffnen** erscheint. Falls nicht (oder wenn nur ein leerer Warndialog mit „OK“ erscheint), handelt es sich meist um einen Startfehler statt um Gatekeeper.
+2. Starte `Start_Mac.command` direkt im Terminal und prüfe das Startprotokoll, um die echte Fehlermeldung zu sehen (Passe den Pfad an, falls du woanders installiert hast):
 
    ```bash
-   APP="$HOME/Applications/tu/tu..app"
+   cat ~/.tuwel-helper/start.log 2>/dev/null || true
+   cd "$HOME/Documents/tu"
+   bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
+   ```
+
+3. Falls macOS das App-Bundle selbst blockiert, kannst du Dateiattribute, Gatekeeper-Bewertung und Signatur ohne Änderung an Sicherheitseinstellungen so prüfen:
+
+   ```bash
+   ls -la "$HOME/Documents/tu"
+   APP="$HOME/Documents/tu/tu..app"
    xattr -lr "$APP"
    spctl --assess --type execute --verbose=4 "$APP"
    codesign --verify --deep --strict --verbose=2 "$APP"
    ```
 
-   Diese Befehle prüfen Dateiattribute, Gatekeeper-Bewertung und Signatur. Sie ändern keine Sicherheitseinstellungen. Bei einer ZIP-Installation musst du `APP` auf den tatsächlichen Pfad zu `tu..app` setzen.
-5. Wenn `Start_Mac.command` vorhanden ist, kannst du die Startausgabe so protokollieren (den ersten Pfad bei Bedarf an deinen Installationsort anpassen):
-
-   ```bash
-   cd "$HOME/Applications/tu"
-   bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
-   ```
-
-6. Hänge den genauen Warntext und – falls vorhanden – `tu-start-debug.log` an ein [GitHub-Issue](https://github.com/ZaHando1999/tu/issues) an. Entferne vorher persönliche Pfade oder private Informationen aus Logs.
+4. Hänge den genauen Warntext und `tu-start-debug.log` an ein [GitHub-Issue](https://github.com/ZaHando1999/tu/issues) an. Entferne vorher persönliche Pfade oder private Informationen aus den Logs.
 
 </details>
 
@@ -269,7 +267,7 @@ Die Sprache und das Aussehen kannst du beim ersten Start oder später unter **Ei
 - **macOS deinstallieren:**
 
   ```bash
-  bash ~/Applications/tu/install_mac.sh --uninstall
+  bash ~/Documents/tu/install_mac.sh --uninstall
   ```
 
 - **Linux deinstallieren:**
@@ -408,7 +406,7 @@ Mehr dazu: [KI-Apps verbinden](SETUP_TUTORIAL.md#ki-apps-verbinden).
 | **Pfad unter Windows zu lang** | Bei der ZIP-Version einen kurzen Ordner wie `C:\tu` verwenden. |
 | **Linux: natives Fenster fehlt** | Installiere die passenden GTK-/WebKit-Pakete oder verwende tu. im Browser. |
 
-Unter **Einstellungen → Erweitert → Fehlerbericht** kannst du einen anonymisierten Fehlerbericht erstellen. Er enthält laut App keine Namen, Noten oder Passwörter. Linux-Startprotokolle liegen unter `~/.tuwel-helper/start.log`.
+Unter **Einstellungen → Erweitert → Fehlerbericht** kannst du einen anonymisierten Fehlerbericht erstellen. Er enthält laut App keine Namen, Noten oder Passwörter. Startprotokolle liegen unter `~/.tuwel-helper/start.log`.
 
 Weitere Hilfe: [SETUP_TUTORIAL.md – Etwas klappt nicht?](SETUP_TUTORIAL.md#etwas-klappt-nicht) · [GitHub-Issues](https://github.com/ZaHando1999/tu/issues)
 
@@ -443,15 +441,15 @@ Wenn du einen Fehler findest oder eine der genannten Umgebungen testest, ist ein
 
 ### Download tu.
 
-Choose your operating system and use the direct download link. You do not need a GitHub account or any programming tools.
+Choose your operating system. You do not need a GitHub account, Git, or programming tools.
 
-| Your device | Download | Next step |
+| Your device | Recommended | Next step |
 |---|---|---|
-| **Windows 10 / 11** | [**Download tu-Setup.exe**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Open the file and follow the setup wizard. |
-| **macOS (Intel / Apple silicon)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Extract it and follow the [macOS installation steps](#macos-1). |
-| **Linux (64-bit)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Use the [Linux installation steps](#linux-1), or install with one Terminal command. |
+| **Windows 10 / 11** | [**Download tu-Setup.exe**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Open the file in Downloads and follow the setup wizard. |
+| **macOS (Intel / Apple silicon)** | [**Copy Terminal command**](#macos-1) | Run one command in Terminal – downloads and sets everything up automatically. |
+| **Linux (64-bit)** | [**Copy Terminal command**](#linux-1) | Run one command in a terminal – downloads and sets everything up automatically. |
 
-[**See all files in the latest release**](https://github.com/ZaHando1999/tu/releases/latest). Do not click **Code → Download ZIP**: that downloads source code, not the app. There is currently no separate `.dmg`, `.deb` or `.AppImage` installer.
+[**See all files in the latest release**](https://github.com/ZaHando1999/tu/releases/latest). Do not click **Code → Download ZIP**: that downloads source code, not the ready-to-use app. There is currently no separate `.dmg`, `.deb`, or `.AppImage` installer; use the Terminal command below or `tu-clean.zip` as the manual alternative.
 
 **tu.** brings your TU Wien student life together: courses, deadlines, grades, exams, university mail and lecture recordings in one desktop app. It runs on your computer without telemetry or analytics. This is an independent student project and is not affiliated with TU Wien.
 
@@ -471,19 +469,7 @@ Choose your operating system and use the direct download link. You do not need a
 
 ---
 
-## Download & installation
-
-Choose your operating system and download the file shown below. You do not need a GitHub account, Git or programming tools.
-
-| Your device | Correct download | What to do next |
-|---|---|---|
-| **Windows 10 / 11** | [**Download tu-Setup.exe**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Open the file in Downloads and follow the setup wizard. |
-| **macOS (Intel / Apple silicon)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Extract the ZIP. The recommended installer uses one Terminal command; see [macOS](#macos-1). |
-| **Linux (64-bit)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | The recommended installer uses one Terminal command; see [Linux](#linux-1). The ZIP is the manual alternative. |
-
-[**Open all downloads for the latest version**](https://github.com/ZaHando1999/tu/releases/latest). The links above go straight to the required files. Do not choose **Code → Download ZIP** on the repository page: that is source code, not the ready-to-use app.
-
-There is currently no separate `.dmg`, `.deb` or `.AppImage` installer. macOS and Linux use the shared ZIP package or the installation command below.
+## Installation
 
 ### Windows
 
@@ -526,8 +512,9 @@ Requirements: macOS 13 or later on Intel Macs; macOS 14 or later on Macs with an
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
    ```
 
-3. Wait for setup to finish. The script downloads the latest package, checks the download, installs tu. into `~/Applications/tu` and starts the app.
+3. Wait for setup to finish. The script downloads the latest package, checks the download, installs tu. into `~/Documents/tu` and starts the app.
 4. When macOS asks for access to **Documents**, select **Allow**. tu. can store study materials and transcription files there.
+5. For the Dock: right-click the `tu.` icon → **Options → Keep in Dock**.
 
 The script does not use `sudo` and should not ask for an administrator password. If an update fails, the previous version is restored. Normal updates preserve your settings and study data.
 
@@ -539,38 +526,37 @@ The script does not use `sudo` and should not ask for an administrator password.
 1. Download [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
 2. Open the ZIP file in **Downloads**. macOS extracts it.
 3. Move the extracted `tu` folder to **Documents**, for example.
-4. Open the `tu` folder and double-click **`tu..app`**.
-5. If macOS blocks the app because the developer cannot be verified, open **System Settings → Privacy & Security**. Under Security, select **Open Anyway**, if macOS offers it. Confirm and open `tu..app` again.
+4. Open the `tu` folder and start the app (via `tu..app` or `Start_Mac.command`).
+5. If macOS blocks the app because the developer cannot be verified, open **System Settings → Privacy & Security**. Under Security, select **Open Anyway**, if macOS offers it. Confirm and open the app again.
 6. Keep the app inside the `tu` folder. You can create an alias in Applications, but do not move the app bundle itself out of its folder.
 
-Only override Gatekeeper if the ZIP came directly from this repository's official Releases page and you trust the source. Do not disable Gatekeeper globally or remove quarantine attributes indiscriminately. **Open Anyway** appears after a blocked launch attempt and is not available for every kind of error. See Apple's guide to [safely opening apps on Mac](https://support.apple.com/en-us/102445).
+**Note on browser downloads:** macOS marks ZIP files downloaded in a browser with a quarantine attribute, and **Open Anyway** is not offered for every type of error. If launching from the ZIP fails, use the recommended Terminal command above instead. Do not disable Gatekeeper globally. See Apple's guide to [safely opening apps on Mac](https://support.apple.com/en-us/102445).
 
 </details>
 
 <details>
 <summary><b>macOS troubleshooting</b></summary>
 
-1. Try to open `tu..app` once and read the complete warning.
-2. Immediately check **System Settings → Privacy & Security**. If **Open Anyway** is not offered, the problem may be a different error, such as a damaged or incomplete app.
-3. Make sure the package came from the official release and was fully extracted. Do not blindly remove security attributes or disable Gatekeeper.
-4. For diagnosis, run these commands in Terminal:
+1. First check **System Settings → Privacy & Security** under *Security* to see whether **Open Anyway** is offered. If it is not shown (or you only see an empty warning dialog with "OK"), it is usually a startup error rather than Gatekeeper.
+2. Run `Start_Mac.command` directly in Terminal and check the startup log to capture the actual error output (adjust the path if you installed somewhere else):
 
    ```bash
-   APP="$HOME/Applications/tu/tu..app"
+   cat ~/.tuwel-helper/start.log 2>/dev/null || true
+   cd "$HOME/Documents/tu"
+   bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
+   ```
+
+3. If macOS blocks the app bundle itself, you can inspect file attributes, Gatekeeper assessment and the code signature without changing any security settings:
+
+   ```bash
+   ls -la "$HOME/Documents/tu"
+   APP="$HOME/Documents/tu/tu..app"
    xattr -lr "$APP"
    spctl --assess --type execute --verbose=4 "$APP"
    codesign --verify --deep --strict --verbose=2 "$APP"
    ```
 
-   These commands inspect file attributes, Gatekeeper assessment and the code signature. They do not change security settings. For a ZIP installation, set `APP` to the actual path of `tu..app`.
-5. If `Start_Mac.command` is present, capture its output (adjust the folder path if you installed somewhere else):
-
-   ```bash
-   cd "$HOME/Applications/tu"
-   bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
-   ```
-
-6. Attach the exact warning and, if available, `tu-start-debug.log` to a [GitHub issue](https://github.com/ZaHando1999/tu/issues). Remove personal paths or private information from logs first.
+4. Attach the exact warning and `tu-start-debug.log` to a [GitHub issue](https://github.com/ZaHando1999/tu/issues). Remove personal paths or private information from logs first.
 
 </details>
 
@@ -667,7 +653,7 @@ If these packages are missing, or you use another distribution, tu. opens in you
 - **Uninstall on macOS:**
 
   ```bash
-  bash ~/Applications/tu/install_mac.sh --uninstall
+  bash ~/Documents/tu/install_mac.sh --uninstall
   ```
 
 - **Uninstall on Linux:**
@@ -798,7 +784,7 @@ More information: [Connect AI apps](SETUP_TUTORIAL.md#ki-apps-verbinden).
 | **“Session expired”** | Click **Sign in with TU** again. |
 | **Blank window on Windows** | Check the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) and restart tu. |
 | **SmartScreen blocks the installer** | Verify the download source. For a standard SmartScreen reputation warning, select **More info → Run anyway**. If Smart App Control or device management blocks it completely, contact the device administrator. |
-| **macOS blocks the app** | Read the full warning. For a Gatekeeper warning, **System Settings → Privacy & Security → Open Anyway** may be available. See the [macOS troubleshooting steps](#macos). |
+| **macOS blocks the app** | Read the full warning. For a Gatekeeper warning, **System Settings → Privacy & Security → Open Anyway** may be available. See the [macOS troubleshooting steps](#macos-1). |
 | **Automatic sign-in fails** | Compare the 2FA code with your phone, check the system date and time, and save your credentials again after a password change. |
 | **TISS calendar is empty** | Generate a new calendar link in TISS and enter it again. Treat the link as private. |
 | **No lecture videos** | Check whether the course provides recordings in TUWEL. |
@@ -806,7 +792,7 @@ More information: [Connect AI apps](SETUP_TUTORIAL.md#ki-apps-verbinden).
 | **Windows path is too long** | For the ZIP version, use a short folder such as `C:\tu`. |
 | **No native window on Linux** | Install the appropriate GTK/WebKit packages or use tu. in your browser. |
 
-Under **Settings → Advanced → Error report**, you can create an anonymised report. According to the app, it excludes names, grades and passwords. Linux startup logs are stored at `~/.tuwel-helper/start.log`.
+Under **Settings → Advanced → Error report**, you can create an anonymised report. According to the app, it excludes names, grades and passwords. Startup logs are stored at `~/.tuwel-helper/start.log`.
 
 More help: [SETUP_TUTORIAL.md – Something not working?](SETUP_TUTORIAL.md#etwas-klappt-nicht) · [GitHub Issues](https://github.com/ZaHando1999/tu/issues)
 
