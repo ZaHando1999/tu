@@ -49,7 +49,7 @@ Lokale Desktop-App für die TU Wien – TUWEL, TISS, Postfach und Vorlesungsvide
 Im **Terminal** ausführen:
 
 ```bash
-curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh) | bash
+curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
 ```
 
 *(Falls du noch von Version 1.5.1 kommst: diese Zeile einmal ausführen, danach laufen Updates direkt über die App.)*
@@ -59,13 +59,13 @@ curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_m
 Im **Terminal** ausführen:
 
 ```bash
-curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh) | bash
+curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
 ```
 
 Kein `curl` installiert? Dann:
 
 ```bash
-wget -qO- [https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh) | bash
+wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
 ```
 
 > **Hinweis:** Lade tu. nur über die [Releases-Seite dieses Repositories](https://github.com/ZaHando1999/tu/releases/latest).
@@ -313,7 +313,7 @@ A local desktop app for TU Wien students. It brings TUWEL, TISS, your university
 **macOS:** Run in **Terminal**:
 
 ```bash
-curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh) | bash
+curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
 ```
 
 *(Updating from 1.5.1 on Mac? Run this once; future updates work from inside the app.)*
@@ -321,7 +321,7 @@ curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_m
 **Linux (64-bit):** Run in a terminal (use `wget -qO-` instead of `curl -fsSL` if `curl` isn't installed):
 
 ```bash
-curl -fsSL [https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh](https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh) | bash
+curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
 ```
 
 Opens in a native window if your system provides GTK/WebKit for Python 3.12 (e.g. Ubuntu 24.04), otherwise in your default browser. Uninstall with `bash ~/.local/share/tu/install_linux.sh --uninstall`.
