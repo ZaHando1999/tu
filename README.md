@@ -14,9 +14,26 @@ TUWEL, TISS, Postfach, Fristen, Noten und Vorlesungsaufzeichnungen – in einer 
 [![Linux](https://img.shields.io/badge/Linux-64--Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#linux)
 [![Sprache](https://img.shields.io/badge/DE%20%2F%20EN-2ea44f?style=flat-square)](#english)
 
-[Deutsch](#deutsch) · [English](#english) · [Installationsanleitung](SETUP_TUTORIAL.md) · [Releases](https://github.com/ZaHando1999/tu/releases)
+[Download](#download-tu) · [Deutsch](#deutsch) · [English](#english) · [Installationsanleitung](SETUP_TUTORIAL.md) · [Alle Releases](https://github.com/ZaHando1999/tu/releases)
 
 </div>
+
+---
+
+<a id="download-tu"></a>
+## Download tu.
+
+**Wähle dein Betriebssystem und lade genau die passende Datei herunter.** Du brauchst kein GitHub-Konto und musst den Quellcode nicht herunterladen.
+
+| Dein Gerät | Richtiger Download | Danach |
+|---|---|---|
+| **Windows 10 / 11** | [**tu-Setup.exe herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Datei im Download-Ordner öffnen und den Installationsassistenten durchlaufen. |
+| **macOS (Intel / Apple-Chip)** | [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | ZIP entpacken. Am einfachsten installierst du anschließend mit einem einzigen Terminal-Befehl – siehe [macOS](#macos). |
+| **Linux (64 Bit)** | [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Empfohlen: ein Installationsbefehl im Terminal – siehe [Linux](#linux). Das ZIP ist die manuelle Alternative. |
+
+**Noch einfacher:** [Alle Downloads der neuesten Version öffnen](https://github.com/ZaHando1999/tu/releases/latest). Die Links oben führen direkt zu den benötigten Dateien. Auf GitHub musst du nicht auf **Code → Download ZIP** klicken: Das wäre der Quellcode, nicht das fertige Programm.
+
+> **Wichtig:** Für macOS und Linux gibt es derzeit keinen separaten `.dmg`-, `.deb`- oder `.AppImage`-Installer. Verwende dort das ZIP-Paket oder den beschriebenen Installationsbefehl.
 
 ---
 
@@ -45,84 +62,86 @@ TUWEL, TISS, Postfach, Fristen, Noten und Vorlesungsaufzeichnungen – in einer 
 
 ## Installation
 
-Lade tu. ausschließlich über die **[GitHub-Releases dieses Projekts](https://github.com/ZaHando1999/tu/releases/latest)**. Dort findest du die aktuellen Installationsdateien und Hinweise zur jeweiligen Version.
+Die Downloads oben sind die direkten Links zu den fertigen Dateien. Hier steht Schritt für Schritt, was du nach dem Download machen musst.
 
 ### Windows
 
-**Windows 10 / 11**
+**Windows 10 / 11 – empfohlen: Setup-Datei**
 
-**Empfohlener Weg: Installer**
-
-1. Lade **[tu-Setup.exe](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe)** herunter.
-2. Öffne die Datei und folge dem Installationsassistenten: **Weiter → Installieren → Fertigstellen**.
-3. Beim ersten Start lädt tu. noch benötigte Abhängigkeiten herunter. Das sind ungefähr 1 GB; mit einer NVIDIA-Grafikkarte kann es mehr sein. Lass den Vorgang fertig laufen.
-4. Du findest tu. danach im Startmenü und auf dem Desktop.
+1. Klicke auf [**tu-Setup.exe herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe).
+2. Öffne deinen Ordner **Downloads** und doppelklicke auf `tu-Setup.exe`.
+3. Folge dem Installationsassistenten: **Weiter → Installieren → Fertigstellen**.
+4. Beim allerersten Start lädt tu. noch benötigte Komponenten herunter. Das sind ungefähr 1 GB; mit einer NVIDIA-Grafikkarte kann es mehr sein. Lass den Vorgang vollständig abschließen.
+5. Starte tu. über das Startmenü oder das Desktop-Symbol.
 
 **Windows zeigt „Windows protected your PC“ / „Der Computer wurde durch Windows geschützt“?**
 
-Das kann bei einer neuen oder wenig verbreiteten Anwendung passieren. SmartScreen beurteilt unter anderem Herausgeber- und Dateireputation. Prüfe zuerst, dass du `tu-Setup.exe` von der oben verlinkten GitHub-Releases-Seite geladen hast. Wenn du der Datei vertraust, kannst du im SmartScreen-Fenster **Weitere Informationen → Trotzdem ausführen** wählen. In verwalteten Geräten oder bei aktivierter Smart App Control kann die Ausführung trotzdem gesperrt sein. Schalte SmartScreen oder den Virenschutz nicht aus, um tu. zu installieren.
+Prüfe zuerst, dass du die Datei über den direkten Link oben oder die [offizielle Release-Seite](https://github.com/ZaHando1999/tu/releases/latest) geladen hast. Wenn Windows den üblichen SmartScreen-Reputationshinweis zeigt, kannst du **Weitere Informationen → Trotzdem ausführen** wählen. Auf verwalteten Geräten oder bei aktivierter Smart App Control kann Windows die App trotzdem blockieren. Deaktiviere dafür weder SmartScreen noch den Virenschutz.
 
-**Ohne Installer (ZIP)**
+<details>
+<summary><b>Alternative: Windows ohne Installer (ZIP)</b></summary>
 
-1. Lade **[tu-clean.zip](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip)** herunter.
-2. Entpacke die ZIP-Datei vollständig in einen kurzen Ordner, zum Beispiel `C:\tu` oder `D:\Uni\tu`. Starte tu. nicht direkt aus dem ZIP-Archiv.
-3. Doppelklicke auf `Start_Windows.bat`.
-4. Beim ersten Start lädt tu. die benötigten Abhängigkeiten und – falls vorhanden – NVIDIA-Bibliotheken herunter.
+1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
+2. Klicke mit der rechten Maustaste auf die ZIP-Datei und wähle **Alle extrahieren**. Entpacke sie vollständig in einen kurzen Ordner, zum Beispiel `C:\tu` oder `D:\Uni\tu`. Starte die App nicht direkt aus dem ZIP-Archiv.
+3. Öffne den entpackten Ordner und doppelklicke auf `Start_Windows.bat`.
+4. Beim ersten Start lädt tu. die benötigten Komponenten und – falls vorhanden – NVIDIA-Bibliotheken herunter.
 
-**Windows-Fehlerdiagnose:** Öffne den Programmordner und starte `Start_Windows.bat debug`, um die Konsolenausgabe zu sehen. Bei einem leeren oder nicht ladenden App-Fenster prüfe, ob die [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) installiert ist.
+Der Installer installiert normalerweise ohne Administratorrechte nach `%LOCALAPPDATA%\Programs\tu`.
 
-**Installationsort:** `%LOCALAPPDATA%\Programs\tu`. Der Installer benötigt normalerweise keine Administratorrechte.
+</details>
+
+<details>
+<summary><b>Windows: Wenn tu. nicht startet</b></summary>
+
+- Starte `Start_Windows.bat` im Programmordner mit dem Zusatz `debug`, um die Konsolenausgabe zu sehen.
+- Bei einem leeren App-Fenster prüfe die [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+- Bei einem SmartScreen-Hinweis prüfe die Downloadquelle. Eine vollständige Sperre durch Smart App Control oder eine Geräteverwaltung lässt sich nicht durch „Trotzdem ausführen“ umgehen.
+
+</details>
 
 ### macOS
 
 **Intel und Apple Silicon**
 
-**Voraussetzungen:** macOS 13 oder neuer auf Intel-Macs, macOS 14 oder neuer auf Macs mit Apple-Chip (M1 oder neuer) und ungefähr 3,5 GB freier Speicherplatz.
+Voraussetzungen: macOS 13 oder neuer auf Intel-Macs, macOS 14 oder neuer auf Macs mit Apple-Chip (M1 oder neuer) und ungefähr 3,5 GB freier Speicherplatz.
 
-**Empfohlener Weg: Installationsskript**
+**Empfohlen: mit einem Terminal-Befehl installieren**
 
-1. Öffne das Programm **Terminal**. Am einfachsten: `⌘ + Leertaste` drücken, „Terminal“ eingeben und Enter drücken.
-2. Kopiere die folgende Zeile vollständig ins Terminal und drücke Enter:
+1. Öffne **Terminal**. Drücke `⌘ + Leertaste`, tippe `Terminal` und drücke Enter.
+2. Kopiere die vollständige Zeile unten, füge sie in Terminal ein und drücke Enter:
 
    ```bash
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
    ```
 
-3. Warte, bis Download und Einrichtung abgeschlossen sind. Das Skript prüft den Paketdownload, installiert tu. unter `~/Applications/tu` und startet die App.
-4. Wenn macOS nach Zugriff auf **Dokumente** fragt, erlaube den Zugriff. Dort kann tu. deine Studienunterlagen und Transkriptionsdateien ablegen.
+3. Warte, bis Download und Einrichtung abgeschlossen sind. Das Skript lädt das aktuelle Paket, prüft den Download, installiert tu. unter `~/Applications/tu` und startet die App.
+4. Fragt macOS nach Zugriff auf **Dokumente**, wähle **Erlauben**. Dort kann tu. Studienunterlagen und Transkriptionsdateien ablegen.
 
-Das Skript benötigt kein `sudo` und sollte keine Administratorberechtigung verlangen. Bei einem fehlgeschlagenen Update wird die vorherige Version wiederhergestellt. Einstellungen und Studieninhalte bleiben bei einem normalen Update erhalten.
+Das Skript benötigt kein `sudo` und sollte kein Administratorpasswort verlangen. Bei einem fehlgeschlagenen Update wird die vorherige Version wiederhergestellt. Einstellungen und Studieninhalte bleiben bei einem normalen Update erhalten.
 
-**Du aktualisierst von Version 1.5.1 oder älter?** Führe das Installationsskript einmal aus. Ab Version 1.6.0 funktionieren Updates direkt aus tu. heraus.
-
-<details>
-<summary><b>Alternative: Installation aus dem ZIP</b></summary>
-
-1. Lade [tu-clean.zip](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) herunter und entpacke die Datei.
-2. Öffne Terminal, tippe `bash ` (inklusive Leerzeichen), ziehe `install_mac.sh` aus dem entpackten Ordner in das Terminalfenster und drücke Enter.
-
-</details>
+**Du aktualisierst von Version 1.5.1 oder älter?** Führe den Befehl oben einmal aus. Ab Version 1.6.0 kannst du Updates direkt in tu. starten.
 
 <details>
-<summary><b>Ohne Terminal starten</b></summary>
+<summary><b>Alternative: macOS ohne Terminal aus dem ZIP starten</b></summary>
 
-1. Lade `tu-clean.zip` von der [Releases-Seite](https://github.com/ZaHando1999/tu/releases/latest) herunter und entpacke sie.
-2. Lege den entpackten Ordner `tu` beispielsweise in **Dokumente**.
-3. Öffne den Ordner und doppelklicke auf **`tu..app`**.
-4. macOS kann den Start blockieren, weil tu. derzeit nicht mit einer kostenpflichtigen Apple Developer ID signiert und von Apple notarisiert ist. Starte die App zunächst einmal. Öffne danach **Systemeinstellungen → Datenschutz & Sicherheit** und wähle im Sicherheitsbereich **Dennoch öffnen** / **Open Anyway**, sofern macOS diese Option anbietet. Bestätige die Rückfrage und starte `tu..app` erneut.
-5. Lass die App im Ordner `tu`. Für den Programme-Ordner kannst du einen Alias anlegen; verschiebe die App selbst nicht aus ihrem Ordner.
+1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
+2. Öffne die ZIP-Datei im Ordner **Downloads**. macOS entpackt sie.
+3. Lege den entpackten Ordner `tu` zum Beispiel in **Dokumente**.
+4. Öffne den Ordner `tu` und doppelklicke auf **`tu..app`**.
+5. Blockiert macOS den Start mit dem Hinweis, dass der Entwickler nicht verifiziert werden kann, öffne **Systemeinstellungen → Datenschutz & Sicherheit**. Wähle im Sicherheitsbereich **Dennoch öffnen** / **Open Anyway**, sofern macOS diese Option anbietet. Bestätige die Rückfrage und öffne `tu..app` erneut.
+6. Lass die App im Ordner `tu`. Du kannst einen Alias im Programme-Ordner anlegen, aber verschiebe die App selbst nicht aus ihrem Ordner.
 
-**Wichtig:** Hebe die Gatekeeper-Sperre nur auf, wenn du das Paket direkt aus den offiziellen Releases dieses Repositories geladen hast und der Quelle vertraust. Deaktiviere Gatekeeper nicht systemweit und entferne nicht pauschal Quarantäneattribute. Apple erklärt den [sicheren Umgang mit nicht notarisierten Apps](https://support.apple.com/en-us/102445). Die Schaltfläche **Dennoch öffnen** wird erst nach einem blockierten Startversuch angezeigt und kann zeitlich begrenzt verfügbar sein.
+**Sicherheitshinweis:** Hebe die Gatekeeper-Sperre nur auf, wenn du das ZIP direkt aus den offiziellen Releases dieses Repositories geladen hast und der Quelle vertraust. Deaktiviere Gatekeeper nicht systemweit und entferne nicht pauschal Quarantäneattribute. Die Schaltfläche **Dennoch öffnen** wird erst nach einem blockierten Startversuch angezeigt und ist nicht bei jeder Art von Fehlermeldung verfügbar. Siehe Apples [Anleitung zum sicheren Öffnen von Apps](https://support.apple.com/en-us/102445).
 
 </details>
 
 <details>
 <summary><b>macOS: Wenn die App nicht startet oder „Dennoch öffnen“ fehlt</b></summary>
 
-1. Versuche `tu..app` einmal zu öffnen und lies den vollständigen Wortlaut der macOS-Warnung.
-2. Öffne unmittelbar danach **Systemeinstellungen → Datenschutz & Sicherheit** und prüfe den Sicherheitsbereich. Wenn **Dennoch öffnen** nicht erscheint, starte die App erneut und kontrolliere die Seite nochmals. Die Option erscheint nicht bei jeder Fehlermeldung.
-3. Prüfe, ob du das Paket aus dem offiziellen Release geladen und vollständig entpackt hast. Meldungen wie „App ist beschädigt“ sind nicht automatisch dasselbe wie „Entwickler kann nicht verifiziert werden“; überspringe solche Hinweise nicht einfach.
-4. Für eine Diagnose kannst du im Terminal diese Befehle ausführen:
+1. Versuche `tu..app` einmal zu öffnen und lies den vollständigen Wortlaut der Warnung.
+2. Öffne unmittelbar danach **Systemeinstellungen → Datenschutz & Sicherheit** und prüfe den Sicherheitsbereich. Wenn **Dennoch öffnen** nicht angeboten wird, kann es sich um einen anderen Fehler handeln – etwa eine beschädigte oder unvollständige App.
+3. Prüfe, ob das Paket aus den offiziellen Releases stammt und vollständig entpackt wurde. Entferne nicht blind Sicherheitsattribute und deaktiviere Gatekeeper nicht.
+4. Für eine Diagnose kannst du diese Befehle im Terminal ausführen:
 
    ```bash
    APP="$HOME/Applications/tu/tu..app"
@@ -131,30 +150,28 @@ Das Skript benötigt kein `sudo` und sollte keine Administratorberechtigung verl
    codesign --verify --deep --strict --verbose=2 "$APP"
    ```
 
-   Die Befehle prüfen vorhandene Dateiattribute, Gatekeeper-Bewertung und Signatur. Sie ändern die Sicherheitseinstellungen nicht.
-
-5. Wenn `Start_Mac.command` vorhanden ist, lässt sich die Startausgabe so in eine Datei schreiben:
+   Diese Befehle prüfen Dateiattribute, Gatekeeper-Bewertung und Signatur. Sie ändern keine Sicherheitseinstellungen. Bei einer ZIP-Installation musst du `APP` auf den tatsächlichen Pfad zu `tu..app` setzen.
+5. Wenn `Start_Mac.command` vorhanden ist, kannst du die Startausgabe so protokollieren (den ersten Pfad bei Bedarf an deinen Installationsort anpassen):
 
    ```bash
    cd "$HOME/Applications/tu"
    bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
    ```
 
-   Bei einer ZIP-Installation musst du im ersten Befehl stattdessen in den Ordner wechseln, in den du `tu` entpackt hast.
-6. Hänge den genauen Warntext und – falls vorhanden – `tu-start-debug.log` an ein [GitHub-Issue](https://github.com/ZaHando1999/tu/issues) an. Entferne vorher persönliche Pfade oder andere private Informationen aus Logs.
+6. Hänge den genauen Warntext und – falls vorhanden – `tu-start-debug.log` an ein [GitHub-Issue](https://github.com/ZaHando1999/tu/issues) an. Entferne vorher persönliche Pfade oder private Informationen aus Logs.
 
 </details>
 
 ### Linux
 
-**64-Bit**
+**64 Bit**
 
-**Voraussetzungen:** Ubuntu 20.04, Debian 11 oder Fedora 32 beziehungsweise neuer (64 Bit) und rund 3,5 GB freier Speicherplatz. Mit NVIDIA-Grafikkarte solltest du ungefähr 6 GB einplanen.
+Voraussetzungen: Ubuntu 20.04, Debian 11 oder Fedora 32 beziehungsweise neuer (64 Bit) und rund 3,5 GB freier Speicherplatz. Mit NVIDIA-Grafikkarte solltest du ungefähr 6 GB einplanen.
 
-**Installation**
+**Empfohlen: mit einem Terminal-Befehl installieren**
 
-1. Öffne ein Terminal.
-2. Führe diesen Befehl aus:
+1. Öffne **Terminal**.
+2. Kopiere den Befehl unten vollständig, füge ihn ins Terminal ein und drücke Enter:
 
    ```bash
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
@@ -171,6 +188,19 @@ Das Skript benötigt kein `sudo` und sollte keine Administratorberechtigung verl
 Nach der Installation findest du tu. im Anwendungsmenü. Das Skript installiert ohne `sudo` nach `~/.local/share/tu`, prüft den Paketdownload und lässt bei einem Fehler die vorherige Version bestehen.
 
 <details>
+<summary><b>Alternative: Installation aus dem ZIP</b></summary>
+
+1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) und entpacke die Datei.
+2. Öffne Terminal und wechsle in den entpackten Ordner `tu`.
+3. Starte das Installationsskript:
+
+   ```bash
+   bash install_linux.sh
+   ```
+
+</details>
+
+<details>
 <summary><b>Eigenes App-Fenster statt Browser</b></summary>
 
 Für ein natives Fenster benötigt tu. die GTK- und WebKit-Bindings deines Systems. Auf **Ubuntu 24.04** und **Linux Mint 22** kannst du sie so installieren:
@@ -185,7 +215,7 @@ Fehlen diese Pakete oder verwendest du eine andere Distribution, öffnet sich tu
 </details>
 
 <details>
-<summary><b>Schlüsselbund, Beenden und Deinstallation</b></summary>
+<summary><b>Linux: Schlüsselbund, Beenden und Deinstallation</b></summary>
 
 - **Passwörter speichern:** Dafür braucht Linux einen System-Schlüsselbund, zum Beispiel GNOME Keyring oder KWallet. Ohne verfügbaren Schlüsselbund kannst du dich weiterhin normal im Login-Fenster anmelden; lediglich das sichere Speichern der Zugangsdaten steht dann nicht zur Verfügung.
 - **Beenden:** Schließe das Fenster. Wenn deine Desktop-Umgebung ein tu.-Symbol im Infobereich anzeigt, kann die App dort weiterlaufen. Über Rechtsklick → **Beenden** schließt du sie vollständig.
@@ -203,17 +233,17 @@ Fehlen diese Pakete oder verwendest du eine andere Distribution, öffnet sich tu
 
 ---
 
-## Dateien im Release
+## Welche Datei ist wofür?
 
 | Datei | Zweck |
 |---|---|
-| `tu-Setup.exe` | Windows: Installation und Aktualisierung mit dem Setup-Assistenten. |
-| `tu-clean.zip` | Das vollständige Programmpaket für macOS und Linux sowie für die manuelle Windows-Installation. |
+| `tu-Setup.exe` | Windows: fertiger Installer. Für die meisten Windows-Nutzer die richtige Datei. |
+| `tu-clean.zip` | Komplettes Programmpaket für macOS und Linux sowie manuelle Installation unter Windows. |
 | `install_mac.sh` | macOS: installieren, aktualisieren und entfernen. |
 | `install_linux.sh` | Linux: installieren, aktualisieren und entfernen. |
-| `version.json` | Versionsinformationen und Prüfdaten für Update- und Integritätsprüfungen. |
+| `version.json` | Versionsinformationen und Prüfdaten für Update- und Integritätsprüfungen. Nicht selbst öffnen oder ausführen. |
 
-Du musst normalerweise nur die Installationsdatei für dein Betriebssystem laden. `version.json` ist keine Datei, die du selbst öffnen oder ausführen musst.
+**Nicht herunterladen:** `Source code (zip)` und `Source code (tar.gz)` sind automatisch von GitHub erzeugte Quellcode-Archive. Sie sind nicht die fertige App.
 
 ## Erste Schritte
 
@@ -411,6 +441,18 @@ Wenn du einen Fehler findest oder eine der genannten Umgebungen testest, ist ein
 
 ## English
 
+### Download tu.
+
+Choose your operating system and use the direct download link. You do not need a GitHub account or any programming tools.
+
+| Your device | Download | Next step |
+|---|---|---|
+| **Windows 10 / 11** | [**Download tu-Setup.exe**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Open the file and follow the setup wizard. |
+| **macOS (Intel / Apple silicon)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Extract it and follow the [macOS installation steps](#macos-1). |
+| **Linux (64-bit)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Use the [Linux installation steps](#linux-1), or install with one Terminal command. |
+
+[**See all files in the latest release**](https://github.com/ZaHando1999/tu/releases/latest). Do not click **Code → Download ZIP**: that downloads source code, not the app. There is currently no separate `.dmg`, `.deb` or `.AppImage` installer.
+
 **tu.** brings your TU Wien student life together: courses, deadlines, grades, exams, university mail and lecture recordings in one desktop app. It runs on your computer without telemetry or analytics. This is an independent student project and is not affiliated with TU Wien.
 
 <p align="center">
@@ -429,81 +471,89 @@ Wenn du einen Fehler findest oder eine der genannten Umgebungen testest, ist ein
 
 ---
 
-## Installation
+## Download & installation
 
-Download tu. only from the **[official GitHub Releases page](https://github.com/ZaHando1999/tu/releases/latest)**.
+Choose your operating system and download the file shown below. You do not need a GitHub account, Git or programming tools.
+
+| Your device | Correct download | What to do next |
+|---|---|---|
+| **Windows 10 / 11** | [**Download tu-Setup.exe**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Open the file in Downloads and follow the setup wizard. |
+| **macOS (Intel / Apple silicon)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Extract the ZIP. The recommended installer uses one Terminal command; see [macOS](#macos-1). |
+| **Linux (64-bit)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | The recommended installer uses one Terminal command; see [Linux](#linux-1). The ZIP is the manual alternative. |
+
+[**Open all downloads for the latest version**](https://github.com/ZaHando1999/tu/releases/latest). The links above go straight to the required files. Do not choose **Code → Download ZIP** on the repository page: that is source code, not the ready-to-use app.
+
+There is currently no separate `.dmg`, `.deb` or `.AppImage` installer. macOS and Linux use the shared ZIP package or the installation command below.
 
 ### Windows
 
-**Windows 10 / 11**
+**Windows 10 / 11 – recommended: setup file**
 
-1. Download **[tu-Setup.exe](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe)** and open it.
-2. Follow the installer: **Next → Install → Finish**.
-3. On first launch, tu. downloads its required dependencies. This is about 1 GB and may be larger when an NVIDIA GPU is present.
-4. Find tu. in the Start menu and on your desktop.
+1. Click [**Download tu-Setup.exe**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe).
+2. Open your **Downloads** folder and double-click `tu-Setup.exe`.
+3. Follow the installer: **Next → Install → Finish**.
+4. On first launch, tu. downloads its required components. This is about 1 GB and may be larger when an NVIDIA GPU is present. Let it finish.
+5. Start tu. from the Start menu or desktop shortcut.
 
 **Windows SmartScreen warning**
 
-Windows may show “Windows protected your PC” for a new or less widely downloaded app. SmartScreen considers publisher and file reputation. First make sure the installer came from the official Releases page above. If you trust the file, select **More info → Run anyway**. Managed devices or Windows Smart App Control may still block unsigned or untrusted applications. Do not disable SmartScreen or antivirus protection to install tu.
+First make sure the file came from the direct link above or the [official Releases page](https://github.com/ZaHando1999/tu/releases/latest). For the usual SmartScreen reputation warning, select **More info → Run anyway** only if you trust the download. Managed devices or Windows Smart App Control may still block the app. Do not disable SmartScreen or antivirus protection.
 
-**Portable / ZIP installation**
+<details>
+<summary><b>Alternative: Windows ZIP installation</b></summary>
 
-1. Download [tu-clean.zip](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
-2. Extract it completely to a short folder such as `C:\tu` or `D:\Uni\tu`. Do not run it from inside the ZIP archive.
-3. Double-click `Start_Windows.bat`.
-4. On first launch, tu. downloads the required dependencies and, when applicable, NVIDIA libraries.
-
-For troubleshooting, run `Start_Windows.bat debug` from the program folder to show the console output. If the app window is blank, check the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+1. Download [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
+2. Right-click the ZIP file, choose **Extract All**, and extract it completely to a short folder such as `C:\tu` or `D:\Uni\tu`. Do not run the app from inside the ZIP.
+3. Open the extracted folder and double-click `Start_Windows.bat`.
+4. On first launch, tu. downloads the required components and, when applicable, NVIDIA libraries.
 
 The installer normally requires no administrator rights and installs to `%LOCALAPPDATA%\Programs\tu`.
 
+</details>
+
 ### macOS
 
-**Requirements:** macOS 13 or later on Intel Macs; macOS 14 or later on Apple silicon (M1 or later); about 3.5 GB of free disk space.
+**Intel and Apple silicon**
 
-**Recommended: installer script**
+Requirements: macOS 13 or later on Intel Macs; macOS 14 or later on Macs with an Apple chip (M1 or later); about 3.5 GB of free disk space.
 
-1. Open **Terminal**. Press `⌘ + Space`, type “Terminal”, then press Enter.
-2. Paste this command and press Enter:
+**Recommended: install with one Terminal command**
+
+1. Open **Terminal**. Press `⌘ + Space`, type `Terminal`, then press Enter.
+2. Copy the complete command below, paste it into Terminal and press Enter:
 
    ```bash
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
    ```
 
-3. Let the download and setup finish. The script checks the downloaded package, installs tu. into `~/Applications/tu` and starts it.
-4. When macOS asks for access to **Documents**, allow it. tu. can store study files and transcription output there.
+3. Wait for setup to finish. The script downloads the latest package, checks the download, installs tu. into `~/Applications/tu` and starts the app.
+4. When macOS asks for access to **Documents**, select **Allow**. tu. can store study materials and transcription files there.
 
 The script does not use `sudo` and should not ask for an administrator password. If an update fails, the previous version is restored. Normal updates preserve your settings and study data.
 
-**Updating from version 1.5.1 or earlier?** Run the installation command once. From version 1.6.0 onwards, updates can be started from inside tu.
+**Updating from version 1.5.1 or earlier?** Run the command above once. From version 1.6.0 onwards, you can start updates from inside tu.
 
 <details>
-<summary><b>Alternative: install from the ZIP</b></summary>
+<summary><b>Alternative: start from the ZIP without Terminal</b></summary>
 
-Download and extract [tu-clean.zip](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip). In Terminal, type `bash ` (including the trailing space), drag `install_mac.sh` from the extracted folder into the Terminal window and press Enter.
+1. Download [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
+2. Open the ZIP file in **Downloads**. macOS extracts it.
+3. Move the extracted `tu` folder to **Documents**, for example.
+4. Open the `tu` folder and double-click **`tu..app`**.
+5. If macOS blocks the app because the developer cannot be verified, open **System Settings → Privacy & Security**. Under Security, select **Open Anyway**, if macOS offers it. Confirm and open `tu..app` again.
+6. Keep the app inside the `tu` folder. You can create an alias in Applications, but do not move the app bundle itself out of its folder.
 
-</details>
-
-<details>
-<summary><b>Start without Terminal</b></summary>
-
-1. Download and extract `tu-clean.zip` from the [Releases page](https://github.com/ZaHando1999/tu/releases/latest).
-2. Move the extracted `tu` folder to **Documents**, for example.
-3. Open the folder and double-click **`tu..app`**.
-4. macOS may block the app because tu. is currently not signed with a paid Apple Developer ID and notarized by Apple. Try opening the app once. Then open **System Settings → Privacy & Security** and select **Open Anyway**, if macOS offers that option. Confirm and open `tu..app` again.
-5. Keep the app inside the `tu` folder. You can create an alias in Applications, but do not move the app bundle itself out of its folder.
-
-Only override Gatekeeper when the package came directly from this repository's official Releases page and you trust the source. Do not disable Gatekeeper globally or remove quarantine attributes indiscriminately. See Apple's guide to [safely opening apps on Mac](https://support.apple.com/en-us/102445). The **Open Anyway** option appears after a blocked launch attempt and may only be available for a limited time.
+Only override Gatekeeper if the ZIP came directly from this repository's official Releases page and you trust the source. Do not disable Gatekeeper globally or remove quarantine attributes indiscriminately. **Open Anyway** appears after a blocked launch attempt and is not available for every kind of error. See Apple's guide to [safely opening apps on Mac](https://support.apple.com/en-us/102445).
 
 </details>
 
 <details>
 <summary><b>macOS troubleshooting</b></summary>
 
-1. Try to open `tu..app` once and read the complete macOS warning.
-2. Immediately check **System Settings → Privacy & Security**. If **Open Anyway** is not shown, try opening the app once more and check the page again. The option is not available for every type of error.
-3. Make sure the package came from the official release and was fully extracted. “App is damaged” is not necessarily the same issue as “developer cannot be verified”. Do not dismiss a damage warning without investigating it.
-4. For diagnosis, run:
+1. Try to open `tu..app` once and read the complete warning.
+2. Immediately check **System Settings → Privacy & Security**. If **Open Anyway** is not offered, the problem may be a different error, such as a damaged or incomplete app.
+3. Make sure the package came from the official release and was fully extracted. Do not blindly remove security attributes or disable Gatekeeper.
+4. For diagnosis, run these commands in Terminal:
 
    ```bash
    APP="$HOME/Applications/tu/tu..app"
@@ -512,39 +562,55 @@ Only override Gatekeeper when the package came directly from this repository's o
    codesign --verify --deep --strict --verbose=2 "$APP"
    ```
 
-   These commands inspect file attributes, Gatekeeper assessment and code signature. They do not change your security settings.
-5. If `Start_Mac.command` is present, capture its output with:
+   These commands inspect file attributes, Gatekeeper assessment and the code signature. They do not change security settings. For a ZIP installation, set `APP` to the actual path of `tu..app`.
+5. If `Start_Mac.command` is present, capture its output (adjust the folder path if you installed somewhere else):
 
    ```bash
    cd "$HOME/Applications/tu"
    bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
    ```
 
-   For a ZIP installation, change the first command to the folder where you extracted `tu`.
-6. When opening an [issue](https://github.com/ZaHando1999/tu/issues), include the exact warning and, if available, `tu-start-debug.log`. Remove personal paths and other private details from logs first.
+6. Attach the exact warning and, if available, `tu-start-debug.log` to a [GitHub issue](https://github.com/ZaHando1999/tu/issues). Remove personal paths or private information from logs first.
 
 </details>
 
 ### Linux
 
-**Requirements:** Ubuntu 20.04, Debian 11 or Fedora 32 and later (64-bit), with about 3.5 GB free disk space. Allow around 6 GB when using an NVIDIA GPU.
+**64-bit**
+
+Requirements: Ubuntu 20.04, Debian 11 or Fedora 32 and later (64-bit), with about 3.5 GB free disk space. Allow around 6 GB when using an NVIDIA GPU.
+
+**Recommended: install with one Terminal command**
 
 1. Open a terminal.
-2. Run:
+2. Copy the complete command below, paste it into the terminal and press Enter:
 
    ```bash
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
    ```
 
-3. If `curl: command not found` appears, use:
+3. If `curl: command not found` appears, use this instead:
 
    ```bash
    wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
    ```
 
-4. If your system asks for the password for the **keyring**, enter it. tu. can use the keyring to store credentials securely.
+4. If your system asks for the password for the **keyring**, enter it. tu. can use it to store credentials securely.
 
 After installation, tu. appears in your application menu. The installer does not use `sudo`; it installs into `~/.local/share/tu`, verifies the package download and preserves the previous version if an update fails.
+
+<details>
+<summary><b>Alternative: install from the ZIP</b></summary>
+
+1. Download [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) and extract it.
+2. Open a terminal and change into the extracted `tu` folder.
+3. Run the installer:
+
+   ```bash
+   bash install_linux.sh
+   ```
+
+</details>
 
 <details>
 <summary><b>Native app window instead of browser</b></summary>
@@ -561,7 +627,7 @@ If these packages are missing, or you use another distribution, tu. opens in you
 </details>
 
 <details>
-<summary><b>Keyring, quit and uninstall</b></summary>
+<summary><b>Linux: keyring, quit and uninstall</b></summary>
 
 - **Saving passwords:** Linux needs a system keyring such as GNOME Keyring or KWallet. Without one, you can still sign in through the normal login window, but secure credential storage is unavailable.
 - **Quit:** Close the window. If your desktop environment displays a tu. tray/AppIndicator icon, the app may keep running there. Right-click the icon and select **Quit** to exit completely.
@@ -579,31 +645,17 @@ If these packages are missing, or you use another distribution, tu. opens in you
 
 ---
 
-## Files included in a release
+## Which release file should I download?
 
 | File | Purpose |
 |---|---|
-| `tu-Setup.exe` | Windows installer and updater. |
+| `tu-Setup.exe` | Windows: the ready-to-run installer. The correct choice for most Windows users. |
 | `tu-clean.zip` | Complete application package for macOS and Linux, and manual installation on Windows. |
-| `install_mac.sh` | Install, update and uninstall on macOS. |
-| `install_linux.sh` | Install, update and uninstall on Linux. |
-| `version.json` | Version information and integrity data used by update checks. |
+| `install_mac.sh` | macOS: install, update and uninstall. |
+| `install_linux.sh` | Linux: install, update and uninstall. |
+| `version.json` | Version and integrity data used by update checks. You do not need to open or run it. |
 
-In normal use, download only the installer or package for your operating system. You do not need to open or run `version.json` yourself.
-
-## First steps
-
-You only need the first two steps to get started:
-
-1. Click **Sign in with TU** and sign in through the official TU login page. A separate window opens the first time.
-2. Open **Calendar** in tu. and add your TISS calendar link.
-3. Press `Ctrl+K` (`⌘K` on macOS) to find courses, deadlines, grades and more.
-
-Choose your language and appearance during first launch or later under **Settings → Appearance**. You can skip the other setup options and configure them later.
-
-Full walkthrough: [SETUP_TUTORIAL.md](SETUP_TUTORIAL.md).
-
----
+**Do not download:** `Source code (zip)` and `Source code (tar.gz)` are source archives generated by GitHub. They are not the ready-to-use app.
 
 ## Updates, quit and uninstall
 
