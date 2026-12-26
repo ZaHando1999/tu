@@ -52,37 +52,48 @@ Nötig sind nur die ersten zwei Schritte. Der Rest geht auch später.
 
 ### Mac
 
-Du brauchst macOS 13 (Intel) oder macOS 14 (Apple-Chip) oder neuer und rund 3,5 GB freien Speicher.
+Du brauchst macOS 13 (Intel) oder macOS 14 (Apple-Chip) oder neuer und rund 3,5 GB freien Speicher. Die Terminal-Installation und der Start nach der ZIP-Fehlersuche wurden in einer VM mit macOS 26.7.4 auf Intel geprüft.
 
-1. Programm **Terminal** öffnen: Cmd+Leertaste, „Terminal“ tippen, Enter.
-2. Diese Zeile einfügen und Enter drücken:
+**Empfohlen: über das Terminal installieren**
+
+1. Drücke **⌘ Leertaste**, suche nach **Terminal** und öffne es.
+2. Kopiere die ganze Zeile aus dem Kasten. Klicke ins Terminalfenster, füge die Zeile mit **⌘ V** ein und drücke **Enter**.
 
    ```bash
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
    ```
 
-3. Fragt der Mac nach Zugriff auf „Dokumente“: **Erlauben**. Dort landen deine Dateien.
+3. Lass das Terminal offen. Beim ersten Start lädt tu. die Komponenten, die es zum Laufen braucht. Das kann ein paar Minuten dauern. Bei **Fertig** oder **Done** sollte sich das tu.-Fenster öffnen.
+4. Öffne tu. später über den **Finder**. Drücke **⌘ Umschalt G**, kopiere `~/Applications/tu` in das Feld und drücke **Enter**. Doppelklicke im geöffneten Ordner auf das App-Symbol **tu.**.
 
-**Schon Version 1.5.1?** Führe die Zeile **einmal** aus. Ab 1.6.0 aktualisiert sich tu. selbst.
+Wenn du bereits eine Kopie an einem anderen Ort nutzt, zeigt dir das Terminal den Installationsordner an. Für Version 1.5.1 führst du den Befehl einmal aus. Bei späteren Updates klickst du in tu. auf **Jetzt updaten** und wartest auf den automatischen Neustart.
+
+**Wenn die Installation stockt:** Steht im Terminal eine Fehlermeldung, helfen die letzten Zeilen bei der Fehlersuche. Meldet das Terminal **Fertig**, aber es bleibt beim Finder, versuche den Doppelklick wie in Schritt 4. Die Startmeldungen findest du in `~/.tuwel-helper/start.log`.
 
 <details>
 <summary><b>Was die Zeile macht</b></summary>
 
-Sie lädt tu., vergleicht die Prüfsumme, legt alles nach `~/Applications/tu` und startet. Liegt tu. schon woanders auf dem Mac,
-aktualisiert sie diese Kopie. Sie braucht kein Passwort, ändert keine Sicherheitseinstellung und lässt deine Daten in Ruhe. Geht
-etwas schief, kommt die vorherige Version zurück.
+Das Skript lädt das Paket, prüft es und richtet tu. normalerweise in `~/Applications/tu` ein. Deine Einstellungen und Dateien liegen getrennt vom Programmordner. Der eingebaute Updater tauscht die Programmdateien im bisherigen Ordner aus. Bei einem Fehler während der Einrichtung kann der Installer die vorherige Version wiederherstellen und öffnen.
 
 </details>
 
 <details>
-<summary><b>Aus dem ZIP oder ganz ohne Terminal</b></summary>
+<summary><b>Aus dem ZIP starten und die Mac-Warnungen einordnen</b></summary>
 
-- **Aus dem ZIP:** [`tu-clean.zip`](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) entpacken, im
-  Terminal `bash ` tippen (mit Leerzeichen), die Datei `install_mac.sh` ins Fenster ziehen, Enter.
-- **Ganz ohne Terminal:** den Ordner `tu` nach **Dokumente** ziehen und darin **`tu..app`** doppelklicken. Der Mac blockiert das
-  beim ersten Mal, weil tu. keine gekaufte Apple-Signatur hat. Also **Systemeinstellungen → Datenschutz & Sicherheit →
-  „Dennoch öffnen“** und noch einmal doppelklicken. Danach lädt tu. ein paar Minuten lang alles Nötige.
-- Die App muss im Ordner `tu` bleiben. Für den Programme-Ordner nur einen Alias anlegen.
+1. Lade [`tu-clean.zip`](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) aus dem offiziellen Release. Safari kann um Erlaubnis für den Download von `release-assets.githubusercontent.com` bitten und entpackt das ZIP je nach Einstellung automatisch. Ist noch ein ZIP da, doppelklicke es zum Entpacken.
+2. Lege den **ganzen Ordner `tu`** im Finder in deinen persönlichen Ordner, außerhalb von **Downloads** und **Dokumente**. Öffne darin **tu.** (`tu..app`). Die App und `desktop.py` gehören zusammen in den Ordner `tu`.
+3. Meldet macOS, dass **tu. nicht geöffnet** wurde, schließe die Meldung mit **Fertig**. Wenn du der Quelle vertraust, öffne **Systemeinstellungen → Datenschutz & Sicherheit**, scrolle zum Abschnitt **Sicherheit** und klicke bei **tu.** auf **Dennoch öffnen**. Bestätige im zweiten Dialog noch einmal mit **Dennoch öffnen**. Im VM-Test verlangte macOS danach das Passwort eines **Mac-Administratorkontos**.
+4. Warte auf den Start. Beim ersten Mal richtet tu. die Komponenten ein. Wenn **Dennoch öffnen** fehlt oder du bei einer weiteren Warnung hängenbleibst, verwende die Terminal-Installation oben. Gatekeeper kann dabei eingeschaltet bleiben. [Apple erklärt die Warnungen beim Öffnen von Apps](https://support.apple.com/de-at/102445).
+
+**Wenn tu. nach der Freigabe trotzdem meldet, es müsse neben `desktop.py` liegen**
+
+macOS kann die heruntergeladene App aus einem temporären Ordner starten. Dann findet sie die restlichen Dateien nicht, obwohl der Ordner im Finder richtig aussieht.
+
+1. Verschiebe **nur die App tu.** im Finder eine Ebene aus dem Ordner `tu` heraus und sofort wieder hinein. Starte sie erst wieder, wenn sie neben `desktop.py` liegt.
+2. Wenn der ganze Ordner noch in **Dokumente** liegt, verschiebe ihn in deinen persönlichen Ordner. Im Test blockierte macOS unter **Dokumente** auch nach der Freigabe noch ein Startskript.
+3. Doppelklicke **tu.** wieder im Ordner `tu`. Mit diesem Ablauf öffnete sich die App im VM-Test. Der direkte ZIP-Start im persönlichen Ordner wurde nicht separat mit einem frischen Download getestet. Falls tu. weiterhin nicht startet, stehen die Meldungen in `~/.tuwel-helper/start.log`.
+
+Der Ordner **Dokumente/TUWEL-Helper** bleibt der Standardspeicher für Unterlagen und Transkripte. Fragt macOS nach Zugriff auf **Dokumente**, entscheide anhand des Speicherorts, den du für diese Dateien verwenden möchtest.
 
 </details>
 
@@ -100,24 +111,29 @@ etwas schief, kommt die vorherige Version zurück.
 
 ### Linux
 
-Es klappt ab Ubuntu 20.04, Debian 11 oder Fedora 32 (64 Bit) mit rund 3,5 GB freiem Speicher, mit NVIDIA-Grafikkarte 6 GB.
+Unterstützt werden Ubuntu ab 20.04, Debian ab 11 und Fedora ab 32 (64 Bit). Plane rund 3,5 GB freien Speicher ein, mit NVIDIA-Grafikkarte etwa 6 GB. Die folgenden Schritte wurden auf Ubuntu 24.04 in einer VM geprüft.
 
-1. **Terminal** öffnen.
-2. Diese Zeile einfügen und Enter drücken:
+1. Klicke unter Ubuntu unten im Dock auf **Anwendungen anzeigen**. Suche nach **Terminal** und klicke auf das Terminal-Symbol.
+2. Kopiere die ganze Zeile aus dem Kasten. Klicke ins Terminalfenster, füge die Zeile mit **Strg Umschalt V** ein und drücke **Enter**.
 
    ```bash
    curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
    ```
 
-3. Steht dort „curl: command not found“, nimm stattdessen diese:
+3. Lass das Terminal offen, bis **Fertig** oder **Done** erscheint. Beim ersten Mal werden die Komponenten für den Start geladen. Das kann ein paar Minuten dauern.
+4. Zum nächsten Start klickst du unter Ubuntu auf **Anwendungen anzeigen** unten im Dock. Suche nach **tu.** und klicke auf das Symbol. Auf anderen Oberflächen findest du es im jeweiligen Anwendungsmenü.
 
-   ```bash
-   wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
-   ```
+Falls `curl` fehlt, kannst du zum Installieren `wget` verwenden.
 
-4. Fragt dein System nach dem Passwort für den **Schlüsselbund**: eingeben. Dort merkt sich tu. später deine Anmeldung.
+```bash
+wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
+```
 
-tu. steht danach im Anwendungsmenü.
+Die Datei `tu.desktop` ist der Eintrag fürs Anwendungsmenü. Wenn du sie im Dateimanager öffnest, kann dort ein Editor erscheinen. Öffne tu. über das App-Symbol im Menü.
+
+**Wenn die Installation stockt:** Steht im Terminal eine Fehlermeldung, helfen die letzten Zeilen bei der Fehlersuche. Meldet das Terminal **Fertig**, aber du siehst kein Fenster, suche **tu.** wie in Schritt 4. Die Startmeldungen findest du in `~/.tuwel-helper/start.log`.
+
+**Update:** Klicke in tu. auf **Jetzt updaten** und warte, bis sich die App wieder öffnet. Danach funktioniert der Start über das Anwendungsmenü weiterhin.
 
 <details>
 <summary><b>Was die Zeile macht</b></summary>
@@ -148,7 +164,7 @@ Schließt du die letzte tu.-Seite, beendet sich tu. Zeigt deine Leiste das tu.-S
 <summary><b>Beenden, Symbol, Entfernen</b></summary>
 
 - **Beenden:** Fenster schließen. Zeigt deine Leiste das tu.-Symbol, läuft tu. dort weiter, bis du es per Rechtsklick → **Beenden** schließt.
-- **Kein Symbol?** GNOME zeigt von sich aus keine. Die Erweiterung „AppIndicator“ rüstet das nach, Ubuntu hat sie schon.
+- **Kein Symbol neben der Uhr?** Das hängt von deiner Desktop-Umgebung ab. Im Ubuntu-Test öffnete sich tu. auch ohne Tray-Symbol. Du findest die App weiter im Anwendungsmenü.
 - **Entfernen:** `bash ~/.local/share/tu/install_linux.sh --uninstall`. Einstellungen und Transkripte bleiben.
 
 </details>
