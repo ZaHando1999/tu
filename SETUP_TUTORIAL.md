@@ -136,7 +136,7 @@ Sie lädt tu., vergleicht die Prüfsumme, legt alles nach `~/.local/share/tu`, t
 tu. öffnet ein eigenes Fenster, wenn dein System GTK und WebKit für Python 3.12 mitbringt. Auf Ubuntu 24.04 und Linux Mint 22 geht das so:
 
 ```bash
-sudo apt install python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1
+sudo apt install python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1 gir1.2-ayatanaappindicator3-0.1
 ```
 
 Sonst öffnet sich tu. in deinem Browser, bei Chrome, Chromium, Edge und Brave als Fenster ohne Adresszeile. Alles andere ist gleich.
@@ -157,9 +157,11 @@ Schließt du die letzte tu.-Seite, beendet sich tu. Zeigt deine Leiste das tu.-S
 
 ## Mit TU anmelden
 
-1. In tu. auf **Mit TU anmelden** klicken. Ein Browserfenster geht auf.
-2. Dort **TU Wien Login** wählen und dich wie gewohnt mit Passwort und 2FA anmelden. Du hast 10 Minuten Zeit.
+1. In tu. auf **Mit TU anmelden** klicken. Beim ersten Mal geht die Anmeldeseite der TU in einem Fenster auf.
+2. Dort wie gewohnt mit Passwort und 2FA anmelden. Du hast 10 Minuten Zeit.
 3. Das Fenster schließt sich von selbst. Kurse, Fristen und Noten erscheinen.
+
+Danach läuft das Anmelden im Hintergrund. Ein Fenster kommt nur, wenn die TU wieder eine Eingabe braucht.
 
 <details>
 <summary><b>Was tu. beim ersten Start fragt</b></summary>
@@ -355,7 +357,7 @@ Oben stehen **Notenschnitt**, **bestandene LVAs** und dein **ECTS-Fortschritt** 
 - **Mehrere Studien:** Nennt TISS das Studium je Zeugnis, steht die ECTS-Summe je Studium darunter. Mit echten Daten ist das noch
   nicht getestet.
 - **Semesterziel:** Vorgabe sind 30 ECTS. Trag ein, was für dich passt. Mit **0** verschwindet der Balken.
-- **Alle TISS-Tabellen anzeigen** zeigt auch die einzelnen Prüfungsergebnisse.
+- **Alle TISS-Tabellen anzeigen** zeigt die Tabelle so, wie sie in TISS steht.
 
 </details>
 
@@ -384,7 +386,10 @@ Oben stehen **Notenschnitt**, **bestandene LVAs** und dein **ECTS-Fortschritt** 
   Kalender an.
 - **Erinnerungen:** **Einstellungen → Allgemein → Benachrichtigungen**. Dort stellst du ein, wie früh tu. an Abgaben erinnert und ob
   es fertige Transkripte und neue Noten meldet. **Senden** schickt eine Test-Nachricht.
-- **Anmelde-Wecker** unter **Kalender → + Wecker:** Was, wann, TISS-Link. tu. zählt herunter und meldet sich, wenn die Anmeldung öffnet.
+- **Anmelde-Wecker** unter **Kalender → + Wecker:** Was, wann, TISS-Link. tu. zählt herunter und meldet sich, wenn die Anmeldung öffnet. Der Stift
+  daneben ändert ihn.
+- **Saisonales:** Zu besonderen Tagen verkleidet sich dein Begleiter, zum Beispiel zu Silvester. Aus geht das unter
+  **Einstellungen → Aussehen → Saisonales**.
 
 <details>
 <summary><b>Auf dem Mac kommt keine Mitteilung?</b></summary>
@@ -583,7 +588,8 @@ Andere Fenster gehen dabei nicht auf. Deine Daten bleiben. Was neu ist, steht un
 - **Windows:** Während der Installation zeigt ein kleines tu.-Fenster, dass etwas geschieht. Danach öffnet sich tu. von selbst.
 - **Mac und Linux:** tu. richtet die neue Version ein, solange es noch offen ist. Danach ist es nur kurz weg. Bis dahin kannst du abbrechen.
 - Klappt etwas nicht, sagt dir tu. den Grund und bietet einen neuen Versuch an. Auf Mac und Linux läuft dann einfach die bisherige Version weiter.
-- **Beim Wechsel auf 1.7.0** gilt noch der alte Ablauf: tu. schließt sich, und es dauert kurz, bis wieder etwas zu sehen ist.
+- **Kommst du von 1.6.1 oder älter,** gilt beim ersten Mal noch der alte Ablauf: tu. schließt sich, und es dauert kurz, bis wieder etwas zu
+  sehen ist.
 - Ohne Internet oder wenn GitHub nicht erreichbar ist, kannst du tu. normal nutzen.
 - **Mac mit 1.5.1:** Der Knopf öffnet dort noch das ZIP. Führe stattdessen einmal die Zeile aus [Installieren](#mac) aus, danach
   geht es von selbst.
@@ -602,6 +608,7 @@ Andere Fenster gehen dabei nicht auf. Deine Daten bleiben. Was neu ist, steht un
 | Fenster bleibt leer (Windows) | „Microsoft Edge WebView2 Runtime“ installieren. Notlösung: `.venv\Scripts\python.exe desktop.py --browser` im Programmordner öffnet tu. im Browser |
 | tu. startet nicht | Windows: `Start_Windows.bat debug`, Mac: `Start_Mac.command`. Beide zeigen alle Meldungen. Linux: `~/.tuwel-helper/start.log` |
 | Anmeldefenster öffnet sich nicht | kurz warten, tu. lädt den Browser dafür bei Bedarf nach. Hilft das nicht, tu. noch einmal installieren, deine Daten bleiben. Linux: Chrome oder Chromium installieren (nicht aus dem Snap-Store) |
+| „Die TU hat dein gespeichertes Passwort abgelehnt“ | **Einstellungen → Konto & Login**: neues Passwort speichern. Bis dahin sendet tu. das alte nicht mehr, damit die TU dein Konto nicht sperrt |
 | tu. merkt sich nichts (Linux) | Schlüsselbund entsperren, dann **Einstellungen → Konto & Login → Erneut versuchen**. Fehlt er ganz: `gnome-keyring` installieren und neu am Rechner anmelden |
 | Keine Mitteilungen (Linux) | `libnotify` installieren (Ubuntu und Debian: `libnotify-bin`) |
 | „Ordner liegt zu tief“ (Windows) | tu. in einen kurzen Ordner wie `C:\tu` verschieben, darin den Unterordner `.venv` löschen und neu starten |
@@ -617,7 +624,7 @@ Andere Fenster gehen dabei nicht auf. Deine Daten bleiben. Was neu ist, steht un
 **Fehler melden:** **Einstellungen → Erweitert → Fehlerbericht → Exportieren** speichert eine Datei ohne Namen, Noten und Passwörter.
 Protokolle liegen in `~/.tuwel-helper` (Endung `.log`). Sieh sie vor dem Weitergeben auf persönliche Daten durch.
 
-**Noch nicht getestet:** ein echter Linux-Desktop, Macs mit Apple-Chip und Doppelstudien mit echten TISS-Daten. Stimmt etwas nicht, schreib
+**Noch nicht getestet:** andere Linux-Systeme als Ubuntu 24.04 in einer virtuellen Maschine, Macs mit Apple-Chip und Doppelstudien mit echten TISS-Daten. Stimmt etwas nicht, schreib
 bitte ein Issue.
 
 ---

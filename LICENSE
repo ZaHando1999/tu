@@ -24,10 +24,13 @@ Nur mit vorheriger Zustimmung von ZaHando1999:
 tu. kommt ohne Gewähr. Du nutzt es auf eigene Verantwortung. Soweit das Gesetz es
 zulässt, haftet ZaHando1999 nicht für Schäden, die durch die Nutzung entstehen.
 
-Programmteile anderer (zum Beispiel die Schrift Manrope, Python-Pakete, Browser
+Programmteile anderer (zum Beispiel die Schriften, Python-Pakete, Browser
 und Sprachmodelle) behalten ihre eigenen Lizenzen. Dieser Hinweis gilt für sie
 nicht und schränkt sie nicht ein. Die Liste steht in README.md unter
-„Drittanbieter“, die Lizenz der Schrift in static/fonts/OFL.txt.
+„Drittanbieter“, die Lizenzen der Schriften (Manrope, Lemonada, Limelight,
+Creepster, Lobster, Cabin Sketch, Graduate, Bubblegum Sans, Kaushan Script, Emilys Candy,
+Courgette, Bangers, Audiowide, Press Start 2P, Berkshire Swash, Ranchers, Almendra) in
+static/fonts.
 
 
 ENGLISH
@@ -50,7 +53,9 @@ Only with prior permission from ZaHando1999:
 tu. comes without any warranty. You use it at your own risk. To the extent
 permitted by law, ZaHando1999 is not liable for damage caused by its use.
 
-Parts made by others (for example the Manrope typeface, Python packages, browsers
+Parts made by others (for example the typefaces, Python packages, browsers
 and speech models) keep their own licences. This notice does not apply to them
 and does not restrict them. They are listed in README.md under “Drittanbieter”;
-the typeface licence is in static/fonts/OFL.txt.
+the licences of the typefaces (Manrope, Lemonada, Limelight, Creepster, Lobster,
+Cabin Sketch, Graduate, Bubblegum Sans, Kaushan Script, Emilys Candy, Courgette,
+Bangers, Audiowide, Press Start 2P, Berkshire Swash, Ranchers, Almendra) are in static/fonts.
