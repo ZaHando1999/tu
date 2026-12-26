@@ -28,12 +28,12 @@ TUWEL, TISS, Postfach, Fristen, Noten und Vorlesungsaufzeichnungen – in einer 
 | Dein Gerät | Empfohlener Weg | Danach |
 |---|---|---|
 | **Windows 10 / 11** | [**tu-Setup.exe herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Datei im Download-Ordner öffnen und den Installationsassistenten durchlaufen. |
-| **macOS (Intel / Apple-Chip)** | [**Terminal-Befehl kopieren**](#macos) | Einen Befehl im Terminal ausführen – lädt das Paket herunter und richtet alles automatisch ein. |
-| **Linux (64 Bit)** | [**Terminal-Befehl kopieren**](#linux) | Einen Befehl im Terminal ausführen – lädt das Paket herunter und richtet alles automatisch ein. |
+| **macOS (Intel / Apple-Chip)** | [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Entpacken, den Ordner `tu` in deinen Benutzerordner verschieben und [Anleitung](#macos) folgen. |
+| **Linux (64 Bit)** | [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Entpacken, `Start_Linux.sh` starten und [Anleitung](#linux) folgen. |
 
 **Alle Dateien auf einen Blick:** [Neueste Version auf GitHub Releases öffnen](https://github.com/ZaHando1999/tu/releases/latest). Klicke auf GitHub nicht auf **Code → Download ZIP**: Das wäre der Quellcode, nicht das fertige Programm.
 
-> **Wichtig:** Für macOS und Linux gibt es derzeit keinen separaten `.dmg`-, `.deb`- oder `.AppImage`-Installer. Verwende dort am besten den Installationsbefehl unten oder als manuelle Alternative `tu-clean.zip`.
+> **Wichtig:** Für macOS und Linux gibt es derzeit keinen separaten `.dmg`-, `.deb`- oder `.AppImage`-Installer. Lade dort einfach `tu-clean.zip` herunter und folge den kurzen Schritten unten.
 
 ---
 
@@ -103,54 +103,33 @@ Der Installer installiert normalerweise ohne Administratorrechte nach `%LOCALAPP
 
 Voraussetzungen: macOS 13 oder neuer auf Intel-Macs, macOS 14 oder neuer auf Macs mit Apple-Chip (M1 oder neuer) und ungefähr 3,5 GB freier Speicherplatz.
 
-**Empfohlen: mit einem Terminal-Befehl installieren**
+1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) und entpacke die Datei (Safari entpackt oft automatisch, sonst das ZIP im Ordner **Downloads** doppelklicken).
+2. Verschiebe den **ganzen Ordner `tu`** im Finder in deinen persönlichen Benutzerordner – **nicht** in **Downloads** oder **Dokumente** liegen lassen.
+3. Öffne den Ordner `tu` und doppelklicke auf **tu.** (`tu..app`). Die App muss im selben Ordner neben `desktop.py` liegen.
+4. **Wenn macOS die App blockiert:** Schließe die Warnung mit **Fertig**, öffne **Systemeinstellungen → Datenschutz & Sicherheit**, scrolle zu **Sicherheit** und klicke bei **tu.** auf **Dennoch öffnen**. Bestätige im nächsten Dialog erneut mit **Dennoch öffnen** (macOS fragt danach eventuell nach deinem Mac-Passwort).
+5. **Wichtig bei Fehlermeldung „muss neben `desktop.py` liegen“:** Ziehe im Finder **nur die App `tu.`** kurz aus dem Ordner `tu` heraus und sofort wieder hinein. Doppelklicke danach erneut auf **tu.**.
+6. Beim ersten Start lädt tu. automatisch die nötigen Komponenten (dauert ein paar Minuten). Fragt macOS nach Zugriff auf **Dokumente**, wähle **Erlauben** (dort legt tu. Unterlagen und Transkripte ab).
+7. **Für das Dock:** Rechtsklick auf das `tu.`-Symbol → **Optionen → Im Dock behalten**.
 
-1. Öffne **Terminal**. Drücke `⌘ + Leertaste`, tippe `Terminal` und drücke Enter.
-2. Kopiere die vollständige Zeile unten, füge sie in Terminal ein und drücke Enter:
-
-   ```bash
-   curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
-   ```
-
-3. Warte, bis Download und Einrichtung abgeschlossen sind. Das Skript lädt das aktuelle Paket, prüft den Download, installiert tu. unter `~/Documents/tu` und startet die App.
-4. Fragt macOS nach Zugriff auf **Dokumente**, wähle **Erlauben**. Dort kann tu. Studienunterlagen und Transkriptionsdateien ablegen.
-5. Für das Dock: Rechtsklick auf das `tu.`-Symbol → **Optionen → Im Dock behalten**.
-
-Das Skript benötigt kein `sudo` und sollte kein Administratorpasswort verlangen. Bei einem fehlgeschlagenen Update wird die vorherige Version wiederhergestellt. Einstellungen und Studieninhalte bleiben bei einem normalen Update erhalten.
-
-**Du aktualisierst von Version 1.5.1 oder älter?** Führe den Befehl oben einmal aus. Ab Version 1.6.0 kannst du Updates direkt in tu. starten.
-
-<details>
-<summary><b>Alternative: macOS ohne Terminal aus dem ZIP starten</b></summary>
-
-1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
-2. Öffne die ZIP-Datei im Ordner **Downloads**. macOS entpackt sie.
-3. Lege den entpackten Ordner `tu` zum Beispiel in **Dokumente**.
-4. Öffne den Ordner `tu` und starte die App (über `tu..app` oder `Start_Mac.command`).
-5. Blockiert macOS den Start mit dem Hinweis, dass der Entwickler nicht verifiziert werden kann, öffne **Systemeinstellungen → Datenschutz & Sicherheit**. Wähle im Sicherheitsbereich **Dennoch öffnen** / **Open Anyway**, sofern macOS diese Option anbietet. Bestätige die Rückfrage und starte die App erneut.
-6. Lass die App im Ordner `tu`. Du kannst einen Alias im Programme-Ordner anlegen, aber verschiebe die App selbst nicht aus ihrem Ordner.
-
-**Hinweis zu Browser-Downloads:** Über den Browser geladene ZIP-Pakete versieht macOS mit einem Quarantäne-Vermerk; je nach macOS-Version wird **Dennoch öffnen** nicht bei jeder Fehlermeldung angeboten. Falls der Start aus dem ZIP scheitert, verwende stattdessen die empfohlene Terminal-Installation oben. Deaktiviere Gatekeeper nicht systemweit. Siehe Apples [Anleitung zum sicheren Öffnen von Apps](https://support.apple.com/en-us/102445).
-
-</details>
+> **Warum nicht in Downloads oder Dokumente?** macOS blockiert heruntergeladene Apps aus diesen Ordnern oft zusätzlich oder startet sie isoliert (App Translocation), sodass `tu.` die Datei `desktop.py` nicht findet. Ein Ordner direkt im persönlichen Benutzerordner umgeht das. Deaktiviere Gatekeeper nicht systemweit. Siehe Apples [Anleitung zum sicheren Öffnen von Apps](https://support.apple.com/de-at/102445).
 
 <details>
 <summary><b>macOS: Wenn die App nicht startet oder ein Warndialog ohne „Dennoch öffnen“ erscheint</b></summary>
 
 1. Prüfe zuerst, ob in **Systemeinstellungen → Datenschutz & Sicherheit** im Bereich *Sicherheit* die Schaltfläche **Dennoch öffnen** erscheint. Falls nicht (oder wenn nur ein leerer Warndialog mit „OK“ erscheint), handelt es sich meist um einen Startfehler statt um Gatekeeper.
-2. Starte `Start_Mac.command` direkt im Terminal und prüfe das Startprotokoll, um die echte Fehlermeldung zu sehen (Passe den Pfad an, falls du woanders installiert hast):
+2. Starte `Start_Mac.command` direkt im Terminal und prüfe das Startprotokoll, um die echte Fehlermeldung zu sehen (passe den Pfad an, falls dein Ordner `tu` woanders liegt):
 
    ```bash
    cat ~/.tuwel-helper/start.log 2>/dev/null || true
-   cd "$HOME/Documents/tu"
+   cd "$HOME/tu"
    bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
    ```
 
 3. Falls macOS das App-Bundle selbst blockiert, kannst du Dateiattribute, Gatekeeper-Bewertung und Signatur ohne Änderung an Sicherheitseinstellungen so prüfen:
 
    ```bash
-   ls -la "$HOME/Documents/tu"
-   APP="$HOME/Documents/tu/tu..app"
+   ls -la "$HOME/tu"
+   APP="$HOME/tu/tu..app"
    xattr -lr "$APP"
    spctl --assess --type execute --verbose=4 "$APP"
    codesign --verify --deep --strict --verbose=2 "$APP"
@@ -166,37 +145,13 @@ Das Skript benötigt kein `sudo` und sollte kein Administratorpasswort verlangen
 
 Voraussetzungen: Ubuntu 20.04, Debian 11 oder Fedora 32 beziehungsweise neuer (64 Bit) und rund 3,5 GB freier Speicherplatz. Mit NVIDIA-Grafikkarte solltest du ungefähr 6 GB einplanen.
 
-**Empfohlen: mit einem Terminal-Befehl installieren**
+1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) und entpacke die Datei in einen festen Ordner (z. B. in deinen persönlichen Ordner als `~/tu`).
+2. Öffne den entpackten Ordner `tu` in deiner Dateiverwaltung.
+3. Starte **`Start_Linux.sh`** (Rechtsklick → **Als Programm ausführen**; falls die Datei nicht ausführbar ist, unter **Eigenschaften → Zugriffsrechte** den Haken bei *Ausführbar* setzen).
+4. Beim ersten Start lädt tu. automatisch alle benötigten Komponenten. Das kann ein paar Minuten dauern.
+5. Wenn dein System nach dem Passwort für den **Schlüsselbund** fragt, gib es ein. Dort können Zugangsdaten sicher gespeichert werden.
 
-1. Öffne **Terminal**.
-2. Kopiere den Befehl unten vollständig, füge ihn ins Terminal ein und drücke Enter:
-
-   ```bash
-   curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
-   ```
-
-3. Wenn `curl: command not found` erscheint, verwende stattdessen:
-
-   ```bash
-   wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
-   ```
-
-4. Wenn dein System nach dem Passwort für den **Schlüsselbund** fragt, gib es ein. Dort können Zugangsdaten sicher gespeichert werden.
-
-Nach der Installation findest du tu. im Anwendungsmenü. Das Skript installiert ohne `sudo` nach `~/.local/share/tu`, prüft den Paketdownload und lässt bei einem Fehler die vorherige Version bestehen.
-
-<details>
-<summary><b>Alternative: Installation aus dem ZIP</b></summary>
-
-1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) und entpacke die Datei.
-2. Öffne Terminal und wechsle in den entpackten Ordner `tu`.
-3. Starte das Installationsskript:
-
-   ```bash
-   bash install_linux.sh
-   ```
-
-</details>
+**Optional ins Anwendungsmenü eintragen:** Wenn du tu. wie eine normale App über das Anwendungsmenü starten möchtest, öffne im entpackten Ordner `tu` ein Terminal und führe einmal `bash install_linux.sh` aus.
 
 <details>
 <summary><b>Eigenes App-Fenster statt Browser</b></summary>
@@ -218,13 +173,7 @@ Fehlen diese Pakete oder verwendest du eine andere Distribution, öffnet sich tu
 - **Passwörter speichern:** Dafür braucht Linux einen System-Schlüsselbund, zum Beispiel GNOME Keyring oder KWallet. Ohne verfügbaren Schlüsselbund kannst du dich weiterhin normal im Login-Fenster anmelden; lediglich das sichere Speichern der Zugangsdaten steht dann nicht zur Verfügung.
 - **Beenden:** Schließe das Fenster. Wenn deine Desktop-Umgebung ein tu.-Symbol im Infobereich anzeigt, kann die App dort weiterlaufen. Über Rechtsklick → **Beenden** schließt du sie vollständig.
 - **Kein Symbol sichtbar?** GNOME zeigt AppIndicator-Symbole standardmäßig nicht immer an. Eine AppIndicator-Erweiterung kann das ergänzen.
-- **Deinstallieren:**
-
-  ```bash
-  bash ~/.local/share/tu/install_linux.sh --uninstall
-  ```
-
-  Einstellungen und Transkripte bleiben erhalten.
+- **Deinstallieren:** Lösche einfach den entpackten Ordner `tu` (falls du das Installationsskript genutzt hast: `bash ~/.local/share/tu/install_linux.sh --uninstall`). Einstellungen und Transkripte bleiben erhalten.
 - **Protokoll:** `~/.tuwel-helper/start.log`
 
 </details>
@@ -237,8 +186,8 @@ Fehlen diese Pakete oder verwendest du eine andere Distribution, öffnet sich tu
 |---|---|
 | `tu-Setup.exe` | Windows: fertiger Installer. Für die meisten Windows-Nutzer die richtige Datei. |
 | `tu-clean.zip` | Komplettes Programmpaket für macOS und Linux sowie manuelle Installation unter Windows. |
-| `install_mac.sh` | macOS: installieren, aktualisieren und entfernen. |
-| `install_linux.sh` | Linux: installieren, aktualisieren und entfernen. |
+| `install_mac.sh` | macOS: Skript zum Installieren, Aktualisieren und Entfernen. |
+| `install_linux.sh` | Linux: Skript zum Installieren, Aktualisieren und Entfernen. |
 | `version.json` | Versionsinformationen und Prüfdaten für Update- und Integritätsprüfungen. Nicht selbst öffnen oder ausführen. |
 
 **Nicht herunterladen:** `Source code (zip)` und `Source code (tar.gz)` sind automatisch von GitHub erzeugte Quellcode-Archive. Sie sind nicht die fertige App.
@@ -264,17 +213,8 @@ Die Sprache und das Aussehen kannst du beim ersten Start oder später unter **Ei
 - **macOS:** Standardmäßig beendet das Schließen des Fensters tu. vollständig. Das Verhalten lässt sich unter **Einstellungen → Allgemein → Fenster & Start** ändern. Mit `⌘Q` beendest du die App.
 - **Linux:** Das Verhalten hängt davon ab, ob deine Desktop-Umgebung ein Tray-/AppIndicator-Symbol anzeigt. Über dieses Symbol kannst du tu. vollständig beenden.
 - **Windows deinstallieren:** **Windows-Einstellungen → Apps → Installierte Apps → tu. → Deinstallieren**. Wenn Windows fragt, ob persönliche Daten gelöscht werden sollen, beachte, dass Transkripte und Downloads separat gespeichert bleiben.
-- **macOS deinstallieren:**
-
-  ```bash
-  bash ~/Documents/tu/install_mac.sh --uninstall
-  ```
-
-- **Linux deinstallieren:**
-
-  ```bash
-  bash ~/.local/share/tu/install_linux.sh --uninstall
-  ```
+- **macOS deinstallieren:** Lege den Ordner `tu` in den Papierkorb (falls über das Skript installiert: `bash ~/Applications/tu/install_mac.sh --uninstall`).
+- **Linux deinstallieren:** Lösche den entpackten Ordner `tu` (falls über das Skript installiert: `bash ~/.local/share/tu/install_linux.sh --uninstall`).
 
 Die Deinstallation der App löscht nicht automatisch alle Studieninhalte. App-Daten kannst du in tu. unter **Einstellungen → Erweitert → Datenschutz & Hinweise** verwalten. Transkripte, Folien, Backups und heruntergeladene Whisper-Modelle können separat erhalten bleiben. Die Browser-Erweiterung entfernst du direkt in den Einstellungen des jeweiligen Browsers.
 
@@ -446,10 +386,10 @@ Choose your operating system. You do not need a GitHub account, Git, or programm
 | Your device | Recommended | Next step |
 |---|---|---|
 | **Windows 10 / 11** | [**Download tu-Setup.exe**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-Setup.exe) | Open the file in Downloads and follow the setup wizard. |
-| **macOS (Intel / Apple silicon)** | [**Copy Terminal command**](#macos-1) | Run one command in Terminal – downloads and sets everything up automatically. |
-| **Linux (64-bit)** | [**Copy Terminal command**](#linux-1) | Run one command in a terminal – downloads and sets everything up automatically. |
+| **macOS (Intel / Apple silicon)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Unzip, move the `tu` folder to your home folder and follow the [macOS steps](#macos-1). |
+| **Linux (64-bit)** | [**Download tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) | Extract, run `Start_Linux.sh` and follow the [Linux steps](#linux-1). |
 
-[**See all files in the latest release**](https://github.com/ZaHando1999/tu/releases/latest). Do not click **Code → Download ZIP**: that downloads source code, not the ready-to-use app. There is currently no separate `.dmg`, `.deb`, or `.AppImage` installer; use the Terminal command below or `tu-clean.zip` as the manual alternative.
+[**See all files in the latest release**](https://github.com/ZaHando1999/tu/releases/latest). Do not click **Code → Download ZIP**: that downloads source code, not the ready-to-use app. There is currently no separate `.dmg`, `.deb`, or `.AppImage` installer; simply download `tu-clean.zip` and follow the steps below.
 
 **tu.** brings your TU Wien student life together: courses, deadlines, grades, exams, university mail and lecture recordings in one desktop app. It runs on your computer without telemetry or analytics. This is an independent student project and is not affiliated with TU Wien.
 
@@ -503,54 +443,33 @@ The installer normally requires no administrator rights and installs to `%LOCALA
 
 Requirements: macOS 13 or later on Intel Macs; macOS 14 or later on Macs with an Apple chip (M1 or later); about 3.5 GB of free disk space.
 
-**Recommended: install with one Terminal command**
+1. Download and unzip [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) (Safari often unzips automatically; otherwise double-click the ZIP in **Downloads**).
+2. Move the **entire `tu` folder** in Finder into your home folder – do **not** leave it in **Downloads** or **Documents**.
+3. Open the `tu` folder and double-click **tu.** (`tu..app`). Keep the app inside the `tu` folder next to `desktop.py`.
+4. **If macOS blocks tu.:** Close the alert, go to **System Settings → Privacy & Security**, scroll to **Security**, click **Open Anyway**, and confirm **Open Anyway** again (an administrator password may be required).
+5. **If tu. says it must be next to `desktop.py`:** Drag **only the `tu.` app** out of the `tu` folder in Finder and immediately back in, then double-click it again.
+6. On first launch, tu. automatically downloads its required components (takes a few minutes). When macOS asks for access to **Documents**, select **Allow** (tu. stores study materials and transcripts there).
+7. **For the Dock:** Right-click the `tu.` icon → **Options → Keep in Dock**.
 
-1. Open **Terminal**. Press `⌘ + Space`, type `Terminal`, then press Enter.
-2. Copy the complete command below, paste it into Terminal and press Enter:
-
-   ```bash
-   curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_mac.sh | bash
-   ```
-
-3. Wait for setup to finish. The script downloads the latest package, checks the download, installs tu. into `~/Documents/tu` and starts the app.
-4. When macOS asks for access to **Documents**, select **Allow**. tu. can store study materials and transcription files there.
-5. For the Dock: right-click the `tu.` icon → **Options → Keep in Dock**.
-
-The script does not use `sudo` and should not ask for an administrator password. If an update fails, the previous version is restored. Normal updates preserve your settings and study data.
-
-**Updating from version 1.5.1 or earlier?** Run the command above once. From version 1.6.0 onwards, you can start updates from inside tu.
-
-<details>
-<summary><b>Alternative: start from the ZIP without Terminal</b></summary>
-
-1. Download [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip).
-2. Open the ZIP file in **Downloads**. macOS extracts it.
-3. Move the extracted `tu` folder to **Documents**, for example.
-4. Open the `tu` folder and start the app (via `tu..app` or `Start_Mac.command`).
-5. If macOS blocks the app because the developer cannot be verified, open **System Settings → Privacy & Security**. Under Security, select **Open Anyway**, if macOS offers it. Confirm and open the app again.
-6. Keep the app inside the `tu` folder. You can create an alias in Applications, but do not move the app bundle itself out of its folder.
-
-**Note on browser downloads:** macOS marks ZIP files downloaded in a browser with a quarantine attribute, and **Open Anyway** is not offered for every type of error. If launching from the ZIP fails, use the recommended Terminal command above instead. Do not disable Gatekeeper globally. See Apple's guide to [safely opening apps on Mac](https://support.apple.com/en-us/102445).
-
-</details>
+> **Why not Downloads or Documents?** macOS often blocks downloaded apps in these folders or launches them in isolation (App Translocation), preventing `tu.` from finding `desktop.py`. Placing the `tu` folder directly in your home folder avoids this. Do not disable Gatekeeper globally. See Apple's guide to [safely opening apps on Mac](https://support.apple.com/en-us/102445).
 
 <details>
 <summary><b>macOS troubleshooting</b></summary>
 
 1. First check **System Settings → Privacy & Security** under *Security* to see whether **Open Anyway** is offered. If it is not shown (or you only see an empty warning dialog with "OK"), it is usually a startup error rather than Gatekeeper.
-2. Run `Start_Mac.command` directly in Terminal and check the startup log to capture the actual error output (adjust the path if you installed somewhere else):
+2. Run `Start_Mac.command` directly in Terminal and check the startup log to capture the actual error output (adjust the path if your `tu` folder is somewhere else):
 
    ```bash
    cat ~/.tuwel-helper/start.log 2>/dev/null || true
-   cd "$HOME/Documents/tu"
+   cd "$HOME/tu"
    bash -x ./Start_Mac.command 2>&1 | tee "$HOME/Desktop/tu-start-debug.log"
    ```
 
 3. If macOS blocks the app bundle itself, you can inspect file attributes, Gatekeeper assessment and the code signature without changing any security settings:
 
    ```bash
-   ls -la "$HOME/Documents/tu"
-   APP="$HOME/Documents/tu/tu..app"
+   ls -la "$HOME/tu"
+   APP="$HOME/tu/tu..app"
    xattr -lr "$APP"
    spctl --assess --type execute --verbose=4 "$APP"
    codesign --verify --deep --strict --verbose=2 "$APP"
@@ -566,37 +485,13 @@ The script does not use `sudo` and should not ask for an administrator password.
 
 Requirements: Ubuntu 20.04, Debian 11 or Fedora 32 and later (64-bit), with about 3.5 GB free disk space. Allow around 6 GB when using an NVIDIA GPU.
 
-**Recommended: install with one Terminal command**
+1. Download [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) and extract it to a permanent folder (e.g. `~/tu`).
+2. Open the extracted `tu` folder in your file manager.
+3. Run **`Start_Linux.sh`** (right-click → **Run as a Program**, or enable *Allow executing file as program* in its properties first).
+4. On first launch, tu. downloads its required components (takes a few minutes).
+5. If your system asks for the password for the **keyring**, enter it. tu. can use it to store credentials securely.
 
-1. Open a terminal.
-2. Copy the complete command below, paste it into the terminal and press Enter:
-
-   ```bash
-   curl -fsSL https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
-   ```
-
-3. If `curl: command not found` appears, use this instead:
-
-   ```bash
-   wget -qO- https://github.com/ZaHando1999/tu/releases/latest/download/install_linux.sh | bash
-   ```
-
-4. If your system asks for the password for the **keyring**, enter it. tu. can use it to store credentials securely.
-
-After installation, tu. appears in your application menu. The installer does not use `sudo`; it installs into `~/.local/share/tu`, verifies the package download and preserves the previous version if an update fails.
-
-<details>
-<summary><b>Alternative: install from the ZIP</b></summary>
-
-1. Download [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) and extract it.
-2. Open a terminal and change into the extracted `tu` folder.
-3. Run the installer:
-
-   ```bash
-   bash install_linux.sh
-   ```
-
-</details>
+**Optional – add to your applications menu:** Open a terminal inside the extracted `tu` folder and run `bash install_linux.sh` once.
 
 <details>
 <summary><b>Native app window instead of browser</b></summary>
@@ -618,13 +513,7 @@ If these packages are missing, or you use another distribution, tu. opens in you
 - **Saving passwords:** Linux needs a system keyring such as GNOME Keyring or KWallet. Without one, you can still sign in through the normal login window, but secure credential storage is unavailable.
 - **Quit:** Close the window. If your desktop environment displays a tu. tray/AppIndicator icon, the app may keep running there. Right-click the icon and select **Quit** to exit completely.
 - **No tray icon?** GNOME does not always display AppIndicator icons by default. An AppIndicator extension can add support.
-- **Uninstall:**
-
-  ```bash
-  bash ~/.local/share/tu/install_linux.sh --uninstall
-  ```
-
-  Your settings and transcripts are kept.
+- **Uninstall:** Simply delete the extracted `tu` folder (or if you used the installer script, run `bash ~/.local/share/tu/install_linux.sh --uninstall`). Your settings and transcripts are kept.
 - **Startup log:** `~/.tuwel-helper/start.log`
 
 </details>
@@ -637,8 +526,8 @@ If these packages are missing, or you use another distribution, tu. opens in you
 |---|---|
 | `tu-Setup.exe` | Windows: the ready-to-run installer. The correct choice for most Windows users. |
 | `tu-clean.zip` | Complete application package for macOS and Linux, and manual installation on Windows. |
-| `install_mac.sh` | macOS: install, update and uninstall. |
-| `install_linux.sh` | Linux: install, update and uninstall. |
+| `install_mac.sh` | macOS: script to install, update and uninstall. |
+| `install_linux.sh` | Linux: script to install, update and uninstall. |
 | `version.json` | Version and integrity data used by update checks. You do not need to open or run it. |
 
 **Do not download:** `Source code (zip)` and `Source code (tar.gz)` are source archives generated by GitHub. They are not the ready-to-use app.
@@ -650,17 +539,8 @@ If these packages are missing, or you use another distribution, tu. opens in you
 - **macOS:** By default, closing the window quits tu. Change this under **Settings → General → Window & Startup**. `⌘Q` quits the app.
 - **Linux:** Behaviour depends on whether your desktop environment displays a tray/AppIndicator icon. Use that icon to quit completely.
 - **Uninstall on Windows:** **Windows Settings → Apps → Installed apps → tu. → Uninstall**. If Windows asks whether to delete personal data, note that transcripts and downloads are stored separately.
-- **Uninstall on macOS:**
-
-  ```bash
-  bash ~/Documents/tu/install_mac.sh --uninstall
-  ```
-
-- **Uninstall on Linux:**
-
-  ```bash
-  bash ~/.local/share/tu/install_linux.sh --uninstall
-  ```
+- **Uninstall on macOS:** Move the `tu` folder to the Trash (or if installed via script: `bash ~/Applications/tu/install_mac.sh --uninstall`).
+- **Uninstall on Linux:** Delete the extracted `tu` folder (or if installed via script: `bash ~/.local/share/tu/install_linux.sh --uninstall`).
 
 Uninstalling the app does not automatically delete all study files. Manage app data under **Settings → Advanced → Privacy & Notices**. Transcripts, slides, backups and downloaded Whisper models may remain separately. Remove the browser extension through the relevant browser's extension settings.
 
