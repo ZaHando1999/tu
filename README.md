@@ -1,24 +1,14 @@
-<div align="center">
-
-<img src="logo.png" alt="tu. Logo" width="110" />
-
 # tu.
 
-**Dein Studium an der TU Wien. An einem Ort.**
+<a id="deutsch"></a>
 
-TUWEL, TISS, Postfach, Fristen, Noten und Vorlesungsaufzeichnungen – in einer lokalen Desktop-App für Windows, macOS und Linux.
+**Was ist heute fällig?** tu. zeigt dir die nächste TUWEL-Abgabe, deinen TISS-Stundenplan und wie viele ECTS dir noch zum Semesterziel fehlen.
 
-[![Release](https://img.shields.io/badge/Release-2.1.0-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](#windows)
-[![macOS](https://img.shields.io/badge/macOS-Intel%20%2F%20Apple%20Silicon-8957e5?style=flat-square&logo=apple&logoColor=white)](#macos)
-[![Linux](https://img.shields.io/badge/Linux-64--Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#linux)
-[![Sprache](https://img.shields.io/badge/DE%20%2F%20EN-2ea44f?style=flat-square)](#english)
+[**Download**](#download-tu) · [Rückblick](#dein-semesterrückblick) · [English](#english) · [Neueste Version](https://github.com/ZaHando1999/tu/releases/latest)
 
-[Download](#download-tu) · [Deutsch](#deutsch) · [English](#english) · [Installationsanleitung](SETUP_TUTORIAL.md) · [Alle Releases](https://github.com/ZaHando1999/tu/releases)
+![Heute in tu. mit Countdown für Übungsblatt 7, Terminen und 25 von 30 ECTS](docs/bilder/heute.png)
 
-</div>
-
----
+Kostenlos für Windows, macOS und Linux · Deutsch und Englisch · Inoffizielles Studierendenprojekt für die TU Wien
 
 <a id="download-tu"></a>
 ## Download tu.
@@ -37,28 +27,43 @@ TUWEL, TISS, Postfach, Fristen, Noten und Vorlesungsaufzeichnungen – in einer 
 
 ---
 
-## Deutsch
+## Dein Semesterrückblick
 
-**tu.** bündelt deinen Studienalltag: Kurse, Abgaben, Noten, Prüfungen, Mails und Vorlesungsaufzeichnungen. Die App läuft auf deinem eigenen Rechner. Sie enthält keine Telemetrie oder Analytics und ist ein inoffizielles Studierendenprojekt – keine offizielle Anwendung der TU Wien.
+Wie oft fiel in deinen Vorlesungen „im Prinzip“? Foxi zählt mit. Unter **Noten → Studium** siehst du auch deine Fokus-Runden, bestätigten Abgaben und ECTS. Die letzte Karte kannst du als Bild speichern.
 
-<p align="center">
-  <img src="dashboard.jpeg" alt="tu. Dashboard mit Fristen und Studienübersicht" width="90%" />
-</p>
-<p align="center">
-  <img src="postfach.jpeg" alt="tu. Postfach" width="90%" />
+<p>
+  <img src="docs/bilder/rueckblick.png" width="49%" alt="Foxi zeigt den typischen Ausdruck aus den Transkripten. 412-mal im Prinzip." />
+  <img src="docs/bilder/semester.png" width="49%" alt="Semesterbilanz mit 38 Stunden Vorlesung, 64 Fokus-Runden, 23 Abgaben und 27 ECTS" />
 </p>
 
-### Was du mit tu. machen kannst
+<details>
+<summary><b>Vorlesungen durchsuchen und Anki-Karten erstellen</b></summary>
 
-- **Startseite und Fristen:** Sieh, was heute und als Nächstes wichtig ist. Dazu gehören Abgabestatus, Übungsblätter, dein TISS-Kalender und eigene Fristen – auch direkt aus Mails. Mit `Strg+K` (macOS: `⌘K`) findest du Kurse, Fristen, Prüfungen, Noten und vieles mehr.
-- **Vorlesungen lokal transkribieren:** Lade TUWEL-Aufzeichnungen herunter, erstelle lokal durchsuchbare Transkripte und erfasse Folienbilder. Merke wichtige Stellen mit Notizen und exportiere sie als Anki-Karten.
-- **Prüfungen und Noten:** Sammle Unterlagen, gemerkte Stellen, frühere Testauswertungen, Prüfungsraum, erlaubte Hilfsmittel und Sitzplatz an einem Ort. Berechne deinen ECTS-gewichteten Schnitt, simuliere Noten und lass dir ausrechnen, wie viele Punkte dir noch auf eine positive Note fehlen.
-- **Studienplanung und Kurse:** Lade Kursdateien gesammelt herunter, vergib Kurznamen wie „ADM“, merke dir LVAs für das nächste Semester, prüfe Übungsgruppen auf Überschneidungen und plane ECTS-Ziele.
-- **Postfach und Login:** Lies TU-Mails nach Kursen sortiert. tu. kann deine TU-Sitzung im Hintergrund aktiv halten. Mit der Browser-Erweiterung bleibst du auch in Chrome, Edge, Firefox oder Safari angemeldet.
-- **Fokus und Begleiter:** Nutze den Fokus-Timer – auf Wunsch je Kurs –, wähle aus 7 Farbthemen und schalte 23 Begleiter durch Fokuszeit, erledigte Fristen und Erfolge frei.
-- **KI-Anbindung (MCP):** Verbinde unterstützte KI-Apps, um Fragen zu deinen Kursen, Fristen und Transkripten zu stellen.
+Such nach „Linksrotation“ und lies die Erklärung neben der passenden Folie. tu. transkribiert auf deinem Rechner. Gemerkte Stellen kannst du mit Folien als Anki-Karten exportieren.
 
----
+![Mitschrift bei Minute 7:24 mit der Linksrotation im Suchbaum und dem Anki-Export](docs/bilder/vorlesung.png)
+
+</details>
+
+<details>
+<summary><b>Was macht ein Einser mit deinem Schnitt?</b></summary>
+
+Im Beispiel bringt ein Einser in einer LVA mit 8 ECTS den Schnitt von **1,88 auf 1,66**. Die echten Noten bleiben unverändert.
+
+![Notensimulation mit einer geplanten LVA und neuem ECTS-gewichteten Schnitt](docs/bilder/schnitt.png)
+
+</details>
+
+<details>
+<summary><b>Fokus-Runden starten und 23 Begleiter entdecken</b></summary>
+
+Wähle einen Kurs und leg für 15, 25 oder 50 Minuten los. Mit Fokuszeit, erledigten Abgaben und geheimen Erfolgen schaltest du neue Begleiter frei.
+
+![Zwei von zwei Fokus-Runden geschafft, Wochenstatistik und alle 23 Begleiter im Sakura-Design](docs/bilder/begleiter.png)
+
+</details>
+
+<sub>Alle Screenshots zeigen tu. 2.1.1 mit Beispieldaten.</sub>
 
 ## Installation
 
@@ -205,6 +210,9 @@ Die Sprache und das Aussehen kannst du beim ersten Start oder später unter **Ei
 **Ausführliche Schritt-für-Schritt-Anleitung:** [SETUP_TUTORIAL.md](SETUP_TUTORIAL.md)
 
 ---
+
+<details>
+<summary><b>Hilfe, Einstellungen und Datenschutz</b></summary>
 
 ## Updates, Schließen und Deinstallieren
 
@@ -377,6 +385,8 @@ Wenn du einen Fehler findest oder eine der genannten Umgebungen testest, ist ein
 
 ---
 
+</details>
+
 ## English
 
 ### Download tu.
@@ -391,23 +401,7 @@ Choose your operating system. You do not need a GitHub account, Git, or programm
 
 [**See all files in the latest release**](https://github.com/ZaHando1999/tu/releases/latest). Do not click **Code → Download ZIP**: that downloads source code, not the ready-to-use app. There is currently no separate `.dmg`, `.deb`, or `.AppImage` installer; simply download `tu-clean.zip` and follow the steps below.
 
-**tu.** brings your TU Wien student life together: courses, deadlines, grades, exams, university mail and lecture recordings in one desktop app. It runs on your computer without telemetry or analytics. This is an independent student project and is not affiliated with TU Wien.
-
-<p align="center">
-  <img src="dashboard.jpeg" alt="tu. dashboard" width="90%" />
-</p>
-
-### Features
-
-- **Home and deadlines:** See what is due today and what is coming up, including submission status, exercise sheets, your TISS calendar and custom deadlines. Use `Ctrl+K` (`⌘K` on macOS) to search across courses, deadlines, exams and grades.
-- **Local lecture transcription:** Download TUWEL recordings, create searchable transcripts locally, capture slides, bookmark important passages and export them to Anki.
-- **Exams and grades:** Keep course materials, bookmarks, past test reviews, exam rooms, permitted aids and your seat together. Calculate your ECTS-weighted GPA, simulate grades and see how many points you still need to pass.
-- **Degree planning:** Download course files in batches, use short course names, save courses for the next semester, check exercise-group clashes and plan ECTS targets.
-- **Inbox and sign-in:** Read university emails by course. tu. can keep your TU session active in the background. The browser extension can also keep you signed in to TUWEL and TISS.
-- **Focus and companions:** Use the focus timer, choose from 7 themes and unlock 23 companions through focus time, completed deadlines and achievements.
-- **MCP integrations:** Connect supported AI apps to ask questions about your courses, deadlines and transcripts.
-
----
+**tu.** brings TUWEL deadlines, your TISS timetable and university email together on your computer. Search lecture transcripts, export Anki cards and try out grades. Your [semester recap](#dein-semesterrückblick) even picks out a phrase that kept coming up in lectures.
 
 ## Installation
 
@@ -531,6 +525,9 @@ If these packages are missing, or you use another distribution, tu. opens in you
 | `version.json` | Version and integrity data used by update checks. You do not need to open or run it. |
 
 **Do not download:** `Source code (zip)` and `Source code (tar.gz)` are source archives generated by GitHub. They are not the ready-to-use app.
+
+<details>
+<summary><b>Help, settings and privacy</b></summary>
 
 ## Updates, quit and uninstall
 
@@ -702,6 +699,8 @@ When reporting a problem, include your operating system, version, installation m
 - Bundled tools such as FFmpeg and separately downloaded browsers and models are subject to their own licences.
 
 ---
+
+</details>
 
 ## Copyright and use
 
