@@ -1,10 +1,22 @@
-# tu.
-
 <a id="deutsch"></a>
 
-**Was ist heute fällig?** tu. zeigt dir die nächste TUWEL-Abgabe, deinen TISS-Stundenplan und wie viele ECTS dir noch zum Semesterziel fehlen.
+<div align="center">
 
-[**Download**](#download-tu) · [Rückblick](#dein-semesterrückblick) · [English](#english) · [Neueste Version](https://github.com/ZaHando1999/tu/releases/latest)
+<img src="docs/bilder/logo.png" alt="tu. Logo" width="110" />
+
+# tu.
+
+**Dein Studium an der TU Wien. An einem Ort.**
+
+[![Release](https://img.shields.io/badge/Release-2.1.1-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](#windows)
+[![macOS](https://img.shields.io/badge/macOS-Intel%20%2F%20Apple%20Silicon-8957e5?style=flat-square&logo=apple&logoColor=white)](#macos)
+[![Linux](https://img.shields.io/badge/Linux-64--Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#linux)
+[![Sprache](https://img.shields.io/badge/DE%20%2F%20EN-2ea44f?style=flat-square)](#english)
+
+[**Download**](#download-tu) · [Rückblick](#dein-semesterrückblick) · [English](#english) · [Anleitung](SETUP_TUTORIAL.md)
+
+</div>
 
 ![Heute in tu. mit Countdown für Übungsblatt 7, Terminen und 25 von 30 ECTS](docs/bilder/heute.png)
 
