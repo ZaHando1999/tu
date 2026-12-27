@@ -4,7 +4,6 @@
 
 <img src="docs/bilder/logo.png" alt="tu. Logo" width="110" />
 
-# tu.
 
 **Dein Studium an der TU Wien. An einem Ort.**
 
