@@ -8,7 +8,7 @@
 
 **Dein Studium an der TU Wien. An einem Ort.**
 
-[![Release](https://img.shields.io/badge/Release-2.1.1-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
+[![Release](https://img.shields.io/badge/Release-2.1.2-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](#windows)
 [![macOS](https://img.shields.io/badge/macOS-Intel%20%2F%20Apple%20Silicon-8957e5?style=flat-square&logo=apple&logoColor=white)](#macos)
 [![Linux](https://img.shields.io/badge/Linux-64--Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#linux)
@@ -42,6 +42,8 @@ Kostenlos für Windows, macOS und Linux · Deutsch und Englisch · Inoffizielles
 ## Dein Semesterrückblick
 
 Wie oft fiel in deinen Vorlesungen „im Prinzip“? Foxi zählt mit. Unter **Noten → Studium** siehst du auch deine Fokus-Runden, bestätigten Abgaben und ECTS. Die letzte Karte kannst du als Bild speichern.
+
+Wenn genug Daten vorliegen, findest du ab 1. März für das Wintersemester und ab 1. Oktober für das Sommersemester einen Hinweis unter **Heute**. Du kannst den Rückblick auch später unter **Noten → Studium** öffnen.
 
 <p>
   <img src="docs/bilder/rueckblick.png" width="49%" alt="Foxi zeigt den typischen Ausdruck aus den Transkripten. 412-mal im Prinzip." />
@@ -119,6 +121,8 @@ Der Installer installiert normalerweise ohne Administratorrechte nach `%LOCALAPP
 **Intel und Apple Silicon**
 
 Voraussetzungen: macOS 13 oder neuer auf Intel-Macs, macOS 14 oder neuer auf Macs mit Apple-Chip (M1 oder neuer) und ungefähr 3,5 GB freier Speicherplatz.
+
+> Auf Intel-Macs mit macOS 27 öffnet sich tu. im Browser, um einen Absturz beim Start zu vermeiden.
 
 1. Lade [**tu-clean.zip herunterladen**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) und entpacke die Datei (Safari entpackt oft automatisch, sonst das ZIP im Ordner **Downloads** doppelklicken).
 2. Verschiebe den **ganzen Ordner `tu`** im Finder in deinen persönlichen Benutzerordner – **nicht** in **Downloads** oder **Dokumente** liegen lassen.
@@ -218,6 +222,8 @@ Für den Start reichen die ersten zwei Schritte:
 3. Drücke `Strg+K` (macOS: `⌘K`), um Kurse, Fristen, Noten und weitere Inhalte direkt zu finden.
 
 Die Sprache und das Aussehen kannst du beim ersten Start oder später unter **Einstellungen → Aussehen** ändern. Die übrigen Einrichtungsoptionen kannst du überspringen und später nachholen.
+
+Ohne gespeicherte Größe startet die Desktop-App mit **Normal**. Wenn du in 2.1.1 **Automatisch** verwendet hast, wähle es nach dem Update unter **Einstellungen → Aussehen → Größe** erneut aus.
 
 **Ausführliche Schritt-für-Schritt-Anleitung:** [SETUP_TUTORIAL.md](SETUP_TUTORIAL.md)
 
@@ -376,7 +382,7 @@ Weitere Hilfe: [SETUP_TUTORIAL.md – Etwas klappt nicht?](SETUP_TUTORIAL.md#etw
 
 - **Windows:** Installer- und ZIP-Installation sind dokumentiert.
 - **Linux:** In einer Ubuntu-24.04-VM mit GNOME getestet, jedoch ohne echte TU-Anmeldung. Andere Distributionen und Desktop-Umgebungen sind noch nicht umfassend getestet.
-- **macOS:** Auf einem Intel-Mac in einer virtuellen Maschine geprüft. Macs mit Apple Silicon (M1 und neuer) sind derzeit noch nicht getestet.
+- **macOS:** In einer Intel-VM mit macOS 26.7.4 im App-Fenster und mit macOS 27.2 im Browsermodus gestartet. Auf Apple Silicon (M1 und neuer) noch nicht getestet.
 - **Doppelstudium:** Noch nicht mit echten TISS-Daten geprüft.
 
 Wenn du einen Fehler findest oder eine der genannten Umgebungen testest, ist ein [GitHub-Issue](https://github.com/ZaHando1999/tu/issues) hilfreich. Bitte gib Betriebssystem, Version, Installationsweg und eine genaue Fehlerbeschreibung an. Teile keine Passwörter, 2FA-Codes oder persönlichen Kalenderlinks.
@@ -415,6 +421,8 @@ Choose your operating system. You do not need a GitHub account, Git, or programm
 
 **tu.** brings TUWEL deadlines, your TISS timetable and university email together on your computer. Search lecture transcripts, export Anki cards and try out grades. Your [semester recap](#dein-semesterrückblick) even picks out a phrase that kept coming up in lectures.
 
+If there’s enough activity to show a recap, you’ll see a notice on **Today** from 1 March for the winter semester or 1 October for the summer semester. You can also open it later under **Grades → Degree**.
+
 ## Installation
 
 ### Windows
@@ -448,6 +456,8 @@ The installer normally requires no administrator rights and installs to `%LOCALA
 **Intel and Apple silicon**
 
 Requirements: macOS 13 or later on Intel Macs; macOS 14 or later on Macs with an Apple chip (M1 or later); about 3.5 GB of free disk space.
+
+> On Intel Macs running macOS 27, tu. opens in your browser to avoid a crash at startup.
 
 1. Download and unzip [**tu-clean.zip**](https://github.com/ZaHando1999/tu/releases/latest/download/tu-clean.zip) (Safari often unzips automatically; otherwise double-click the ZIP in **Downloads**).
 2. Move the **entire `tu` folder** in Finder into your home folder – do **not** leave it in **Downloads** or **Documents**.
@@ -544,6 +554,7 @@ If these packages are missing, or you use another distribution, tu. opens in you
 ## Updates, quit and uninstall
 
 - **Updates:** tu. checks for updates on startup. When an update is available, click **Update now**. Normal updates preserve settings, sign-in and transcripts.
+- **Display size:** The desktop app defaults to **Normal** when no size is saved. If you used **Automatic** in 2.1.1, select it again under **Settings → Appearance → Size** after updating.
 - **Windows:** tu. may keep running in the system tray after the window is closed. Right-click its icon and select **Quit**.
 - **macOS:** By default, closing the window quits tu. Change this under **Settings → General → Window & Startup**. `⌘Q` quits the app.
 - **Linux:** Behaviour depends on whether your desktop environment displays a tray/AppIndicator icon. Use that icon to quit completely.
@@ -691,7 +702,7 @@ More help: [SETUP_TUTORIAL.md – Something not working?](SETUP_TUTORIAL.md#etwa
 
 - **Windows:** Installer and ZIP installation are documented.
 - **Linux:** Tested in an Ubuntu 24.04 GNOME virtual machine, but without a real TU sign-in. Other distributions and desktop environments have not been comprehensively tested.
-- **macOS:** Tested on an Intel Mac in a virtual machine. Apple silicon Macs (M1 and later) have not yet been tested.
+- **macOS:** Launched in an Intel VM using the app window on macOS 26.7.4 and browser mode on macOS 27.2. Apple silicon (M1 and later) remains untested.
 - **Double degrees:** Not yet tested with real TISS data.
 
 When reporting a problem, include your operating system, version, installation method and a precise description. Do not share passwords, 2FA codes or private TISS calendar links.
