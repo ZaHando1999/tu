@@ -1,6 +1,6 @@
 # tu. · Drittanbieter und Lizenzen
 
-[English](#english) · [Projektlizenz](LICENSE) · [README](README.md) · v2.1.4
+[English](#english) · [Projektlizenz](LICENSE) · [README](README.md) · v2.1.5
 
 Die [Projektlizenz](LICENSE) gilt für die eigenen Bestandteile von tu. Für die unten genannten Komponenten gelten die Rechte und Bedingungen ihrer jeweiligen Urheber. In den gemeinsamen Tabellen findest du Links zu den Projekten und den verwendeten Versionen.
 
@@ -13,7 +13,7 @@ Die [Projektlizenz](LICENSE) gilt für die eigenen Bestandteile von tu. Für die
 <a id="english"></a>
 ## Third-party notices
 
-[Project licence](LICENSE) · [README in English](README.md#english) · v2.1.4
+[Project licence](LICENSE) · [README in English](README.md#english) · v2.1.5
 
 The project licence applies to tu.’s own work. Third-party components retain the rights and conditions granted by their authors. The shared tables below link to projects and versions.
 

@@ -480,6 +480,8 @@ Bei ChatGPT steht `tuwel-helper` danach unter Einstellungen → **MCP servers**.
 
 ## Sicherung und Speicherplatz
 
+**Vor dem Gerätewechsel oder Zurücksetzen** kannst du unter **Begleiter → Freunde → Online-Profil löschen** dein Ranglistenprofil entfernen. Bestätige mit **Endgültig löschen** und warte auf die Rückmeldung. Für die Löschung brauchst du Internet und den Schlüssel im Tresor deines bisherigen Geräts. [Was gelöscht wird](PRIVACY.md#online-profil-löschen) · [English](PRIVACY.md#delete-your-online-profile)
+
 * **Neuer Rechner:** **Einstellungen → Erweitert → Einstellungen sichern → Sichern**, auf dem neuen Rechner **Sicherung laden →
   Datei wählen …**. Passwörter und Kalenderlink sind nicht dabei, die trägst du neu ein.
 

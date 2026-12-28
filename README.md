@@ -8,7 +8,7 @@
 
 **Dein Studium an der TU Wien. An einem Ort.**
 
-[![Release](https://img.shields.io/badge/Release-2.1.4-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
+[![Release](https://img.shields.io/badge/Release-2.1.5-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](#windows)
 [![macOS](https://img.shields.io/badge/macOS-Intel%20%2F%20Apple%20Silicon-8957e5?style=flat-square&logo=apple&logoColor=white)](#macos)
 [![Linux](https://img.shields.io/badge/Linux-64--Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#linux)
@@ -54,6 +54,8 @@ Unter **Begleiter → Freunde** wählst du einen Spitznamen und aktivierst das R
 | Wieder „Weiterlesen“ auf der Startseite sehen | **Auf Startseite zeigen** ausschalten |
 | Den grünen Punkt beim Lernen ausblenden | **Lernstatus teilen** ausschalten |
 | Die Siegerehrung erneut ansehen | **Letzte Woche** öffnen |
+
+**Neu in v2.1.5** · Unter **Begleiter → Freunde** kannst du dein [Online-Profil löschen](PRIVACY.md#online-profil-löschen). Das geht auch bei pausierter Synchronisierung. Deine Begleiter und lokalen Lernstatistiken bleiben erhalten.
 
 ### Wer steht auf dem Podest?
 
@@ -103,7 +105,7 @@ Wähle einen Kurs und leg für 15, 25 oder 50 Minuten los. Mit Fokuszeit, erledi
 
 </details>
 
-<sub>Alle Screenshots verwenden Beispieldaten. Die drei Bilder im Freunde-Abschnitt zeigen v2.1.4, die übrigen Ansichten v2.1.1.</sub>
+<sub>Alle Screenshots verwenden Beispieldaten. Die Rangliste zeigt v2.1.5, der Zwischenstand und das Podest v2.1.4, die übrigen Ansichten v2.1.1.</sub>
 
 ## Installation
 
@@ -267,6 +269,8 @@ Ohne gespeicherte Größe startet die Desktop-App mit **Normal**. Wenn du in 2.1
 - **Windows deinstallieren:** **Windows-Einstellungen → Apps → Installierte Apps → tu. → Deinstallieren**. Wenn Windows fragt, ob persönliche Daten gelöscht werden sollen, beachte, dass Transkripte und Downloads separat gespeichert bleiben.
 - **macOS deinstallieren:** Lege den Ordner `tu` in den Papierkorb (falls über das Skript installiert: `bash ~/Applications/tu/install_mac.sh --uninstall`).
 - **Linux deinstallieren:** Lösche den entpackten Ordner `tu` (falls über das Skript installiert: `bash ~/.local/share/tu/install_linux.sh --uninstall`).
+
+Wenn du dein Freunde-Profil löschen möchtest, wähle vor der Deinstallation **Begleiter → Freunde → Online-Profil löschen** und warte auf die Bestätigung.
 
 Die Deinstallation der App löscht nicht automatisch alle Studieninhalte. App-Daten kannst du in tu. unter **Einstellungen → Erweitert → Datenschutz & Hinweise** verwalten. Transkripte, Folien, Backups und heruntergeladene Whisper-Modelle können separat erhalten bleiben. Die Browser-Erweiterung entfernst du direkt in den Einstellungen des jeweiligen Browsers.
 
@@ -440,7 +444,9 @@ Choose your operating system. You do not need a GitHub account, Git, or programm
 
 If there’s enough activity to show a recap, you’ll see a notice on **Today** from 1 March for the winter semester or 1 October for the summer semester. You can also open it later under **Grades → Degree**.
 
-### Friends in v2.1.4
+### Friends in v2.1.5
+
+**New in v2.1.5** · In **Companion → Friends**, you can [delete your online profile](PRIVACY.md#delete-your-online-profile) even when sync is paused. Your companions and local study stats stay on your device.
 
 **Why is Alex in fifth place on a three-card leaderboard?** Today shows the leaders and keeps your own rank in view. If you’re in the top three, you see all three leaders. [See the example on Today](docs/bilder/heute-freunde.png).
 
@@ -593,6 +599,8 @@ If these packages are missing, or you use another distribution, tu. opens in you
 - **Uninstall on macOS:** Move the `tu` folder to the Trash (or if installed via script: `bash ~/Applications/tu/install_mac.sh --uninstall`).
 - **Uninstall on Linux:** Delete the extracted `tu` folder (or if installed via script: `bash ~/.local/share/tu/install_linux.sh --uninstall`).
 
+To remove your Friends profile, choose **Companion → Friends → Delete online profile** before uninstalling and wait for confirmation.
+
 Uninstalling the app does not automatically delete all study files. Manage app data under **Settings → Advanced → Privacy & notes**. Transcripts, slides, backups and downloaded Whisper models may remain separately. Remove the browser extension through the relevant browser's extension settings.
 
 ---
@@ -741,7 +749,7 @@ When reporting a problem, include your operating system, version, installation m
 
 ## Third-party components and licences
 
-Fonts, libraries and tools retain their own licences. See the [third-party notices](THIRD_PARTY_NOTICES.md#english) for the components used by v2.1.4.
+Fonts, libraries and tools retain their own licences. See the [third-party notices](THIRD_PARTY_NOTICES.md#english) for the components used by v2.1.5.
 
 </details>
 
