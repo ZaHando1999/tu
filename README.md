@@ -8,13 +8,13 @@
 
 **Dein Studium an der TU Wien. An einem Ort.**
 
-[![Release](https://img.shields.io/badge/Release-2.1.3-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
+[![Release](https://img.shields.io/badge/Release-2.1.4-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](#windows)
 [![macOS](https://img.shields.io/badge/macOS-Intel%20%2F%20Apple%20Silicon-8957e5?style=flat-square&logo=apple&logoColor=white)](#macos)
 [![Linux](https://img.shields.io/badge/Linux-64--Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#linux)
 [![Sprache](https://img.shields.io/badge/DE%20%2F%20EN-2ea44f?style=flat-square)](#english)
 
-[**Download**](#download-tu) · [Freunde-Ranking](#freunde-ranking) · [Rückblick](#dein-semesterrückblick) · [English](#english) · [Anleitung](SETUP_TUTORIAL.md)
+[**Download**](#download-tu) · [Freunde-Ranking](#freunde-ranking) · [Rückblick](#dein-semesterrückblick) · [English](#english) · [Anleitung](SETUP_TUTORIAL.md) · [Datenschutz](PRIVACY.md) · [Lizenz](LICENSE)
 
 </div>
 
@@ -41,13 +41,29 @@ Kostenlos für Windows, macOS und Linux · Deutsch und Englisch · Inoffizielles
 
 ## Freunde-Ranking
 
-**Wer lernt gerade?** Im Beispiel sind Lukas und Keks mitten in einer Fokus-Runde. Du erkennst sie am grünen Punkt neben ihrem Begleiter.
+**Alex liegt auf Platz fünf. Warum ist Alex trotzdem auf „Heute“ zu sehen?** Die Startseite zeigt die beiden Spitzenplätze und deinen eigenen Rang. Bist du unter den ersten drei, siehst du die ganze Spitzengruppe.
 
-![Wochenranking mit acht Beispielprofilen im Sakura-Design. Alex liegt mit 4 Stunden und 15 Minuten auf Platz drei.](docs/bilder/freunde.png)
+![Heute im Sand-Design. Neben Abgaben und Kalender stehen Mira, Lukas und Alex. Lukas lernt gerade.](docs/bilder/heute-freunde.png)
 
-Unter **Begleiter → Freunde** wählst du einen Spitznamen und aktivierst das Ranking. Tausche Codes mit bis zu 30 Freunden aus. So könnt ihr eure Fokuszeit, die Anzahl der abgeschlossenen Runden und eure Lernserien vergleichen. Jeden Montag um 00:00 Uhr Wiener Zeit beginnt die Rangliste von vorn.
+Unter **Begleiter → Freunde** wählst du einen Spitznamen und aktivierst das Ranking. Gib den Code einer anderen Person ein, schon erscheint ihr in beiden Listen. Du kannst bis zu 30 Freunde hinzufügen. Auch das Entfernen gilt für beide Seiten.
 
-Das Ranking ist standardmäßig aus. Du entscheidest, ob andere sehen, wann du lernst. TU-Daten, Noten und E-Mails werden für das Ranking nicht geteilt.
+![Rangliste mit acht Beispielprofilen im Sakura-Design. Der grüne Punkt markiert Lukas und Keks beim Lernen. Rechts stehen die Einstellungen für Alex.](docs/bilder/freunde.png)
+
+| Was möchtest du ändern? | Unter Begleiter → Freunde |
+|---|---|
+| Wieder „Weiterlesen“ auf der Startseite sehen | **Auf Startseite zeigen** ausschalten |
+| Den grünen Punkt beim Lernen ausblenden | **Lernstatus teilen** ausschalten |
+| Die Siegerehrung erneut ansehen | **Letzte Woche** öffnen |
+
+### Wer steht auf dem Podest?
+
+Am Montag um 00:00 Uhr Wiener Zeit beginnt eine neue Woche. Beim ersten Start nach dem Wechsel siehst du einmal die Siegerehrung der Vorwoche, wenn du mindestens einen Freund hast und jemand aus der Gruppe gelernt hat. Die Desktop-Meldung kannst du zusätzlich einschalten.
+
+<p align="center">
+  <img src="docs/bilder/podest.png" width="510" alt="Miras Fuchs gewinnt Gold, Lukas’ Eule Silber und Yunas Hase Bronze. Alex ist auf Platz fünf markiert." />
+</p>
+
+**Du entscheidest, ob du mitmachst.** Das Ranking ist standardmäßig aus. Wer deinen Code kennt, kann dich hinzufügen und deinen Eintrag sehen. Teile ihn nur mit Personen, denen du vertraust. TU-Daten, Noten und E-Mails werden für das Ranking nicht geteilt. [Was Supabase speichert](PRIVACY.md#freunde)
 
 ## Dein Semesterrückblick
 
@@ -87,7 +103,7 @@ Wähle einen Kurs und leg für 15, 25 oder 50 Minuten los. Mit Fokuszeit, erledi
 
 </details>
 
-<sub>Alle Screenshots verwenden Beispieldaten. Das Freunde-Ranking zeigt tu. 2.1.3, die übrigen Ansichten zeigen tu. 2.1.1.</sub>
+<sub>Alle Screenshots verwenden Beispieldaten. Die drei Bilder im Freunde-Abschnitt zeigen v2.1.4, die übrigen Ansichten v2.1.1.</sub>
 
 ## Installation
 
@@ -357,14 +373,12 @@ Mehr dazu: [KI-Apps verbinden](SETUP_TUTORIAL.md#ki-apps-verbinden).
 
 ## Datenschutz und Sicherheit
 
-- **Keine Telemetrie oder Analytics.** tu. enthält keine Nutzungsanalyse.
-- **Freunde-Ranking (optional).** Nach der Aktivierung speichert Supabase deinen Code, Spitznamen, Begleiter, deine Fokusstatistik und auf Wunsch deinen aktuellen Lernstatus. Wer deinen Code kennt, kann dein Rankingprofil sehen. Wenn du die Synchronisierung pausierst, bleibt das Profil gespeichert.
-- **Netzwerkzugriffe:** Für TU-Login, TUWEL, TISS, Vorlesungsvideos, dein Postfach (Outlook/IMAP), GitHub-Updateprüfungen und einmalige Downloads für die Einrichtung.
-- **Lesender Zugriff auf TUWEL und TISS:** tu. lädt Informationen herunter, übermittelt dort aber keine Abgaben, sendet keine Mails und löscht keine TU-Inhalte.
-- **Anmeldung:** Die Anmeldung erfolgt über die offizielle TU-Seite. Ein Fenster öffnet sich, wenn eine Eingabe nötig ist. Die Sitzung wird lokal gespeichert und beim Abmelden entfernt.
-- **Passwörter:** Werden nur bei aktiviertem automatischem Login im sicheren Passwortspeicher deines Betriebssystems abgelegt.
-- **Externe KI und Cloud-Synchronisierung:** Eine verbundene KI-App erhält die Informationen, die du ihr über MCP zur Verfügung stellst. Cloud-Dienste erhalten Dateien nur, wenn du selbst einen entsprechenden synchronisierten Speicherort verwendest.
-- **Studienunterlagen:** Beachte die Nutzungsbedingungen der TU Wien und das Urheberrecht. Aufzeichnungen, Transkripte und Folien sind für dein eigenes Studium bestimmt und dürfen nicht ohne entsprechende Rechte weitergegeben oder veröffentlicht werden.
+[Datenschutzhinweise lesen](PRIVACY.md) · [Freunde und Wochenhistorie](PRIVACY.md#freunde)
+
+- **Lokal.** tu. speichert Sitzungen, Einstellungen und Studienunterlagen auf deinem Gerät. Passwörter für die automatische Anmeldung liegen im Passwortspeicher des Betriebssystems.
+- **Verbindungen.** Die App ruft Daten bei den verwendeten Uni- und Maildiensten ab. Für Einrichtung, Modelle und Updates kontaktiert sie externe Anbieter. Bei externer KI können ausgewählte Inhalte den Rechner verlassen.
+- **Freunde.** Supabase speichert nach Aktivierung auch Verbindungen und Wochenwerte. Pausieren beendet die Synchronisierung. Das Online-Profil bleibt bestehen.
+- **Studienunterlagen.** Beachte die Nutzungsbedingungen der TU Wien und das Urheberrecht. Gib Aufzeichnungen, Folien und Transkripte nur mit den erforderlichen Rechten weiter.
 
 ---
 
@@ -402,17 +416,9 @@ Wenn du einen Fehler findest oder eine der genannten Umgebungen testest, ist ein
 
 ## Drittanbieter und Lizenzen
 
-- **UI-Schrift:** Manrope © 2018 The Manrope Project Authors (SIL OFL 1.1).
-- **Schriften für Begleiter-Szenen** (unverändert von [Google Fonts](https://github.com/google/fonts), alle SIL OFL 1.1): Lemonada, Limelight, Creepster, Lobster, Cabin Sketch, Graduate, Bubblegum Sans, Kaushan Script, Emilys Candy, Courgette, Bangers, Audiowide, Press Start 2P, Berkshire Swash, Ranchers und Almendra.
-- **Python-Abhängigkeiten** (direkte Pakete, werden bei der Einrichtung geladen):
-  - MIT: FastAPI, faster-whisper, MCP, PyOTP, keyring, ONNX Runtime, Anthropic, mlx-whisper.
-  - BSD-3-Clause: Uvicorn, PyAV, pywebview, pypdf.
-  - Apache-2.0: Playwright, Requests, OpenCV; cryptography unter Apache-2.0 / BSD-3-Clause.
-  - MIT-CMU: Pillow; BSD-3-Clause unter anderem NumPy.
-  - [LGPLv3: pystray](https://pypi.org/project/pystray/). Optionale CUDA-Bibliotheken unterliegen den [NVIDIA-Bedingungen](https://developer.nvidia.com/cuda-toolkit) (unter anderem cuBLAS und cuDNN).
-- Mitgelieferte Programme wie FFmpeg sowie separat heruntergeladene Browser und Modelle unterliegen ihren jeweiligen Lizenzen.
+Du darfst tu. privat und nicht kommerziell kostenlos nutzen, für dich sichern und den [offiziellen Download](https://github.com/ZaHando1999/tu/releases/latest) verlinken. Für fremde Komponenten gelten die jeweiligen Lizenzen.
 
----
+[Projektlizenz](LICENSE) · [Schriften, Bibliotheken und Werkzeuge](THIRD_PARTY_NOTICES.md)
 
 </details>
 
@@ -434,9 +440,19 @@ Choose your operating system. You do not need a GitHub account, Git, or programm
 
 If there’s enough activity to show a recap, you’ll see a notice on **Today** from 1 March for the winter semester or 1 October for the summer semester. You can also open it later under **Grades → Degree**.
 
-**New in 2.1.3 · [Friends leaderboard](#freunde-ranking)**
+### Friends in v2.1.4
 
-Open **Companion → Friends**, choose a nickname and swap codes with up to 30 friends. Compare focus time, completed rounds and streaks. A green dot means a friend is studying now. The leaderboard resets every Monday at midnight in Vienna. Joining is optional, and you can turn off live status sharing separately.
+**Why is Alex in fifth place on a three-card leaderboard?** Today shows the leaders and keeps your own rank in view. If you’re in the top three, you see all three leaders. [See the example on Today](docs/bilder/heute-freunde.png).
+
+Open **Companion → Friends**, choose a nickname and enable the ranking. Enter a friend’s code once to add each other. Removing a friend also updates both lists. You can have up to 30 friends. [View the leaderboard and settings](docs/bilder/freunde.png).
+
+- Turn off **Show on home page** to restore **Continue reading**.
+- Turn off **Share focus status** to hide the green dot while studying.
+- The week starts on Monday at midnight in Vienna. The first time you open tu. after that, you’ll see [last week’s podium](docs/bilder/podest.png) if you have a friend and anyone in the group studied. Choose **Last week** to see it again. Desktop notifications are optional.
+
+The ranking is off by default. Anyone who knows your code can add you and view your entry. Only share it with people you trust. No university data, grades or emails are shared for this feature. All screenshots use fictional data.
+
+[Privacy notice](PRIVACY.md#english) · [Licence](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md#english)
 
 ## Installation
 
@@ -577,7 +593,7 @@ If these packages are missing, or you use another distribution, tu. opens in you
 - **Uninstall on macOS:** Move the `tu` folder to the Trash (or if installed via script: `bash ~/Applications/tu/install_mac.sh --uninstall`).
 - **Uninstall on Linux:** Delete the extracted `tu` folder (or if installed via script: `bash ~/.local/share/tu/install_linux.sh --uninstall`).
 
-Uninstalling the app does not automatically delete all study files. Manage app data under **Settings → Advanced → Privacy & Notices**. Transcripts, slides, backups and downloaded Whisper models may remain separately. Remove the browser extension through the relevant browser's extension settings.
+Uninstalling the app does not automatically delete all study files. Manage app data under **Settings → Advanced → Privacy & notes**. Transcripts, slides, backups and downloaded Whisper models may remain separately. Remove the browser extension through the relevant browser's extension settings.
 
 ---
 
@@ -682,14 +698,12 @@ More information: [Connect AI apps](SETUP_TUTORIAL.md#ki-apps-verbinden).
 
 ## Privacy and security
 
-- **No telemetry or analytics.** tu. does not include usage analytics.
-- **Friends leaderboard (optional).** Once enabled, Supabase stores your code, nickname, companion, focus stats and optional live status. Anyone with your code can view your profile. Pausing sync keeps the profile. No university data, grades or emails are shared for the leaderboard.
-- **Network access:** Used for TU sign-in, TUWEL, TISS, lecture recordings, your inbox (Outlook/IMAP), GitHub update checks and one-time setup downloads.
-- **Read-only access to TUWEL and TISS:** tu. downloads information but does not submit assignments, send emails or delete TU content.
-- **Sign-in:** Authentication takes place on the official TU page. A window opens when input is needed. The session is stored locally and removed when you sign out.
-- **Passwords:** Stored in the operating system's secure credential store only when automatic sign-in is enabled.
-- **External AI and cloud sync:** A connected AI client receives the information you explicitly make available to it through MCP. Cloud services receive files only when you choose a synced storage location.
-- **Study materials:** Follow TU Wien's terms and copyright law. Recordings, transcripts and slides are intended for your own studies; do not redistribute or publish them without permission.
+[Read the privacy notice](PRIVACY.md#english) · [Friends and weekly history](PRIVACY.md#friends)
+
+- **On your device.** tu. stores sessions, settings and study files locally. Passwords saved for automatic sign-in use your operating system’s credential store.
+- **Connections.** The app contacts your university and email services, as well as providers for setup, models and updates. Selected material may leave your device when you use external AI.
+- **Friends.** When enabled, Supabase stores connections and weekly totals. Pausing sync leaves your online profile in place.
+- **Study materials.** Follow TU Wien’s terms and copyright law. Share recordings, slides and transcripts only if you have permission.
 
 ---
 
@@ -727,17 +741,7 @@ When reporting a problem, include your operating system, version, installation m
 
 ## Third-party components and licences
 
-- **UI font:** Manrope © 2018 The Manrope Project Authors (SIL OFL 1.1).
-- **Fonts used in companion scenes** (unchanged from [Google Fonts](https://github.com/google/fonts), all SIL OFL 1.1): Lemonada, Limelight, Creepster, Lobster, Cabin Sketch, Graduate, Bubblegum Sans, Kaushan Script, Emilys Candy, Courgette, Bangers, Audiowide, Press Start 2P, Berkshire Swash, Ranchers and Almendra.
-- **Python dependencies** (direct packages, installed during setup):
-  - MIT: FastAPI, faster-whisper, MCP, PyOTP, keyring, ONNX Runtime, Anthropic, mlx-whisper.
-  - BSD-3-Clause: Uvicorn, PyAV, pywebview, pypdf.
-  - Apache-2.0: Playwright, Requests, OpenCV; cryptography under Apache-2.0 / BSD-3-Clause.
-  - MIT-CMU: Pillow; BSD-3-Clause including NumPy.
-  - [LGPLv3: pystray](https://pypi.org/project/pystray/). Optional CUDA libraries are subject to [NVIDIA's terms](https://developer.nvidia.com/cuda-toolkit), including cuBLAS and cuDNN.
-- Bundled tools such as FFmpeg and separately downloaded browsers and models are subject to their own licences.
-
----
+Fonts, libraries and tools retain their own licences. See the [third-party notices](THIRD_PARTY_NOTICES.md#english) for the components used by v2.1.4.
 
 </details>
 
