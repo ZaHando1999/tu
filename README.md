@@ -18,7 +18,7 @@
 
 </div>
 
-![Heute in tu. mit Countdown für Übungsblatt 7, Terminen und 25 von 30 ECTS](docs/bilder/heute.png)
+![Heute in tu. im Sand-Design mit Panda, Abgaben, Kalender, Freunde-Ranking und 22 von 30 ECTS](docs/bilder/heute.png)
 
 Kostenlos für Windows, macOS und Linux · Deutsch und Englisch · Inoffizielles Studierendenprojekt für die TU Wien
 
@@ -105,7 +105,7 @@ Wähle einen Kurs und leg für 15, 25 oder 50 Minuten los. Mit Fokuszeit, erledi
 
 </details>
 
-<sub>Alle Screenshots verwenden Beispieldaten. Die Rangliste zeigt v2.1.5, der Zwischenstand und das Podest v2.1.4, die übrigen Ansichten v2.1.1.</sub>
+<sub>Alle Screenshots verwenden Beispieldaten. Die Startseite und die Rangliste zeigen v2.1.5, der Zwischenstand und das Podest v2.1.4, die übrigen Ansichten v2.1.1.</sub>
 
 ## Installation
 
