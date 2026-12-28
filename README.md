@@ -8,13 +8,13 @@
 
 **Dein Studium an der TU Wien. An einem Ort.**
 
-[![Release](https://img.shields.io/badge/Release-2.1.2-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
+[![Release](https://img.shields.io/badge/Release-2.1.3-2f81f7?style=flat-square)](https://github.com/ZaHando1999/tu/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](#windows)
 [![macOS](https://img.shields.io/badge/macOS-Intel%20%2F%20Apple%20Silicon-8957e5?style=flat-square&logo=apple&logoColor=white)](#macos)
 [![Linux](https://img.shields.io/badge/Linux-64--Bit-E95420?style=flat-square&logo=linux&logoColor=white)](#linux)
 [![Sprache](https://img.shields.io/badge/DE%20%2F%20EN-2ea44f?style=flat-square)](#english)
 
-[**Download**](#download-tu) · [Rückblick](#dein-semesterrückblick) · [English](#english) · [Anleitung](SETUP_TUTORIAL.md)
+[**Download**](#download-tu) · [Freunde-Ranking](#freunde-ranking) · [Rückblick](#dein-semesterrückblick) · [English](#english) · [Anleitung](SETUP_TUTORIAL.md)
 
 </div>
 
@@ -38,6 +38,16 @@ Kostenlos für Windows, macOS und Linux · Deutsch und Englisch · Inoffizielles
 > **Wichtig:** Für macOS und Linux gibt es derzeit keinen separaten `.dmg`-, `.deb`- oder `.AppImage`-Installer. Lade dort einfach `tu-clean.zip` herunter und folge den kurzen Schritten unten.
 
 ---
+
+## Freunde-Ranking
+
+**Wer lernt gerade?** Im Beispiel sind Lukas und Keks mitten in einer Fokus-Runde. Du erkennst sie am grünen Punkt neben ihrem Begleiter.
+
+![Wochenranking mit acht Beispielprofilen im Sakura-Design. Alex liegt mit 4 Stunden und 15 Minuten auf Platz drei.](docs/bilder/freunde.png)
+
+Unter **Begleiter → Freunde** wählst du einen Spitznamen und aktivierst das Ranking. Tausche Codes mit bis zu 30 Freunden aus. So könnt ihr eure Fokuszeit, die Anzahl der abgeschlossenen Runden und eure Lernserien vergleichen. Jeden Montag um 00:00 Uhr Wiener Zeit beginnt die Rangliste von vorn.
+
+Das Ranking ist standardmäßig aus. Du entscheidest, ob andere sehen, wann du lernst. TU-Daten, Noten und E-Mails werden für das Ranking nicht geteilt.
 
 ## Dein Semesterrückblick
 
@@ -77,7 +87,7 @@ Wähle einen Kurs und leg für 15, 25 oder 50 Minuten los. Mit Fokuszeit, erledi
 
 </details>
 
-<sub>Alle Screenshots zeigen tu. 2.1.1 mit Beispieldaten.</sub>
+<sub>Alle Screenshots verwenden Beispieldaten. Das Freunde-Ranking zeigt tu. 2.1.3, die übrigen Ansichten zeigen tu. 2.1.1.</sub>
 
 ## Installation
 
@@ -348,6 +358,7 @@ Mehr dazu: [KI-Apps verbinden](SETUP_TUTORIAL.md#ki-apps-verbinden).
 ## Datenschutz und Sicherheit
 
 - **Keine Telemetrie oder Analytics.** tu. enthält keine Nutzungsanalyse.
+- **Freunde-Ranking (optional).** Nach der Aktivierung speichert Supabase deinen Code, Spitznamen, Begleiter, deine Fokusstatistik und auf Wunsch deinen aktuellen Lernstatus. Wer deinen Code kennt, kann dein Rankingprofil sehen. Wenn du die Synchronisierung pausierst, bleibt das Profil gespeichert.
 - **Netzwerkzugriffe:** Für TU-Login, TUWEL, TISS, Vorlesungsvideos, dein Postfach (Outlook/IMAP), GitHub-Updateprüfungen und einmalige Downloads für die Einrichtung.
 - **Lesender Zugriff auf TUWEL und TISS:** tu. lädt Informationen herunter, übermittelt dort aber keine Abgaben, sendet keine Mails und löscht keine TU-Inhalte.
 - **Anmeldung:** Die Anmeldung erfolgt über die offizielle TU-Seite. Ein Fenster öffnet sich, wenn eine Eingabe nötig ist. Die Sitzung wird lokal gespeichert und beim Abmelden entfernt.
@@ -422,6 +433,10 @@ Choose your operating system. You do not need a GitHub account, Git, or programm
 **tu.** brings TUWEL deadlines, your TISS timetable and university email together on your computer. Search lecture transcripts, export Anki cards and try out grades. Your [semester recap](#dein-semesterrückblick) even picks out a phrase that kept coming up in lectures.
 
 If there’s enough activity to show a recap, you’ll see a notice on **Today** from 1 March for the winter semester or 1 October for the summer semester. You can also open it later under **Grades → Degree**.
+
+**New in 2.1.3 · [Friends leaderboard](#freunde-ranking)**
+
+Open **Companion → Friends**, choose a nickname and swap codes with up to 30 friends. Compare focus time, completed rounds and streaks. A green dot means a friend is studying now. The leaderboard resets every Monday at midnight in Vienna. Joining is optional, and you can turn off live status sharing separately.
 
 ## Installation
 
@@ -668,6 +683,7 @@ More information: [Connect AI apps](SETUP_TUTORIAL.md#ki-apps-verbinden).
 ## Privacy and security
 
 - **No telemetry or analytics.** tu. does not include usage analytics.
+- **Friends leaderboard (optional).** Once enabled, Supabase stores your code, nickname, companion, focus stats and optional live status. Anyone with your code can view your profile. Pausing sync keeps the profile. No university data, grades or emails are shared for the leaderboard.
 - **Network access:** Used for TU sign-in, TUWEL, TISS, lecture recordings, your inbox (Outlook/IMAP), GitHub update checks and one-time setup downloads.
 - **Read-only access to TUWEL and TISS:** tu. downloads information but does not submit assignments, send emails or delete TU content.
 - **Sign-in:** Authentication takes place on the official TU page. A window opens when input is needed. The session is stored locally and removed when you sign out.
